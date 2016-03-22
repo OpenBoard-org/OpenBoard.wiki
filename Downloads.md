@@ -59,7 +59,7 @@ While no breaking changes have been made between versions 1.02 and 1.3, we canno
 
 That being said, documents created in version 1.02 should import correctly to version 1.3 (or at any rate, not any worse than they would be opened by v1.02).
 
-Furthermore, an importer for Open-Sankoré documents is provided (since Open Board v1). Exporting documents from OpenBoard to Open-Sankoré is not guaranteed to produce good results.
+Furthermore, an importer for Open-Sankoré documents is provided (since OpenBoard v1). Exporting documents from OpenBoard to Open-Sankoré is not guaranteed to produce good results.
 
 
 ## Known issues in version 1.3.0 RC 2
