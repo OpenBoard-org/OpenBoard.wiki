@@ -2,7 +2,7 @@
 
 The latest available version, 1.3.0 RC 2, can be obtained [here](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.0-rc2). Packages are provided for Windows (7+), OS X (10.9+), Ubuntu 14.04 and Ubuntu 16.04.
 
-See here for installation instructions.
+See here for [installation instructions](https://github.com/DIP-SEM/OpenBoard/wiki/Install).
 
 **Note that this is a release candidate.** It is not expected to be fully stable, and should not be deployed widely. It is provided so that anyone interested may test it while we work out the final bugs before version 1.3.
 
