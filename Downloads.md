@@ -70,3 +70,4 @@ Furthermore, an importer for Open-Sankoré documents is provided (since OpenBoar
 - Transparency issues on white background with the highlighter
 - Screencast image can be skewed when recording with multi-display mode activated, on OS X
 - OpenBoard may crash on exiting with a blank document
+- Media playback unavailable on Ubuntu 16.04. This is due to a bug in the Qt version provided in the Ubuntu repositories, and will not be fixed before Ubuntu 16.04 has been officially released (as they may fix the problem on their side)
