@@ -13,7 +13,7 @@ Il est conçu principalement pour être utilisé dans des écoles, et est compat
 
 ## Téléchargements
 
-Retrouvez la dernière version sur la page de téléchargements.
+Retrouvez la dernière version sur la [page de téléchargements](https://github.com/DIP-SEM/OpenBoard/wiki/Fr:-t%C3%A9l%C3%A9chargements).
 
 ## Fonctionnalités
 Les fonctionnalités principales d'OpenBoard comprennent:
