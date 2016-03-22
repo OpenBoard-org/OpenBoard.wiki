@@ -30,4 +30,4 @@ Main features include:
 
 ***
 
-*OpenBoard is a fork of Open-Sankoré. The main differences are that OpenBoard is simpler, having removed some of Open-Sankoré's less central features in favour of ease of use, and it is now based on modern libraries (Qt 5.5 on all platforms; Cocoa and AV Foundation for OS X-specific code).*
+*OpenBoard is a fork of [Open-Sankoré](http://open-sankore.org/) v2.0. The main differences are that OpenBoard is simpler, having removed some of Open-Sankoré's less central features in favour of ease of use, and it is now based on modern libraries (Qt 5.5 on all platforms; Cocoa and AV Foundation for OS X-specific code).*
