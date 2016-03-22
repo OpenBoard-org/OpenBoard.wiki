@@ -1,4 +1,7 @@
-(tbc)
+
+*[Wiki en français](https://github.com/DIP-SEM/OpenBoard/wiki/Fr:-accueil)*
+
+***
 
 <img src="https://github.com/DIP-SEM/OpenBoard/blob/fe428263d87ac18870dee4ab7ad217af7ff97539/resources/images/banner_linear.png" width=650px>
 
