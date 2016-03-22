@@ -6,6 +6,8 @@ Cf. [instructions d'installation](https://github.com/DIP-SEM/OpenBoard/wiki/Fr:-
 
 **Notez que ceci est une version expérimentale.** Elle n'est pas encore considérée comme stable, et ne doit donc pas être déployée à grande échelle. Elle est mise à disposition ici pour que n'importe qui puisse la tester en attendant que nous finissions la version 1.3.
 
+Veuillez vous référer aux bugs connus en bas de page avant de rapporter d'éventuels bugs.
+
 ## Nouveautés dans la version 1.3
 
 Ci-dessous, la liste abrégée des modifications depuis la dernière version (1.02.10)
@@ -52,3 +54,21 @@ Ci-dessous, la liste abrégée des modifications depuis la dernière version (1.
 - Niveau Z, et position assignés correctement lors de la duplication d'éléments
 - Position des traits de crayon sauvegardée et chargée correctement
 - Position d'éléments groupés sauvegardée et chargée correctement
+
+## Compatibilité avec les versions précédentes
+Malgré qu'aucun changement rétro-incompatible n'ait été introduit entre les versions 1.02 et 1.3, nous ne pouvons pas garantir que des documents sauvegardés avec la version 1.3 s'afficheront correctement lorsqu'ils sont ouverts avec OpenBoard 1.02. Ceci est dû à divers bugs présents dans cette version 1.02 en rapport avec la sauvegarde de la position des éléments et de la taille des PDF relative à la page, entre autres problèmes.
+
+Ceci dit, les documents créés avec la version 1.02 devraient pouvoir être importés correctement par la version 1.3 (ou du moins, pas moins bien qu'ils ne le seraient par la v1.02).
+
+De plus, un importeur pour les documents Open-Sankoré <= 2.0 est fourni (et l'a été depuis OpenBoard v1). L'export des documents OpenBoard vers Open-Sankoré, toutefois, n'est pas garanti.
+
+
+## Bugs connus dans la version 1.3.0 RC 2
+- Widget Google Maps non fonctionnel
+- Problèmes de position avec le widget wikipedia
+- Pas de son dans les intéractivités sur Windows et Linux
+- Divers problèmes mineurs avec les boîtes de texte 
+- Sur fond blanc, problèmes de transparence avec le surligneur
+- Podcast: l'image peut être déformée si le mode multi-écran est actif lors de l'enregistrement, sur OS X
+- Potentiel crash au moment de quitter avec un document vide
+- Lecture des fichiers multimedia impossible sur Ubuntu 16.04. Ceci est dû à un bug dans la version de Qt disponible dans les dépôts d'Ubuntu, et ce ne sera pas corrigé de notre côté avant la sortie définitive d'Ubuntu 16.04 (au cas où le problème serait résolu par eux d'ici là).
