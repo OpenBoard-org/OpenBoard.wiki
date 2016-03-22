@@ -13,7 +13,7 @@ It is intended for use primarily in schools, and can be used both with interacti
 
 ## Download
 
-Information about the latest release can be found on the Downloads page.
+Information about the latest release can be found on the [Downloads](https://github.com/DIP-SEM/OpenBoard/wiki/Downloads) page.
 
 ## Features
 Main features include:
