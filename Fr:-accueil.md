@@ -7,9 +7,9 @@
 
 ## A propos
 
-OpenBoard est un logiciel de tableau blanc intéractif multi-plateforme (Linux / Windows / OS X) basé sur Qt.
+OpenBoard est un logiciel de tableau blanc interactif multi-plateforme (Linux / Windows / OS X) basé sur Qt.
 
-Il est conçu principalement pour être utilisé dans des écoles, et est compatible avec toutes sortes de configurations (tableau numérique intéractif, écran tactile + écran secondaire, ...).
+Il est conçu principalement pour être utilisé dans des écoles, et est compatible avec toutes sortes de configurations (tableau numérique interactif, écran tactile + écran secondaire, ...).
 
 ## Téléchargements
 
@@ -30,4 +30,4 @@ Les fonctionnalités principales d'OpenBoard comprennent:
 
 
 ***
-*OpenBoard est dérivé d'[Open-Sankoré](http://open-sankore.org/) v2.0. Les différences principales sont qu'OpenBoard est simplifié, ayant abandonné certaines des fonctionnalités les moins centrales d'Open-Sankoré au profit d'une interface simplifiée et une prise en main facilitée. Open Board est également basé sur des librairies modernes (Qt 5.5 sur toutes les plateformes; Cocoa et AV Foundation pour le code spécifique à OS X)*
+*OpenBoard est dérivé d'[Open-Sankoré](http://open-sankore.org/) v2.0. Les différences principales sont qu'OpenBoard est simplifié, ayant abandonné certaines des fonctionnalités les moins centrales d'Open-Sankoré au profit d'une interface simplifiée et d'une prise en main facilitée. Open Board est également basé sur des librairies modernes (Qt 5.5 sur toutes les plateformes; Cocoa et AV Foundation pour le code spécifique à OS X)*
