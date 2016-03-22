@@ -6,6 +6,8 @@ See here for installation instructions.
 
 **Note that this is a release candidate.** It is not expected to be fully stable, and should not be deployed widely. It is provided so that anyone interested may test it while we work out the final bugs before version 1.3.
 
+Please check the list of known issues below, before reporting a bug.
+
 ## What's new in version 1.3
 Below is a list of changes since the last version (1.02.10)
 
@@ -51,3 +53,20 @@ Below is a list of changes since the last version (1.02.10)
 - Corrected z-level display issues when switching pages or zooming in/out
 - Corrected position (x, y and z) assignment when duplicating elements
 - Corrected saving and loading of positions of grouped items and pen strokes
+
+## Compatibility with older versions
+While no breaking changes have been made between versions 1.02 and 1.3, we cannot necessarily guarantee that documents saved with version 1.3 will display correctly when opened in version 1.2. This is due to the many bugs that were present in version 1.02 related to the saving of elements' positions, and PDF size relative to the document, among other issues.
+
+That being said, documents created in version 1.02 should import correctly to version 1.3 (or at any rate, not any worse than they would be opened by v1.02).
+
+Furthermore, an importer for Open-Sankoré documents is provided (since Open Board v1). Exporting documents from OpenBoard to Open-Sankoré is not guaranteed to produce good results.
+
+
+## Known issues in version 1.3.0 RC 2
+- Google Maps widget broken
+- Wikipedia widget positioning issues
+- No sound in "interactivities" on Windows and Linux
+- Several minor bugs with text boxes
+- Transparency issues on white background with the highlighter
+- Screencast image can be skewed when recording with multi-display mode activated, on OS X
+- OpenBoard may crash on exiting with a blank document
