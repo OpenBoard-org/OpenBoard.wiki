@@ -1,0 +1,33 @@
+
+*English page*
+
+***
+
+<img src="https://github.com/DIP-SEM/OpenBoard/blob/fe428263d87ac18870dee4ab7ad217af7ff97539/resources/images/banner_linear.png" width=650px>
+
+## A propos
+
+OpenBoard est un logiciel de tableau blanc intéractif multi-plateforme (Linux / Windows / OS X) basé sur Qt.
+
+Il est conçu principalement pour être utilisé dans des écoles, et est compatible avec toutes sortes de configurations (tableau numérique intéractif, écran tactile + écran secondaire, ...).
+
+## Téléchargements
+
+Retrouvez la dernière version sur la page de téléchargements.
+
+## Fonctionnalités
+Les fonctionnalités principales d'OpenBoard comprennent:
+
+- Des outils de dessin (crayon, surligneur)
+- De nombreux éléments qui peuvent être ajoutés au tableau, y compris des champs de texte, images, vidéos, musique et petites applications (natives ou HTML/javascript)
+- Gestion facile de ces éléments via la bibliothèque incluse
+- Des outils de recherche pour récupérer des images, vidéos et fichiers audio sur Planète Sankoré, abulEdu.org et Pixabay.com
+- Une fonction d'enregistrement d'écran (sur OS X et Windows)
+- Un mode bureau permettant de facilement annoter n'importe quoi même en-dehors de l'application
+- Un navigateur web integré
+- ...
+
+
+
+***
+*OpenBoard est derivé d'Open-Sankoré. Les différences principales sont qu'OpenBoard est simplifié, ayant abandonné certaines des fonctionnalités les moins centrales d'Open-Sankoré au profit d'une interface simplifiée et une prise en main facilitée. Open Board est également basé sur des librairies modernes (Qt 5.5 sur toutes les plateformes; Cocoa et AV Foundation pour le code spécifique à OS X)*
