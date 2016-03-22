@@ -25,7 +25,7 @@ Ci-dessous, la liste abrégée des modifications depuis la dernière version (1.
 - Correction de nombreux bugs d'affichage et sauvegarde des positions des éléments sur la page *
 - Correction de l'échelle des documents avec PDF, qui était fausse lorsqu'on passait d'une résolution ou taille d'écran à une autre.
 
-#### Eléments graphiques intéractifs
+#### Eléments graphiques interactifs
 - Ajout d'un cercle pointillé autour de la gomme et du surligneur
 - Le sélecteur de couleur est désormais utilisable avec le compas
 - Option "Go to content source" retirée
