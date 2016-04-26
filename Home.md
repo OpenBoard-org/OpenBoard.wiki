@@ -7,9 +7,9 @@
 
 ## About
 
-OpenBoard is a cross-platform (Linux / Windows / OS X), Qt-based interactive whiteboard application. 
+OpenBoard is a cross-platform (Linux / Windows / OS X) interactive whiteboard application. It is maintained by the Education Department (DIP) of the Canton of Geneva, in Switzerland.
 
-It is intended for use primarily in schools, and can be used both with interactive whiteboards or in a dual-screen setup with a touchscreen and secondary display.
+OpenBoard is intended for use primarily in schools, and can be used both with interactive whiteboards or in a dual-screen setup with a touchscreen and secondary display.
 
 ## Download
 
