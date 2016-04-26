@@ -1,15 +1,13 @@
 ## Packages
 
-The latest available version, 1.3.0 RC 2, can be obtained [here](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.0-rc2). Packages are provided for Windows (7+), OS X (10.9+), Ubuntu 14.04 and Ubuntu 16.04.
+The latest available version, 1.3, can be obtained [here](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.0). Packages are provided for Windows 7+, OS X 10.9+, Ubuntu 14.04 and Ubuntu 16.04.
 
 See here for [installation instructions](https://github.com/DIP-SEM/OpenBoard/wiki/Install).
-
-**Note that this is a release candidate.** It is not expected to be fully stable, and should not be deployed widely. It is provided so that anyone interested may test it while we work out the final bugs before version 1.3.
 
 Please check the list of known issues below, before reporting a bug.
 
 ## What's new in version 1.3
-Below is a list of changes since the last version (1.02.10)
+Below is a list of the main changes since the last version (1.02.10)
 
 #### Codebase
 - Qt code migrated from version 4.8 to 5.5.
@@ -23,7 +21,7 @@ Below is a list of changes since the last version (1.02.10)
 - Added image search on data.abulEdu.org and Pixabay.com
 
 #### Pages (display, saving and loading)
-- Corrected many bugs related to the display and saving of elements' positions on the page *
+- Corrected many bugs related to the display and saving of elements' positions on the page (*)
 - Corrected a scale issue with PDF documents when switching screen resolutions (scale was not preserved when opening the document on another computer)
 
 #### Graphics items
@@ -40,15 +38,21 @@ Below is a list of changes since the last version (1.02.10)
 - Multiple selection is now possible (using Shift or Ctrl/Cmd)
 
 #### Minor changes
+- Linux: 
+    - OpenBoard is now installed in `/opt/openboard` instead of `/usr/local/OpenBoard-$VERSION`
+    - OpenBoard can be started from the terminal, with the `openboard` command
+    - .ubz files are opened with OpenBoard by default
+
 - New icons for .ubz files on Windows and OS X
 - New icons for "previous page"/"next page" buttons
 - New default pen colors (inc. white on white and black on black)
 - "Add to library" button removed for applications
 - Google image search removed
 - Better handling of configuration files and document metadata files, resulting in less disk I/O
+- OS X: system print dialog offers the option of printing to PDF to OpenBoard
+- Various other bug fixes and tweaks
 
-
-*Details:
+(*) Details:
 - Corrected saving and loading of elements' z-levels
 - Corrected z-level display issues when switching pages or zooming in/out
 - Corrected position (x, y and z) assignment when duplicating elements
@@ -57,17 +61,16 @@ Below is a list of changes since the last version (1.02.10)
 ## Compatibility with older versions
 While no breaking changes have been made between versions 1.02 and 1.3, we cannot necessarily guarantee that documents saved with version 1.3 will display correctly when opened in version 1.2. This is due to the many bugs that were present in version 1.02 related to the saving of elements' positions, and PDF size relative to the document, among other issues.
 
-That being said, documents created in version 1.02 should import correctly to version 1.3 (or at any rate, not any worse than they would be opened by v1.02).
+That being said, documents created in version 1.02 should import correctly to version 1.3.
 
 Furthermore, an importer for Open-Sankoré documents up to v2.0 is provided (and has been since OpenBoard v1). Exporting documents from OpenBoard to Open-Sankoré, however, is not guaranteed to produce good results.
 
 
-## Known issues in version 1.3.0 RC 2
-- Google Maps widget broken
-- Wikipedia widget positioning issues
-- No sound in "interactivities" on Windows and Linux
-- Several minor bugs with text boxes
-- Transparency issues on white background with the highlighter
-- Screencast image can be skewed when recording with multi-display mode activated, on OS X
+## Known issues in version 1.3.0
+- Google Maps widget is broken
+- A few minor bugs with text boxes (positioning & selection)
 - OpenBoard may crash on exiting with a blank document
-- Media playback unavailable on Ubuntu 16.04. This is due to a bug in the Qt version provided in the Ubuntu repositories, and will not be fixed before Ubuntu 16.04 has been officially released (as they may fix the problem on their side)
+- On OS X, switching from desktop mode to board mode and back causes shadows to be drawn around pen strokes, and these shadows persist if the strokes are erased. A quick fix for this is to switch again to board mode and back.
+- Exporting a document containing both a background PDF item and a marker stroke on the same page, to PDF, results in scale issues. A quick fix is to restart OpenBoard and re-opening the document. It should then export correctly.
+- OS X: in desktop mode, the dock and menu bar stay hidden. 
+- ... other issues [here](https://github.com/DIP-SEM/OpenBoard/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
