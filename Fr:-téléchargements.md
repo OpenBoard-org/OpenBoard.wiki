@@ -46,7 +46,6 @@ Ci-dessous, la liste abrégée des modifications depuis la dernière version (1.
 - Nouvelles icônes pour les documents .ubz (Windows/OS X)
 - Nouvelles icônes pour boutons "page précédente" / "page suivante"
 - Ajout de couleurs de crayon (blanc sur blanc; noir sur noir)
-- Option "Ajout à la bibliothèque" retirée pour les applications
 - Recherche Google Images retirée
 - Meilleure gestion des paramètres et de la sauvegarde des métadonnées des documents (gains potentiels en performance)
 - OS X: possibilité d'"imprimer" un PDF vers OpenBoard
