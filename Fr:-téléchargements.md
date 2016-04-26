@@ -28,7 +28,7 @@ Ci-dessous, la liste abrégée des modifications depuis la dernière version (1.
 #### Eléments graphiques interactifs
 - Ajout d'un cercle pointillé autour de la gomme et du surligneur
 - Le sélecteur de couleur est désormais utilisable avec le compas
-- Option "Go to content source" retirée
+- Option "Aller à la source du contenu" retirée
 - Eléments vidéo et audio: divers changements cosmétiques et fonctionnels
     - La barre de progrès s'affiche au passage du curseur sur la vidéo, puis se cache automatiquement lors de la lecture
     - Les médias peuvent être déplacés par un clic sur la zone grise à droite de la barre de progrès
@@ -46,7 +46,7 @@ Ci-dessous, la liste abrégée des modifications depuis la dernière version (1.
 - Nouvelles icônes pour les documents .ubz (Windows/OS X)
 - Nouvelles icônes pour boutons "page précédente" / "page suivante"
 - Ajout de couleurs de crayon (blanc sur blanc; noir sur noir)
-- Option "Add to library" retirée pour les applications
+- Option "Ajout à la bibliothèque" retirée pour les applications
 - Recherche Google Images retirée
 - Meilleure gestion des paramètres et de la sauvegarde des métadonnées des documents (gains potentiels en performance)
 - OS X: possibilité d'"imprimer" un PDF vers OpenBoard
@@ -68,7 +68,7 @@ Ceci dit, les documents créés avec la version 1.02 devraient pouvoir être imp
 De plus, un importeur pour les documents Open-Sankoré <= 2.0 est fourni (et l'a été depuis OpenBoard v1). L'export des documents OpenBoard vers Open-Sankoré, toutefois, n'est pas garanti.
 
 
-## Bugs connus dans la version 1.3.0 RC 2
+## Bugs connus dans la version 1.3.0
 - Widget Google Maps non fonctionnel
 - Divers bugs mineurs avec les boîtes de texte 
 - Potentiel crash au moment de quitter avec un document vide
