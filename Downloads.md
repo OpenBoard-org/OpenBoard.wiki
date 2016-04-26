@@ -46,7 +46,6 @@ Below is a list of the main changes since the last version (1.02.10)
 - New icons for .ubz files on Windows and OS X
 - New icons for "previous page"/"next page" buttons
 - New default pen colors (inc. white on white and black on black)
-- "Add to library" button removed for applications
 - Google image search removed
 - Better handling of configuration files and document metadata files, resulting in less disk I/O
 - OS X: system print dialog offers the option of printing to PDF to OpenBoard
