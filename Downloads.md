@@ -4,7 +4,7 @@ The latest available version, 1.3, can be obtained [here](https://github.com/DIP
 
 See here for [installation instructions](https://github.com/DIP-SEM/OpenBoard/wiki/Install).
 
-Please check the list of known issues below, before reporting a bug.
+Please check the [list of known issues](#known-issues-in-version-130) below, before reporting a bug.
 
 ## What's new in version 1.3
 Below is a list of the main changes since the last version (1.02.10)
