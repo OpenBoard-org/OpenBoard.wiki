@@ -70,6 +70,6 @@ Furthermore, an importer for Open-Sankoré documents up to v2.0 is provided (and
 - A few minor bugs with text boxes (positioning & selection)
 - OpenBoard may crash on exiting with a blank document
 - On OS X, switching from desktop mode to board mode and back causes shadows to be drawn around pen strokes, and these shadows persist if the strokes are erased. A quick fix for this is to switch again to board mode and back.
-- Exporting a document containing both a background PDF item and a marker stroke on the same page, to PDF, results in scale issues. A quick fix is to restart OpenBoard and re-opening the document. It should then export correctly.
+- Exporting a document containing both a background PDF item and a marker stroke on the same page, to PDF, results in scale issues. A quick fix is to restart OpenBoard and re-open the document. It should then export correctly.
 - OS X: in desktop mode, the dock and menu bar stay hidden. 
 - ... other issues [here](https://github.com/DIP-SEM/OpenBoard/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
