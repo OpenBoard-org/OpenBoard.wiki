@@ -1,6 +1,6 @@
 ## Paquets
 
-La dernière version, 1.3, peut être obtenue [ici](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.0-rc2). Des installeurs sont mis à disposition pour Windows (>= 7), OS X (>= 10.9) et Ubuntu (14.04 et 16.04).
+La dernière version, 1.3, peut être obtenue [ici](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.0). Des installeurs sont mis à disposition pour Windows (>= 7), OS X (>= 10.9) et Ubuntu (14.04 et 16.04).
 
 Cf. [instructions d'installation](https://github.com/DIP-SEM/OpenBoard/wiki/Fr:-installation).
 
