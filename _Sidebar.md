@@ -2,6 +2,8 @@
 
 - [Home](https://github.com/DIP-SEM/OpenBoard/wiki)
 - [Downloads](https://github.com/DIP-SEM/OpenBoard/wiki/Downloads)
+- Documentation
+    - [Settings](https://github.com/DIP-SEM/OpenBoard/wiki/Settings)
 
 
 **Français**
