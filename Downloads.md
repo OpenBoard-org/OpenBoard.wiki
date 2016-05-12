@@ -1,12 +1,15 @@
 ## Packages
 
-The latest available version, 1.3, can be obtained [here](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.0). Packages are provided for Windows 7+, OS X 10.9+, Ubuntu 14.04 and Ubuntu 16.04.
+The latest available version, 1.3.1, can be obtained [here](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.1). Packages are provided for Windows 7+, OS X 10.9+, Ubuntu 14.04 and Ubuntu 16.04.
 
 See here for [installation instructions](https://github.com/DIP-SEM/OpenBoard/wiki/Install).
 
 Please check the [list of known issues](#known-issues-in-version-130) below, before reporting a bug.
+## What's new in version 1.3.1
 
-## What's new in version 1.3
+A few bug fixes, mainly related to desktop interaction and multi-screen mode on Linux, as well as a reborn Google Maps widget.
+
+## What's new in version 1.3.0
 Below is a list of the main changes since the last version (1.02.10)
 
 #### Codebase
