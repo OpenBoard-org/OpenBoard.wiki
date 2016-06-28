@@ -9,7 +9,7 @@ Please check the [list of known issues](#known-issues-in-version-130) below, bef
 
 Bug fixes related mostly to import and export of documents (in .ubz or .pdf) with a pdf item.
 
-A bug was also fixed which affects on-screen keyboard 
+A bug was also fixed which affected on-screen keyboard. 
 
 ## What's new in version 1.3.1
 
