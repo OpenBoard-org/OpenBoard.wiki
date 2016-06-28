@@ -5,6 +5,10 @@ The latest available version, 1.3.1, can be obtained [here](https://github.com/D
 See here for [installation instructions](https://github.com/DIP-SEM/OpenBoard/wiki/Install).
 
 Please check the [list of known issues](#known-issues-in-version-130) below, before reporting a bug.
+## What's new in version 1.3.3
+
+A 
+
 ## What's new in version 1.3.1
 
 A few bug fixes, mainly related to desktop interaction and multi-screen mode on Linux, as well as a reborn Google Maps widget.
