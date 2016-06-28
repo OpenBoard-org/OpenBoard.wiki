@@ -7,7 +7,8 @@ See here for [installation instructions](https://github.com/DIP-SEM/OpenBoard/wi
 Please check the [list of known issues](#known-issues-in-version-130) below, before reporting a bug.
 ## What's new in version 1.3.3
 
-A 
+Bug fixes related mostly to import and export of documents (in .ubz or .pdf) with a pdf item.
+A bug was also fixed which affects on-screen keyboard 
 
 ## What's new in version 1.3.1
 
