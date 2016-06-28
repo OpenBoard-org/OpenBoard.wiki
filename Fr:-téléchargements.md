@@ -1,10 +1,16 @@
 ## Paquets
 
-La dernière version, 1.3.1, peut être obtenue [ici](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.1). Des installeurs sont mis à disposition pour Windows (>= 7), OS X (>= 10.9) et Ubuntu (14.04 et 16.04).
+La dernière version, 1.3.3, peut être obtenue [ici](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.3). Des installeurs sont mis à disposition pour Windows (>= 7), OS X (>= 10.9) et Ubuntu (14.04 et 16.04).
 
 Cf. [instructions d'installation](https://github.com/DIP-SEM/OpenBoard/wiki/Fr:-installation).
 
 Veuillez vous référer aux bugs connus en bas de page avant de rapporter d'éventuels bugs.
+
+## Nouveautés dans la version 1.3.3
+
+Quelques corrections importantes de bugs liés à l'importation et à l'exportation (en ubz ou en pdf) de fichiers qui contenaient un PDF.
+
+Correction également d'un bug qui affectait le clavier virtuel. 
 
 ## Nouveautés dans la version 1.3.1
 Quelques corrections de bugs, notamment en rapport avec le bureau et le mode multi-écrans sur Linux, ainsi qu'une application Google Maps réparée.
