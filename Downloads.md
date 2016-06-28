@@ -1,6 +1,6 @@
 ## Packages
 
-The latest available version, 1.3.1, can be obtained [here](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.1). Packages are provided for Windows 7+, OS X 10.9+, Ubuntu 14.04 and Ubuntu 16.04.
+The latest available version, 1.3.3, can be obtained [here](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.3). Packages are provided for Windows 7+, OS X 10.9+, Ubuntu 14.04 and Ubuntu 16.04.
 
 See here for [installation instructions](https://github.com/DIP-SEM/OpenBoard/wiki/Install).
 
