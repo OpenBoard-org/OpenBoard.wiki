@@ -19,7 +19,7 @@ De nombreuses corrections de bugs, certains apparus avec la 1.3.3, d'autres plus
 - La sauvegarde des éléments audio se fait maintenant correctement (v1.3.3 bug)
 - Mode Bureau: les cercles de la gomme et du stabylo disparaissent bien quand le curseur "entre" dans la palette d'outils, comme dans le mode Tableau.
 
-## Bugs connus dans la version 1.3.4
+### Bugs connus dans la version 1.3.4
 
 Su Ubuntu 14.04, certains environnement de bureau causent problème dans le mode bureau étendu. Sur MATE, le mode multi-écran est actuellement non fonctionnel, avec les 2 fenêtres d'OpenBoard (maître et élève) apparaissant sur le même écran. Sur KDE, échanger les vues maître et élève dans le menu des préférences peut amener les 2 fenêtres à apparaître sur le même écran., mais cela eut être résolu en décochant puis cochant le mode multi-écran, ou en relançant OpenBoard.
 
