@@ -19,6 +19,9 @@ This release fixes various bugs, some which appeared in v1.3.3, and some of whic
 - Fixed audio item saving (v1.3.3 bug): documents containing an audio item were saved incorrectly.
 - Desktop mode: eraser and marker preview circles now disappear when the cursor hovers over the left or right-hand toolbars, as in board mode
 
+## Known issues in version 1.3.4
+
+On Ubuntu 14.04, some desktop environments cause problems in extended desktop mode. Specifically, on MATE, multi-screen mode is currently broken, with both OpenBoard windows (control and display views) appearing on the same display. On KDE, swapping the control and display views via the preferences menu can cause both windows to appear on the same display, but this can be solved by turning multi-screen mode off and on again, or by restarting OpenBoard.
 
 ## What's new in version 1.3.3
 
