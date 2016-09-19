@@ -1,10 +1,28 @@
 ## Paquets
 
-La dernière version, 1.3.3, peut être obtenue [ici](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.3). Des installeurs sont mis à disposition pour Windows (>= 7), OS X (>= 10.9) et Ubuntu (14.04 et 16.04).
+La dernière version, 1.3.4, peut être obtenue [ici](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.4). Des installeurs sont mis à disposition pour Windows (>= 7), OS X (>= 10.9) et Ubuntu (14.04 et 16.04).
 
 Cf. [instructions d'installation](https://github.com/DIP-SEM/OpenBoard/wiki/Fr:-installation).
 
 Veuillez vous référer aux bugs connus en bas de page avant de rapporter d'éventuels bugs.
+
+## Nouveautés dans la version 1.3.4
+
+De nombreuses corrections de bugs, certains apparus avec la 1.3.3, d'autres plus anciens. 
+- OS X: le bug de l'ombre qui apparaissait en effaçant les annotations en mode Bureau est réglé.
+- Windows: l'installeur est maintenant silencieux.
+- Linux: la détection du réglage de "multi-moniteurs clonés" est réglée pour éviter que le mode multi-écran soit activé dans cette configuration [Note: il reste quelques problèmes avec le réglage multi-moniteurs sur certaines versions de Linux ; voir Bugs connus].
+- Boîte de texte: le texte ne peut plus être sélectionné ou édité quand il est marqué comme non-évitable. 
+- Boîte de texte: au chargement de la page, la boîte des texte ne garde plus le focus du clavier.
+- Panneau de la bibliothèque : le déplacement d'éléments est réglé ainsi que l'imbrication de dossiers.
+- Mode Document: les noms de dossier renommés sont correctement sauvegardés.
+- La sauvegarde des éléments audio se fait maintenant correctement (v1.3.3 bug)
+- Mode Bureau: les cercles de la gomme et du stabylo disparaissent bien quand le curseur "entre" dans la palette d'outils, comme dans le mode Tableau.
+
+## Bugs connus dans la version 1.3.4
+
+Su Ubuntu 14.04, certains environnement de bureau causent problème dans le mode bureau étendu. Sur MATE, le mode multi-écran est actuellement non fonctionnel, avec les 2 fenêtres d'OpenBoard (maître et élève) apparaissant sur le même écran. Sur KDE, échanger les vues maître et élève dans le menu des préférences peut amener les 2 fenêtres à apparaître sur le même écran., mais cela eut être résolu en décochant puis cochant le mode multi-écran, ou en relançant OpenBoard.
+
 
 ## Nouveautés dans la version 1.3.3
 
