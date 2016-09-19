@@ -7,7 +7,17 @@ See here for [installation instructions](https://github.com/DIP-SEM/OpenBoard/wi
 Please check the [list of known issues](#known-issues-in-version-130) below, before reporting a bug.
 ## What's new in version 1.3.4
 
-This release fixes various bugs, some which appeared in v1.3.3, and some of which have been around for a while. More details [here](https://github.com/DIP-SEM/OpenBoard/releases/tag/v1.3.4)
+This release fixes various bugs, some which appeared in v1.3.3, and some of which have been around for a while. 
+- OS X: fixed desktop shadow bug.
+- Windows: fixed installer so that the library installation would be silent.
+- Linux: fixed detection of "cloned" multi-monitor setups to avoid multi-screen mode being activated in this configuration. [Note: some problems remain with multi-monitor setups on some Linux versions; see Known Issues].
+- Text items: text can no longer be selected or edited if the text item is marked as non-editable.
+- Text items: on page load, text items no longer take keyboard focus.
+- Library pane: fixed moving of items.
+- Library pane: fixed nested folder issue in breadcrumbs trail.
+- Document view: fixed folder names not being saved after renaming them.
+- Fixed audio item saving (v1.3.3 bug): documents containing an audio item were saved incorrectly.
+- Desktop mode: eraser and marker preview circles now disappear when the cursor hovers over the left or right-hand toolbars, as in board mode
 
 
 ## What's new in version 1.3.3
