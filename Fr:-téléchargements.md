@@ -21,7 +21,7 @@ De nombreuses corrections de bugs, certains apparus avec la 1.3.3, d'autres plus
 
 ### Bugs connus dans la version 1.3.4
 
-Su Ubuntu 14.04, certains environnement de bureau causent problème dans le mode bureau étendu. Sur MATE, le mode multi-écran est actuellement non fonctionnel, avec les 2 fenêtres d'OpenBoard (maître et élève) apparaissant sur le même écran. Sur KDE, échanger les vues maître et élève dans le menu des préférences peut amener les 2 fenêtres à apparaître sur le même écran., mais cela eut être résolu en décochant puis cochant le mode multi-écran, ou en relançant OpenBoard.
+Sur Ubuntu 14.04, certains environnement de bureau causent problème dans le mode bureau étendu. Sur MATE, le mode multi-écran est actuellement non fonctionnel, avec les 2 fenêtres d'OpenBoard (maître et élève) apparaissant sur le même écran. Sur KDE, échanger les vues maître et élève dans le menu des préférences peut amener les 2 fenêtres à apparaître sur le même écran., mais cela eut être résolu en décochant puis cochant le mode multi-écran, ou en relançant OpenBoard.
 
 
 ## Nouveautés dans la version 1.3.3
