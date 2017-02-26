@@ -14,6 +14,7 @@
 - Correction : les groupes d'objets ne conservaient pas leurs transformations (déplacement/rotation) à l'enregistrement du document
 - Ajout d'un rayon minimum pour le rapporteur, pour qu'il ne puisse pas être redimensionné jusqu'à être inutilisable
 - Taille du compas diminuée légèrement
+- Taille minimum de l'équerre diminuée
 - Correction : un groupe déplacé en cliquant dessus directement (pas sur le cadre) perdait son déplacement à l'enregistrement
 - Correction : les objets verrouillés pouvaient être déplacés (en cliquant dessus directement, pas en déplaçant le cadre)
 - Correction : La position des groupes de traits était mal enregistrée
