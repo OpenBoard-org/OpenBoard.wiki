@@ -1,14 +1,14 @@
 **English**
 
-- [Home](https://github.com/DIP-SEM/OpenBoard/wiki)
-- [Downloads](https://github.com/DIP-SEM/OpenBoard/wiki/Downloads)
+- [Home](https://github.com/OpenBoard-org/OpenBoard/wiki)
+- [Downloads](https://github.com/OpenBoard-org/OpenBoard/wiki/Downloads)
 - Documentation
-    - [Settings](https://github.com/DIP-SEM/OpenBoard/wiki/Settings)
-
+    - [Settings](https://github.com/OpenBoard-org/OpenBoard/wiki/Settings)
+- [Changelog](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog)
 
 **Français**
 
-- [Accueil](https://github.com/DIP-SEM/OpenBoard/wiki/Fr:-accueil)
-- [Téléchargements](https://github.com/DIP-SEM/OpenBoard/wiki/Fr:-t%C3%A9l%C3%A9chargements)
+- [Accueil](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-accueil)
+- [Téléchargements](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-t%C3%A9l%C3%A9chargements)
 - Documentation
-    - [Paramètres](https://github.com/DIP-SEM/OpenBoard/wiki/Fr:-Param%C3%A8tres)
+    - [Paramètres](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Param%C3%A8tres)
