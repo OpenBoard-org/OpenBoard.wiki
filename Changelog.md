@@ -39,6 +39,13 @@ The default values are:
     CrossColorDarkBackground=#C82C2C2C
     CrossColorLightBackground=#A5E1FF
 
+### Known issues in version 1.3.5
+- Empty text items will move if they are resized by their left handle
+- Text items: cursor disappears if an image is dragged and dropped onto the text item
+- Page thumbnails, in the left-hand side pane, don't always update
+- Copy/pasted images can sometimes disappear from the document
+- Locked items can be moved if selected and moved together
+
 ## Version 1.3.4
 
 This release fixes various bugs, some which appeared in v1.3.3, and some of which have been around for a while. 
