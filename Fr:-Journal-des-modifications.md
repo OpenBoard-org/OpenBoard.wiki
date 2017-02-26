@@ -34,6 +34,14 @@ Les paramètres se trouvent sous la catégorie `Board` et sont nommés `CrossCol
 
 N.B: A = alpha (transparence); R = rouge; G = vert; B = bleu
 
+### Bugs connus dans la version 1.3.5
+
+- Un élément texte vide peut être déplacé s'il est redimensionné par sa poignée gauche
+- Lâcher une image par drag-n-drop sur une boîte de texte active peut causer la disparition du curseur
+- Les aperçus de page ne se mettent pas toujours à jour
+- Des images ajoutées à un document par copier-coller peuvent disparaître du document
+- Des éléments verrouillés peuvent être déplacés s'ils font partie d'une sélection multiple
+
 ## Version 1.3.4
 
 De nombreuses corrections de bugs, certains apparus avec la 1.3.3, d'autres plus anciens. 
