@@ -12,3 +12,4 @@
 - [Téléchargements](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-t%C3%A9l%C3%A9chargements)
 - Documentation
     - [Paramètres](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Param%C3%A8tres)
+- [Journal des modifications](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications)
