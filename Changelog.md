@@ -1,0 +1,136 @@
+## Version 1.3.5
+
+- Fixed an issue where text could be displayed at different sizes on different platforms, even with the same font and font size. From now on, a newly created or modified document should display the same on all platforms (provided one uses version 1.3.5)
+- Fixed an issue in document mode where deleting a document by drag-n-drop could make OpenBoard crash
+- Fixed a bug where media elements couldn't be selected by rubber band
+- Document mode: multiple documents can now be moved together, by drag-n-drop
+- Added a setting in the configuration files for the background grid's colour*
+- Added Basque translation (credit: Inigo Gebara)
+- Updated German translation (credit: EmPeWe)
+- Fixed the colour of the highlighter cursor in desktop mode
+- Fixed an issue where in desktop mode, the display could be cloned even if multi-display mode was deactivated
+- Fixed an issue in document mode where OpenBoard could crash when deleting pages from a document
+- Fixed an issue where groups of objects or pen strokes that had been locked would be unlocked when saving then loading the document
+- Fixed an issue where groups of objects lost their transforms (movement, rotation, scaling) when saving then loading the document
+- Specified a minimum size for the protractor, so that it can no longer be resized to an unusable size
+- Shrunk the compass slightly
+- Fixed an issue where the position of groups of pen strokes could be lost upon saving and loading the document
+- Fixed an issue where locked objects could be moved by dragging them directly (rather than by their selection frame)
+- Fixed an issue where the icons on a text box's frame could overflow from the frame, on low-resolution displays on Windows or Linux
+- Fixed an issue where OpenBoard would crash upon exiting with an empty, but modified document
+- Fixed an issue where the Open-Sankoré importer would not launch, on Windows
+
+
+(*) This allows the user to change the colour or opacity of the background grid, for example if it isn't sufficiently visible on a low-contrast display or projector. 
+The parameters can be found in the `Board` category and are named `CrossColorDarkBackground` and `CrossColorLightBackground` for the colour of the background grid on dark and light backgrounds, respectively.
+The possible values for these parameters are strings respecting any of the following formats:
+
+- #RGB 
+- #RRGGBB
+- #AARRGGBB
+- #RRRGGGBBB
+- #RRRRGGGGBBBB
+- SVG colour keywords, [as defined by W3C](https://www.w3.org/TR/SVG11/types.html#ColorKeywords)
+
+Where A = alpha (transparency); R = red; G = green; B = blue, in hexadecimal values.
+
+The default values are:
+
+    CrossColorDarkBackground=#C82C2C2C
+    CrossColorLightBackground=#A5E1FF
+
+## Version 1.3.4
+
+This release fixes various bugs, some which appeared in v1.3.3, and some of which have been around for a while. 
+- OS X: fixed desktop shadow bug.
+- Windows: fixed installer so that the library installation would be silent.
+- Linux: fixed detection of "cloned" multi-monitor setups to avoid multi-screen mode being activated in this configuration. [Note: some problems remain with multi-monitor setups on some Linux versions; see Known Issues].
+- Text items: text can no longer be selected or edited if the text item is marked as non-editable.
+- Text items: on page load, text items no longer take keyboard focus.
+- Library pane: fixed moving of items.
+- Library pane: fixed nested folder issue in breadcrumbs trail.
+- Document view: fixed folder names not being saved after renaming them.
+- Fixed audio item saving (v1.3.3 bug): documents containing an audio item were saved incorrectly.
+- Desktop mode: eraser and marker preview circles now disappear when the cursor hovers over the left or right-hand toolbars, as in board mode
+
+### Known issues in version 1.3.4
+
+On Ubuntu 14.04, some desktop environments cause problems in extended desktop mode. Specifically, on MATE, multi-screen mode is currently broken, with both OpenBoard windows (control and display views) appearing on the same display. On KDE, swapping the control and display views via the preferences menu can cause both windows to appear on the same display, but this can be solved by turning multi-screen mode off and on again, or by restarting OpenBoard.
+
+## Version 1.3.3
+
+Bug fixes related mostly to import and export of documents (in .ubz or .pdf) with a pdf item.
+
+A bug was also fixed which affected on-screen keyboard. 
+
+## Version 1.3.1
+
+A few bug fixes, mainly related to desktop interaction and multi-screen mode on Linux, as well as a reborn Google Maps widget.
+
+## Version 1.3.0
+Below is a list of the main changes since the last version (1.02.10)
+
+#### Codebase
+- Qt code migrated from version 4.8 to 5.5.
+   - Multimedia elements (video and audio) based on Qt Multimedia instead of Phonon
+- OS X: Carbon framework largely replaced by Cocoa
+- OS X: Podcast module back-end migrated from QuickTime to AV Foundation
+
+#### General
+- Support for system's on-screen keyboard on Windows and OS X (as well as Onboard on Linux)
+- 5th pen color added
+- Added image search on data.abulEdu.org and Pixabay.com
+
+#### Pages (display, saving and loading)
+- Corrected many bugs related to the display and saving of elements' positions on the page (*)
+- Corrected a scale issue with PDF documents when switching screen resolutions (scale was not preserved when opening the document on another computer)
+
+#### Graphics items
+- Added a preview circle around the eraser and highlighter
+- Color picker can now be used with the compass
+- Various enhancements for media items, including:
+   - Progress bar appears on mouse hover above a video; then auto-hides
+   - Media items can be moved by clicking the gray area beside the progress bar
+
+- "Go to content source" option removed
+- Compass size reduced
+
+#### Documents pane
+- Multiple selection is now possible (using Shift or Ctrl/Cmd)
+
+#### Minor changes
+- Linux: 
+    - OpenBoard is now installed in `/opt/openboard` instead of `/usr/local/OpenBoard-$VERSION`
+    - OpenBoard can be started from the terminal, with the `openboard` command
+    - .ubz files are opened with OpenBoard by default
+
+- New icons for .ubz files on Windows and OS X
+- New icons for "previous page"/"next page" buttons
+- New default pen colors (inc. white on white and black on black)
+- Google image search removed
+- Better handling of configuration files and document metadata files, resulting in less disk I/O
+- OS X: system print dialog offers the option of printing to PDF to OpenBoard
+- Various other bug fixes and tweaks
+
+(*) Details:
+- Corrected saving and loading of elements' z-levels
+- Corrected z-level display issues when switching pages or zooming in/out
+- Corrected position (x, y and z) assignment when duplicating elements
+- Corrected saving and loading of positions of grouped items and pen strokes
+
+## Compatibility with older versions
+While no breaking changes have been made between versions 1.02 and 1.3, we cannot necessarily guarantee that documents saved with version 1.3 will display correctly when opened in version 1.2. This is due to the many bugs that were present in version 1.02 related to the saving of elements' positions, and PDF size relative to the document, among other issues.
+
+That being said, documents created in version 1.02 should import correctly to version 1.3.
+
+Furthermore, an importer for Open-Sankoré documents up to v2.0 is provided (and has been since OpenBoard v1). Exporting documents from OpenBoard to Open-Sankoré, however, is not guaranteed to produce good results.
+
+
+## Known issues in version 1.3.0
+- Google Maps widget is broken
+- A few minor bugs with text boxes (positioning & selection)
+- OpenBoard may crash on exiting with a blank document
+- On OS X, switching from desktop mode to board mode and back causes shadows to be drawn around pen strokes, and these shadows persist if the strokes are erased. A quick fix for this is to switch again to board mode and back.
+- Exporting a document containing both a background PDF item and a marker stroke on the same page, to PDF, results in scale issues. A quick fix is to restart OpenBoard and re-open the document. It should then export correctly.
+- OS X: in desktop mode, the dock and menu bar stay hidden. 
+- ... other issues [here](https://github.com/DIP-SEM/OpenBoard/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
