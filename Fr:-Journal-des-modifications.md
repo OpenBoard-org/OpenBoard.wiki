@@ -34,7 +34,7 @@ Les paramètres se trouvent sous la catégorie `Board` et sont nommés `CrossCol
 
 N.B: A = alpha (transparence); R = rouge; G = vert; B = bleu
 
-The default values are:
+Les valeurs par défaut sont :
 
     CrossColorDarkBackground=#C82C2C2C
     CrossColorLightBackground=#A5E1FF
