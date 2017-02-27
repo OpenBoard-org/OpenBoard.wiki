@@ -34,6 +34,11 @@ Les paramètres se trouvent sous la catégorie `Board` et sont nommés `CrossCol
 
 N.B: A = alpha (transparence); R = rouge; G = vert; B = bleu
 
+The default values are:
+
+    CrossColorDarkBackground=#C82C2C2C
+    CrossColorLightBackground=#A5E1FF
+
 ### Bugs connus dans la version 1.3.5
 
 - Un élément texte vide peut être déplacé s'il est redimensionné par sa poignée gauche
