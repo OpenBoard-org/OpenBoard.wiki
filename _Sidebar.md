@@ -5,6 +5,7 @@
 - Documentation
     - [Settings](https://github.com/OpenBoard-org/OpenBoard/wiki/Settings)
 - [Changelog](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog)
+- [Roadmap](https://github.com/OpenBoard-org/OpenBoard/wiki/Roadmap)
 
 **Français**
 
