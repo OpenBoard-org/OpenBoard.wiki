@@ -14,3 +14,4 @@
 - Documentation
     - [Paramètres](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Param%C3%A8tres)
 - [Journal des modifications](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications)
+- [Feuille de route](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Feuille-de-route)
