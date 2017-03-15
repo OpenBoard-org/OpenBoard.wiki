@@ -17,6 +17,6 @@ Notre principal objectif est la correction des bugs, qui ne sont pas répertori�
 
 ## Futur (non rangé par priorité)
 
-- Elaboration de la version 64 bits sur Windows, et changement aisé entre les versions 32 / 64bit; Support de msvc2015.
+- Elaboration de la version 64 bits sur Windows, et changement aisé entre les versions 32/64bit ; support de msvc2015.
 - Structure de package plus modulaire pour Linux, par exemple pour permettre un package ".deb" propre. Utilise actuellement trop de chemins codés en dur pour les fichiers.
 - Supprimer toutes les références à Qt Webkit, qui a été supprimé à partir de Qt 5.6. Doit être remplacé par WebEngine.
