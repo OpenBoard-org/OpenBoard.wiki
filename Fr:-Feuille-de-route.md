@@ -5,18 +5,18 @@ La liste ci-dessous comprend des éléments sur lesquels nous travaillons active
 
 ## 1.3.x
 
-Notre principal objectif est la correction des bugs, qui ne sont pas répertoriés ici, mais dont certains sont répertoriés dans le [journal des modifications](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications) sous "bugs connus", avec plus dans les [issues](https://github.com/OpenBoard-org/OpenBoard/issues).
+Notre principal objectif est la correction des bugs, qui ne sont pas répertoriés ici, mais dont certains sont répertoriés dans le [journal des modifications](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications) sous "bugs connus", et d'autres dans les [issues](https://github.com/OpenBoard-org/OpenBoard/issues).
 
 ## 1.4
 
-- Podcast module on Linux [Done]
-- Resizable background grid, and ruled background [Done]
-- Improvements to stroke drawing [In progress]
-- Better UI for documents mode (allow sorting of documents by name, etc.)
-- Better page preview pane, in board mode (live preview of pages + allow dragging pages around)
+- Module Podcast sur Linux [Terminé]
+- Grille de fond redimensionnable, et fond ligné [Terminé]
+- Amélioration de la fluidité du dessin [En cours]
+- Meilleure interface utilisateur pour le mode documents (permettre le tri des documents par nom, etc.)
+- Meilleur panneau de prévisualisation de la page, en mode tableau (aperçu en direct des pages + autoriser le glissement des pages)
 
-## Future, loosely ordered by priority
+## Futur (non rangé par priorité)
 
-- Building of 64 bit version on Windows, and easy switching between 32/64bit builds; support of msvc2015
-- More modular package structure for Linux, e.g to allow "clean" .deb package. Currently relies too much on hard-coded paths for files
-- Remove all references to Qt Webkit, which was removed as of Qt 5.6. Should be replaced by WebEngine.
+- Elaboration de la version 64 bits sur Windows, et changement aisé entre les versions 32 / 64bit; Support de msvc2015.
+- Structure de package plus modulaire pour Linux, par exemple pour permettre un package ".deb" propre. Utilise actuellement trop de chemins codés en dur pour les fichiers.
+- Supprimer toutes les références à Qt Webkit, qui a été supprimé à partir de Qt 5.6. Doit être remplacé par WebEngine.
