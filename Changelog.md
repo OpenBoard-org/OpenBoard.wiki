@@ -1,3 +1,19 @@
+## Version 1.3.6
+
+- Fixed several issues relating to copy-pasting and cut-and-pasting elements from one page or document to another
+- Fixed an issue on Windows where OpenBoard could crash upon saving the document when a video was on the board 
+- Fixed an issue where pen strokes that had been erased with the eraser would reappear after saving and loading.
+- Fixed an issue where duplicating a pen stroke that had been moved could cause the new stroke to be placed in the wrong position
+- Fixed an issue where strokes could be badly placed after using the "undo" and "redo" functions
+- Fixed an issue where compass strokes were not saved (when making several strokes, only the first one was saved)
+- Fixed an issue where pages could be truncated when exporting to PDF
+- Fixed an issue where locked items could be moved when part of a multiple selection
+- (Document mode) Fixed document selection after deleting a trashed document
+- Tweaked the background grid color for the dark background
+- The mask tool can now be resized non-proportionately
+- Re-implemented automatic update checking, which will appear to users when the next version is released
+
+
 ## Version 1.3.5
 
 - Fixed an issue where text could be displayed at different sizes on different platforms, even with the same font and font size. From now on, a newly created or modified document should display the same on all platforms (provided one uses version 1.3.5)
