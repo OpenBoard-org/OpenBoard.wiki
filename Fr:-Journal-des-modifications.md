@@ -1,3 +1,18 @@
+## Version 1.3.6
+
+- Correction de plusieurs problèmes liés au copier-coller et couper-coller d'éléments d'une page ou d'un document à un(e) autre
+- Correction : sous Windows, la présence d'une vidéo sur la page pouvait faire planter OpenBoard au passage en mode document
+- Correction : l'effaçage d'un trait à la gomme était mal enregistré
+- Correction : la duplication d'un trait pouvait placer le nouveau trait à la mauvaise position
+- Correction : après utilisation des fonctions "annuler" et "rétablir", des traits pouvaient être placés à la mauvaise position
+- Correction : des traits de compas consécutifs n'étaient pas enregistrés
+- Correction : l'export PDF d'un document pouvait tronquer certaines pages
+- Correction : des éléments verrouillés pouvaient être déplacés lorsqu'ils étaient sélectionnés avec d'autres éléments
+- Correction : en mode document, correction de la sélection d'un nouveau document après suppression d'un document dans la corbeille
+- Légère amélioration de la couleur du quadrillage sur fond noir
+- L'outil masque peut désormais être redimensionné non-proportionnellement.
+- Ajout de vérification automatique des mises à jour. Ceci peut être activé sous l'onglet "A propos" dans la fenêtre de préférences, et la vérification peut être demandée manuellement via le menu principal.
+
 ## Version 1.3.5
 
 - Correction : le texte pouvait s'afficher à des tailles différentes d'une plateforme à l'autre, même avec la même police et taille de police. A partir de cette version, tout document créé ou modifié devrait s'afficher identiquement sur toutes les plateformes (tant qu'il est ouvert avec OpenBoard 1.3.5 minimum)
