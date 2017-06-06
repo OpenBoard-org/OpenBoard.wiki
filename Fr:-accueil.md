@@ -22,7 +22,7 @@ Les fonctionnalités principales d'OpenBoard comprennent:
 - De nombreux éléments qui peuvent être ajoutés au tableau, y compris des champs de texte, images, vidéos, musique et petites applications (natives ou HTML/javascript)
 - Gestion facile de ces éléments via la bibliothèque incluse
 - Des outils de recherche pour récupérer des images, vidéos et fichiers audio sur Planète Sankoré, abulEdu.org et Pixabay.com
-- Une fonction d'enregistrement d'écran (sur OS X et Windows)
+- Une fonction d'enregistrement d'écran (sur macOS et Windows)
 - Un mode bureau permettant de facilement annoter n'importe quoi même en-dehors de l'application
 - Un navigateur web integré
 - ...
