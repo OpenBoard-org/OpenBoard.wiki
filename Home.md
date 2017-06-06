@@ -7,7 +7,7 @@
 
 ## About
 
-OpenBoard is a cross-platform (Linux / Windows / OS X) interactive whiteboard application. It is currently maintained by the Education Department (DIP) of the Canton of Geneva, in Switzerland. Official site : [openboard.ch](http://openboard.ch)
+OpenBoard is a cross-platform (Linux / Windows / macOS) interactive whiteboard application. It is currently maintained by the Education Department (DIP) of the Canton of Geneva, in Switzerland. Official site : [openboard.ch](http://openboard.ch)
 
 OpenBoard is intended for use primarily in schools, and can be used both with interactive whiteboards or in a dual-screen setup with a touchscreen and secondary display.
 
@@ -21,7 +21,7 @@ Main features include:
 - Many different elements can be added to the board, including text boxes, pictures, videos, music and widgets (native or HTML/javascript)
 - Easy management of all these elements through a built-in "library" pane
 - Search tools to retrieve pictures, videos and audio from Planète Sankoré, abulEdu.org and Pixabay.com
-- Screencast function (OS X and Windows only)
+- Screencast function (macOS and Windows only)
 - Desktop mode, to easily annotate anything outside of OpenBoard
 - Integrated web browser
 - ...
