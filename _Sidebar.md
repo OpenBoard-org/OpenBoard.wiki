@@ -3,6 +3,7 @@
 - [Home](https://github.com/OpenBoard-org/OpenBoard/wiki)
 - [Downloads](https://github.com/OpenBoard-org/OpenBoard/wiki/Downloads)
 - Documentation
+    - [Build OpenBoard from source](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-from-source)
     - [Settings](https://github.com/OpenBoard-org/OpenBoard/wiki/Settings)
 - [Changelog](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog)
 - [Roadmap](https://github.com/OpenBoard-org/OpenBoard/wiki/Roadmap)
