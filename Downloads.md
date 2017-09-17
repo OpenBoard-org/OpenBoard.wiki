@@ -11,4 +11,4 @@ and [Ubuntu 16.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/
 
 
 ## Source
-See here for [installation instructions](https://github.com/DIP-SEM/OpenBoard/wiki/Install).
+See [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-from-source) for instructions on how to build OpenBoard from source code.
