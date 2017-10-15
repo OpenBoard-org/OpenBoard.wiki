@@ -24,7 +24,7 @@ There are several points to take into account when developing on Windows. As the
 
 The third-party libraries (xpdf, freetype and quazip) must be built in the same mode (release or debug) as the main OpenBoard application -- MSVC doesn't like linking a 'release' build with a 'debug' one.
 
-### Linux
+### GNU/Linux
 
 #### Ubuntu 16.04
 Below is a step-by-step guide to building OpenBoard from source. This was tested on a fresh install of Ubuntu 16.04.2.
@@ -68,12 +68,15 @@ Below is a step-by-step guide to building OpenBoard from source. This was tested
 
 Done! The executable can be found in `build/linux/release/product/OpenBoard`
 
+#### Debian 9 Stretch
+Building OpenBoard for Debian Stretch is similar to Ubuntu. Some packages have different names and Debian ships libssl 1.1 as default instaed of libssl 1.0 that is in Ubuntu. Issue https://github.com/OpenBoard-org/OpenBoard/issues/94 contains hints how to build Openboard for Debian Stretch.
+
 #### Other distributions / versions
 OpenBoard requires Qt5.5 built against gstreamer 1.0. It is recommended to use the packages provided at the beineri PPA (see below), or to compile Qt from source with the flag `-gstreamer 1.0`
 
 Building without this flag, at least as of Qt 5.5.1, will make it impossible to play media files. This is due to two Qt libraries (multimedia and webkit) being built against two different versions of gstreamer, resulting in run-time conflicts.
 
-##### Qt 5.5 Ubuntu PPA
+##### Ubuntu 14.04: Qt 5.5 Ubuntu PPA
 Qt 5.5 can be installed from the [beineri PPA](https://launchpad.net/~beineri) on Ubuntu 14.04:
 
     sudo add-apt-repository ppa:beineri/opt-qt551-trusty
