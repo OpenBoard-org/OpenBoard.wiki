@@ -1,4 +1,4 @@
-La dernière version, 1.3.6, peut être obtenue [ici](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.3.6), et la liste complète des modifications est visible [ici](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications).
+La dernière version, 1.4.0, peut être obtenue [ici](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.4.0), et la liste complète des modifications est visible [ici](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications).
 
 Voir également [la page des téléchargements sur OpenBoard.ch](http://openboard.ch/download.html)
 
