@@ -48,6 +48,9 @@ On n'explicitera pas tous les paramètres ici, puisqu'ils sont en principe clair
 #### `Board/AutoSaveIntervalInMinutes`
 Si différent de zéro, spécifie l'intervalle en minutes d'enregistrement automatique des pages. Par défaut, les pages sont enregistrées seulement lorsqu'on les quitte (i.e, au passage à la page précédente ou suivante), *si* elles ont été modifiées. Ce paramètre permet de les enregistrer également toutes les X minutes. Les paramètres sont enregistrés à ce moment-là aussi. (Sinon, ils sont enregistrés seulement à la fermeture d'OpenBoard.)
 
+#### `App/HideCheckForSoftwareUpdate`
+Si vrai, l'option permettant de vérifier si une nouvelle mise à jour est disponible n'apparaît pas dans le menu OpenBoard
+
 #### `App/PageCacheSize`
 Le nombre de pages qu'OpenBoard garde en mémoire pour accélérer le passage d'une page à l'autre. Une valeur basse résultera en moins d'utilisation de mémoire vive, mais plus de lectures et écritures disque. (Valeur par défaut: 20)
 
