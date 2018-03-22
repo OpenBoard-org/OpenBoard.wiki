@@ -1,3 +1,61 @@
+## Version 1.4.0
+### Nouvelles fonctionnalités
+#### Lissage des traits de stylo et surligneur 
+Un important travail de lissage et de simplification des traits a été effectué pour réduire la complexité des tracés et donner plus de fluidité à l’écriture. La taille des nouveaux documents OpenBoard annotés est ainsi fortement réduite.
+#### Taille du quadrillage de fond d’écran ajustable
+La fenêtre de sélection d’arrière-plan offre l’option d’un fond ligné ainsi que l’ajustement de l’espacement du quadrillage ou des lignes.
+Cette option est enregistrée dans chaque page du document et la création d’une nouvelle page quadrillée garde le quadrillage choisi précédemment. Mais il est aussi possible d’avoir des fonds de tailles différentes pour chaque page d’un document. Un bouton permet de revenir à l’espacement par défaut d’OpenBoard.
+Cette taille est initialisée au démarrage d’OpenBoard pour correspondre à environ 1cm à l’écran. La taille en pixels dépend donc de la résolution de l’écran sur lequel OpenBoard est lancé. Mais dès ce moment, c’est la taille en pixels qui est enregistrée et utilisée. Contrairement aux versions précédentes d’OpenBoard, la taille du quadrillage par rapport au contenu de la page est donc conservée lors de l’import d’un document sur une autre machine. 
+Les outils de géométrie (règle, triangle et compas) sont également ajustés selon la taille du quadrillage, pour qu’un carré corresponde à 1cm sur l’outil. 
+#### Onglet Quadrillage dans les préférences 
+Il est maintenant possible de choisir la couleur (parmi une liste) et l’intensité du quadrillage pour les arrière-plans blancs et noirs. Le réglage de l'intensité n'est pas effectif pour des niveaux de zoom inférieurs à ~0,7.
+#### Module « podcast » (enregistrement d’écran) sur Linux
+L’enregistrement d’écran débarque enfin sur Linux, avec une interface identique aux versions Windows et MacOS. L’encodage de la vidéo se fait au moyen des librairies ffmpeg, au format h264 / AAC dans un conteneur MP4
+#### Simplification de l’accès aux objets de la librairie
+Suppression de la vue détaillée pour les apps, les interactivités, les images, les sons, les vidéos. Ces éléments sont simplement glissés depuis le tiroir de la librairie. Pour les images en fond de page, cela se fait via le menu de l’image après l’avoir glissée sur la page. 
+#### Chemin de fer
+Les vignettes peuvent maintenant être réordonnées avec le stylet / la souris, d’où la disparition des boutons flèche haut et flèche bas. La taille des icônes de suppression et duplication a été doublée.
+#### Outil crayon
+Dès une certaine taille (fixée dans les préférences), il y a un cercle pointillé représentatif.
+#### Mise à jour
+La réactivation de la fonction indiquant la disponibilité d’une mise à jour (dès la 1.3.6) a fait apparaître une ligne dans le menu d’OpenBoard (Contrôler la mise à jour). Cette ligne n’est pas utile en situation d’école et un nouveau paramètre dans le fichier de configuration permet de la supprimer.
+#### Widgets Planète-Sankore
+Le site planete-sankore.org n'étant plus accessible, les apps de recherche de médias (image, audio, vidéo et  flash) ont dû être supprimées.
+
+### Corrections
+#### Hand tool
+Zoom et déplacement : au sein d’un document, seul le zoom d’une page donnée était conservé, pas le déplacement par l’outil main dans la page. 
+#### Ecran étendu
+Il y avait perte de la propriété de visibilité / invisibilité en mode écran étendu.
+#### Verrouillage et visibilité 
+Plusieurs corrections apportées sur des groupes contenant des objets invisibles ou verrouillés.
+#### Boîtes de texte
+* le redimensionnement par la poignée gauche d'une boite de texte vide causait un déplacement de la boîte.
+* perte de curseur en glissant une image ou une forme sur une boîte de texte alors que le curseur était actif.
+* crash en saisissant la boîte de texte avec l'outil texte sur la bordure et en le déplaçant.
+#### Compas
+Crash en effaçant une partie d'un trait de compas ainsi que la croix centrale (d'un seul coup de gomme)
+#### Mode Document
+Il y avait une perte de données dans le cas où il n’y avait qu’un document.
+
+
+### Problèmes connus
+#### Module podcast Linux
+   * La performance est fortement dépendante de la configuration, éviter donc les trop hautes résolutions sur des machines peu performantes. 
+   * Les dernières images d’un enregistrement peuvent ne pas être ajoutées à la vidéo.
+   * Enregistrement lent en mode bureau. 
+  
+#### Module podcast Mac
+   * Le son se répète parfois en boucle. 
+   * Problèmes de désynchronisation son et image si l’utilisateur interrompt ses annotations.
+
+#### Internal web navigator
+Nombreuses erreurs, particulièrement avec les sites en https. La question se posera dans un avenir proche du maintien ou non, pour des raisons de sécurité, du navigateur interne.
+
+#### Perte de données
+La plupart des erreurs entraînant une perte de document ont été résolues. Toutefois, dans certains contextes (utilisation en réseau, machines lentes), certaines fonctionnalités liées à la sauvegarde de données peuvent ne pas fonctionner comme attendu. Par exemple, il est possible que la duplication d’un document se fasse avant que la demande de sauvegarde du document dupliqué ait été traitée par le processus qui en est responsable. Il faut alors supprimer la nouvelle page et rejouer l’opération.
+##
+
 ## Version 1.3.6
 
 - Correction de plusieurs problèmes liés au copier-coller et couper-coller d'éléments d'une page ou d'un document à un(e) autre
