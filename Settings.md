@@ -52,6 +52,9 @@ The settings will not all be detailed here, since they are usually quite clear a
 If a value is given here, pages will be saved automatically every X minutes. Otherwise, a page is only saved when the user switches to the previous or next page, *if* the current page has been modified since the last save.
 This auto save interval, if set, also applies to user settings. Otherwise, settings are saved only when the user exits OpenBoard.
 
+#### `App/HideCheckForSoftwareUpdate`
+If true, the "check for software update" option doesn't appear on the OpenBoard menu
+
 #### `App/PageCacheSize`
 The number of pages kept in memory to speed up page switching. A low value will result in less RAM usage, but more disk I/O. (Default value: 20)
 
