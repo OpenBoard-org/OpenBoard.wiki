@@ -51,8 +51,8 @@ Many errors, mainly on secured sites (https). The internal  web navigator may be
 
 #### Data loss
 Most issues concerning data loss have been resolved. However, in some cases (network context, slow computers), some features related to the data saving may not behave as expected. For example, it is possible for the duplication of a page to be done before the save of the duplicated page by the thread which has to perform this save. If so, you have to delete the new page and retry the duplication on the original page
-
 ##
+
 
 ## Version 1.3.6
 
