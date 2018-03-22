@@ -28,6 +28,7 @@ The  "visible on extended screen" property was not correctly persisted
 #### Locking and visibility properties
 Several corrections have been added to improve their behavior on object groups.
 #### Text box
+* Resizing, using the left handle, was moving the text box
 * You could lose the cursor by dragging an image or a shape on a text box.
 * OpenBoard could crash, while trying to select a text box by its border with the text tool selected. 
 #### Compass
