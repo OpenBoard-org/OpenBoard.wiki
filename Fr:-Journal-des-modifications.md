@@ -2,6 +2,8 @@
 ### Nouvelles fonctionnalités
 #### Lissage des traits de stylo et surligneur 
 Un important travail de lissage et de simplification des traits a été effectué pour réduire la complexité des tracés et donner plus de fluidité à l’écriture. La taille des nouveaux documents OpenBoard annotés est ainsi fortement réduite.
+#### Simplification de l’accès aux objets de la librairie
+Suppression de la vue détaillée pour les apps, les interactivités, les images, les sons, les vidéos. Ces éléments sont simplement glissés depuis le tiroir de la librairie. Pour placer maintenant une image en fond de page, la glisser sur la page puis utiliser le menu de l’image.
 #### Taille du quadrillage de fond d’écran ajustable
 La fenêtre de sélection d’arrière-plan offre l’option d’un fond ligné ainsi que l’ajustement de l’espacement du quadrillage ou des lignes.
 Cette option est enregistrée dans chaque page du document et la création d’une nouvelle page quadrillée garde le quadrillage choisi précédemment. Mais il est aussi possible d’avoir des fonds de tailles différentes pour chaque page d’un document. Un bouton permet de revenir à l’espacement par défaut d’OpenBoard.
@@ -9,12 +11,10 @@ Cette taille est initialisée au démarrage d’OpenBoard pour correspondre à e
 Les outils de géométrie (règle, triangle et compas) sont également ajustés selon la taille du quadrillage, pour qu’un carré corresponde à 1cm sur l’outil. 
 #### Onglet Quadrillage dans les préférences 
 Il est maintenant possible de choisir la couleur (parmi une liste) et l’intensité du quadrillage pour les arrière-plans blancs et noirs. Le réglage de l'intensité n'est pas effectif pour des niveaux de zoom inférieurs à ~0,7.
-#### Module « podcast » (enregistrement d’écran) sur Linux
-L’enregistrement d’écran débarque enfin sur Linux, avec une interface identique aux versions Windows et MacOS. L’encodage de la vidéo se fait au moyen des librairies ffmpeg, au format h264 / AAC dans un conteneur MP4
-#### Simplification de l’accès aux objets de la librairie
-Suppression de la vue détaillée pour les apps, les interactivités, les images, les sons, les vidéos. Ces éléments sont simplement glissés depuis le tiroir de la librairie. Pour les images en fond de page, cela se fait via le menu de l’image après l’avoir glissée sur la page. 
 #### Chemin de fer
 Les vignettes peuvent maintenant être réordonnées avec le stylet / la souris, d’où la disparition des boutons flèche haut et flèche bas. La taille des icônes de suppression et duplication a été doublée.
+#### Module « podcast » (enregistrement d’écran) sur Linux
+L’enregistrement d’écran débarque enfin sur Linux, avec une interface identique aux versions Windows et MacOS. L’encodage de la vidéo se fait au moyen des librairies ffmpeg, au format h264 / AAC dans un conteneur MP4 
 #### Outil crayon
 Dès une certaine taille (fixée dans les préférences), il y a un cercle pointillé représentatif.
 #### Mise à jour
@@ -22,7 +22,7 @@ La réactivation de la fonction indiquant la disponibilité d’une mise à jour
 #### Widgets Planète-Sankore
 Le site planete-sankore.org n'étant plus accessible, les apps de recherche de médias (image, audio, vidéo et  flash) ont dû être supprimées.
 #### Widget Horloge
-Le Widget Horloge présent dans Open-Sankore a été ajoutée à la bibliothèque.
+Le Widget Horloge présent dans Open-Sankore a été ajouté à la bibliothèque.
 
 ### Corrections
 #### Hand tool
