@@ -21,6 +21,8 @@ Dès une certaine taille (fixée dans les préférences), il y a un cercle point
 La réactivation de la fonction indiquant la disponibilité d’une mise à jour (dès la 1.3.6) a fait apparaître une ligne dans le menu d’OpenBoard (Contrôler la mise à jour). Cette ligne n’est pas utile en situation d’école et un nouveau paramètre dans le fichier de configuration permet de la supprimer.
 #### Widgets Planète-Sankore
 Le site planete-sankore.org n'étant plus accessible, les apps de recherche de médias (image, audio, vidéo et  flash) ont dû être supprimées.
+#### Widget Horloge
+Le Widget Horloge présent dans Open-Sankore a été ajoutée à la bibliothèque.
 
 ### Corrections
 #### Hand tool
