@@ -23,21 +23,14 @@ Because planete-sankore.org is down, the research applications (image, audio, vi
 The Clock widget used in Open-Sankore has been added to the library.
 
 ### Bug fixes
-#### Hand tool
-The state of the zoom was persisted on each page, but not the state of the position of the view. Now both are.
-#### Extended screen 
-The  "visible on extended screen" property was not correctly persisted.
-#### Locking and visibility properties
-Several corrections have been added to improve their behavior on object groups.
-#### Text box
-* Resizing, using the left handle, was causing unexpected text box moving
-* You could lose the cursor by dragging an image or a shape on a text box.
-* OpenBoard could crash, while trying to select a text box by its border with the text tool selected. 
-#### Compass
-OpenBoard could crash when erasing part of a stroke, drawn with the compass, and the center cross, simultaneously.
-#### Document mode
-You could lose data if you had only one document on the main directory.
-
+- The state of the zoom was persisted on each page, but not the state of the position of the view. Now both are.
+- The "visible on extended screen" property was not correctly persisted.
+- Several corrections have been added to improve their behavior on object groups.
+- Text box : resizing, using the left handle, was causing unexpected text box moving
+- Text box : you could lose the cursor by dragging an image or a shape on a text box.
+- Text box : OpenBoard could crash, while trying to select a text box by its border with the text tool selected. 
+- OpenBoard could crash when erasing part of a stroke, drawn with the compass, and the center cross, simultaneously.
+- You could lose data if you had only one document on the main directory.
 
 ### Known Issues
 #### Podcast module on Linux 
