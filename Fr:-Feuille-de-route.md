@@ -15,6 +15,7 @@ Notre principal objectif est la correction des bugs, qui ne sont pas répertori�
 
 ## 1.5
 - Meilleure interface utilisateur pour le mode documents (permettre le tri des documents par nom, etc.)
+- ...
 
 ## Futur (non rangé par priorité)
 - Elaboration de la version 64 bits sur Windows, et changement aisé entre les versions 32/64 bits ; support de msvc2015.
