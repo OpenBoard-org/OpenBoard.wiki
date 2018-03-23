@@ -20,8 +20,8 @@ Main features include:
 - Drawing tools (pen, highlighter)
 - Many different elements can be added to the board, including text boxes, pictures, videos, music and widgets (native or HTML/javascript)
 - Easy management of all these elements through a built-in "library" pane
-- Search tools to retrieve pictures, videos and audio from Planète Sankoré, abulEdu.org and Pixabay.com
-- Screencast function (macOS and Windows only)
+- Search tools to retrieve pictures from abulEdu.org and Pixabay.com
+- Screencast function
 - Desktop mode, to easily annotate anything outside of OpenBoard
 - Integrated web browser
 - ...
