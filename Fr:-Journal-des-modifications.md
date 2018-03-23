@@ -25,21 +25,14 @@ Le site planete-sankore.org n'étant plus accessible, les apps de recherche de m
 Le Widget Horloge présent dans Open-Sankore a été ajouté à la bibliothèque.
 
 ### Corrections
-#### Hand tool
-Zoom et déplacement : au sein d’un document, seul le zoom d’une page donnée était conservé, pas le déplacement par l’outil main dans la page. 
-#### Ecran étendu
-Il y avait perte de la propriété de visibilité / invisibilité en mode écran étendu.
-#### Verrouillage et visibilité 
-Plusieurs corrections apportées sur des groupes contenant des objets invisibles ou verrouillés.
-#### Boîtes de texte
-* le redimensionnement par la poignée gauche d'une boite de texte vide causait un déplacement de la boîte.
-* perte de curseur en glissant une image ou une forme sur une boîte de texte alors que le curseur était actif.
-* crash en saisissant la boîte de texte avec l'outil texte sur la bordure et en le déplaçant.
-#### Compas
-Crash en effaçant une partie d'un trait de compas ainsi que la croix centrale (d'un seul coup de gomme)
-#### Mode Document
-Il y avait une perte de données dans le cas où il n’y avait qu’un document.
-
+- Zoom et déplacement : au sein d’un document, seul le zoom d’une page donnée était conservé, pas le déplacement par l’outil main dans la page. 
+- Il y avait perte de la propriété de visibilité / invisibilité en mode écran étendu. 
+- Plusieurs corrections apportées sur des groupes contenant des objets invisibles ou verrouillés.
+- Boîtes de texte : le redimensionnement par la poignée gauche d'une boite de texte vide causait un déplacement de la boîte.
+- Boîtes de texte : perte de curseur en glissant une image ou une forme sur une boîte de texte alors que le curseur était actif.
+- Boîtes de texte : crash en saisissant la boîte de texte avec l'outil texte sur la bordure et en le déplaçant.
+- Crash en effaçant une partie d'un trait de compas ainsi que la croix centrale (d'un seul coup de gomme)
+- Il y avait une perte de données dans le cas où il n’y avait qu’un document.
 
 ### Problèmes connus
 #### Module podcast Linux
