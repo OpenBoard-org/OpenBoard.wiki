@@ -19,6 +19,8 @@ Above a certain size (set in preferences), a circle preview appears
 A new parameter in the configuration file allows to hide the "check for software update" option in the OpenBoard menu
 #### Planète-Sankore widgets
 Because planete-sankore.org is down, the research applications (image, audio, video and flash medias) had to be deleted
+#### Clock Widget
+The Clock widget used in Open-Sankore has been added to the library.
 
 ### Bug fixes
 #### Hand tool
