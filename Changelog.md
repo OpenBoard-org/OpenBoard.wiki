@@ -43,7 +43,7 @@ The Clock widget used in Open-Sankore has been added to the library.
    * audio and video can be unsynchronized if the user stops his annotations
 
 #### Internal web navigator
-Many errors, mainly on secured sites (https). The internal  web navigator may be removed on a future release of OpenBoard.
+Many errors, mainly on secured sites (https). The internal  web navigator may be removed, for security reasons, on a future release of OpenBoard.
 
 #### Data loss
 Most issues concerning data loss have been resolved. However, in some cases (network context, slow computers), some features related to the data saving may not behave as expected. For example, it is possible for the duplication of a page to be done before the save of the duplicated page by the thread which has to perform this save. If so, you have to delete the new page and retry the duplication on the original page
