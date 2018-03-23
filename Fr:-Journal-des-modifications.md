@@ -8,7 +8,7 @@ Suppression de la vue détaillée pour les apps, les interactivités, les images
 La fenêtre de sélection d’arrière-plan offre l’option d’un fond ligné ainsi que l’ajustement de l’espacement du quadrillage ou des lignes.
 Cette option est enregistrée dans chaque page du document et la création d’une nouvelle page quadrillée garde le quadrillage choisi précédemment. Mais il est aussi possible d’avoir des fonds de tailles différentes pour chaque page d’un document. Un bouton permet de revenir à l’espacement par défaut d’OpenBoard.
 Cette taille est initialisée au démarrage d’OpenBoard pour correspondre à environ 1cm à l’écran. La taille en pixels dépend donc de la résolution de l’écran sur lequel OpenBoard est lancé. Mais dès ce moment, c’est la taille en pixels qui est enregistrée et utilisée. Contrairement aux versions précédentes d’OpenBoard, la taille du quadrillage par rapport au contenu de la page est donc conservée lors de l’import d’un document sur une autre machine. 
-Les outils de géométrie (règle, triangle et compas) sont également ajustés selon la taille du quadrillage, pour qu’un carré corresponde à 1cm sur l’outil. 
+Les outils de géométrie (règle, triangle et compas) sont également ajustés selon la taille du quadrillage, pour qu’un carré corresponde à 1 cm sur l’outil. 
 #### Onglet Quadrillage dans les préférences 
 Il est maintenant possible de choisir la couleur (parmi une liste) et l’intensité du quadrillage pour les arrière-plans blancs et noirs. Le réglage de l'intensité n'est pas effectif pour des niveaux de zoom inférieurs à ~0,7.
 #### Chemin de fer
