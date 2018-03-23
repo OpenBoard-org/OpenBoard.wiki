@@ -31,17 +31,17 @@ Le Widget Horloge présent dans Open-Sankore a été ajouté à la bibliothèque
 - Boîtes de texte : le redimensionnement par la poignée gauche d'une boite de texte vide causait un déplacement de la boîte.
 - Boîtes de texte : perte de curseur en glissant une image ou une forme sur une boîte de texte alors que le curseur était actif.
 - Boîtes de texte : crash en saisissant la boîte de texte avec l'outil texte sur la bordure et en le déplaçant.
-- Crash en effaçant une partie d'un trait de compas ainsi que la croix centrale (d'un seul coup de gomme)
+- Crash en effaçant une partie d'un trait de compas ainsi que la croix centrale (d'un seul coup de gomme).
 - Il y avait une perte de données dans le cas où il n’y avait qu’un document.
 
 ### Problèmes connus
 #### Module podcast Linux
-   * La performance est fortement dépendante de la configuration, éviter donc les trop hautes résolutions sur des machines peu performantes. 
+   * La performance est fortement dépendante de la configuration, éviter donc les trop hautes résolutions sur des machines peu performantes.
    * Les dernières images d’un enregistrement peuvent ne pas être ajoutées à la vidéo.
    * Enregistrement lent en mode bureau. 
   
 #### Module podcast Mac
-   * Le son se répète parfois en boucle. 
+   * Le son se répète parfois en boucle.
    * Problèmes de désynchronisation son et image si l’utilisateur interrompt ses annotations.
 
 #### Internal web navigator
