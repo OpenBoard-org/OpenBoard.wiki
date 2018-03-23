@@ -7,12 +7,14 @@ The list below includes some items we are actively working on or have planned to
 Our main focus is on fixing bugs, which are not listed here but some of which are listed in the [changelog](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog) under "known issues", with more in the issues.
 
 ## 1.4
+- Podcast module on Linux
+- Resizable background grid, and ruled background
+- Improvements to stroke drawing
+- Better page preview pane, in board mode (allow dragging pages around)
 
-- Podcast module on Linux [Done]
-- Resizable background grid, and ruled background [Done]
-- Improvements to stroke drawing [In progress]
+## 1.5
 - Better UI for documents mode (allow sorting of documents by name, etc.)
-- Better page preview pane, in board mode (live preview of pages + allow dragging pages around)
+- ...
 
 ## Future, loosely ordered by priority
 
