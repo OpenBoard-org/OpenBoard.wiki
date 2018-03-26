@@ -7,7 +7,10 @@
 
 ## A propos
 
-OpenBoard est un logiciel de tableau blanc interactif multi-plateforme (Linux / Windows / macOS) maintenu actuellement par le département de l'instruction publique (DIP) de l'État de Genève, en Suisse. Site officiel : [openboard.ch](http://openboard.ch)
+OpenBoard est un logiciel de tableau blanc interactif multi-plateforme (Linux / Windows / macOS) maintenu actuellement par le département de l'instruction publique (DIP) de l'État de Genève, en Suisse. 
+Site officiel : [openboard.ch](http://openboard.ch)
+Twitter : https://twitter.com/openboard_org
+
 
 Il est conçu principalement pour être utilisé dans des écoles, et est compatible avec toutes sortes de configurations (tableau numérique interactif, écran tactile + écran secondaire, ...).
 
