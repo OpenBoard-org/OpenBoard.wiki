@@ -44,7 +44,7 @@ Le Widget Horloge présent dans Open-Sankore a été ajouté à la bibliothèque
    * Le son se répète parfois en boucle.
    * Problèmes de désynchronisation son et image si l’utilisateur interrompt ses annotations.
 
-#### Internal web navigator
+#### Navigateur web interne
 Nombreuses erreurs, particulièrement avec les sites en https. La question se posera dans un avenir proche du maintien ou non, pour des raisons de sécurité, du navigateur interne.
 
 #### Perte de données
