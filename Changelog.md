@@ -2,6 +2,8 @@
 ### New features
 #### Simplified drawing
 An important work has been done on strokes to reduce their complexity and give more fluidity to drawing. The weight of new OpenBoard documents is indeed greatly reduced.
+#### Simplified access to the objects of the library
+The detailed view has been deleted for apps, interactivities, images, sounds and videos. You can simply drag and drop these elements from the library tab. To set as background an image, it is now done via the image menu after it has been dropped to the page.
 #### Size of the background grid
 You can now adjust it in the background window, with the option of a lined background.
 This new parameter can be set for each page of a document. A new page is set with the background settings of the current page. A new button on the background window resets the grid size to its default value. When OpenBoard starts, the size is initialized to represent approximately 1 cm on the screen. Indeed, the size of the grid is preserved while importing a document on another computer. Geometry tools have been adjusted to fit this initialization.
