@@ -13,6 +13,19 @@ Notre principal objectif est la correction des bugs, qui ne sont pas répertori�
 - Amélioration de la fluidité du dessin
 - Meilleur panneau de prévisualisation des pages, en mode tableau (autoriser le glissement des pages)
 
+## 1.4.1
+- Module podcast corrigé pour macOS
+- Mise à jour des widgets Calculatrice et GraphMe
+- Modification du paquet d'installation pour Ubuntu 16.04
+- Nouvelle traduction en galicien et correction en espagnol
+- Bouton Dupliquer pour le Masque
+- Correction pour le clavier virtuel sur Windows 10
+- Nouvel élément dans les préférences pour pouvoir inverser l'ordre si 2 écrans projetés
+
+## 1.4.2
+- version pour Ubuntu 18.04
+- ...
+
 ## 1.5
 - Meilleure interface utilisateur pour le mode documents (permettre le tri des documents par nom, etc.)
 - ...
