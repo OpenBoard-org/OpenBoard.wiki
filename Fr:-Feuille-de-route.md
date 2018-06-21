@@ -19,7 +19,6 @@ Notre principal objectif est la correction des bugs, qui ne sont pas répertori�
 - Modification du paquet d'installation pour Ubuntu 16.04
 - Nouvelle traduction en galicien et correction en espagnol
 - Bouton Dupliquer pour le Masque
-- Correction pour le clavier virtuel sur Windows 10
 - Nouvel élément dans les préférences pour pouvoir inverser l'ordre si 2 écrans projetés
 
 ## 1.4.2
