@@ -6,7 +6,7 @@ The list below includes some items we are actively working on or have planned to
 
 Our main focus is on fixing bugs, which are not listed here but some of which are listed in the [changelog](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog) under "known issues", with more in the issues.
 
-## 1.4
+## 1.4 (22.3.2018)
 - Podcast module on Linux
 - Resizable background grid, and ruled background
 - Improvements to stroke drawing
