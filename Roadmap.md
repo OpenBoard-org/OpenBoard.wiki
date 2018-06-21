@@ -12,6 +12,19 @@ Our main focus is on fixing bugs, which are not listed here but some of which ar
 - Improvements to stroke drawing
 - Better page preview pane, in board mode (allow dragging pages around)
 
+## 1.4.1
+- Podcast module corrected for macOS
+- Updated Calculator and GraphMe widgets
+- Modification of the installation package for Ubuntu 16.04
+- New translation into Galician and correction for Spanish
+- Duplicate Button for the Mask
+- Fix for the virtual keyboard on Windows 10
+- New item in the preferences to be able to reverse the order if 2 projected screens
+
+## 1.4.2
+- version for Ubuntu 18.04
+- ...
+
 ## 1.5
 - Better UI for documents mode (allow sorting of documents by name, etc.)
 - ...
