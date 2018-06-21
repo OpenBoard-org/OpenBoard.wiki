@@ -7,7 +7,7 @@ La liste ci-dessous comprend des éléments sur lesquels nous travaillons active
 
 Notre principal objectif est la correction des bugs, qui ne sont pas répertoriés ici, mais dont certains sont répertoriés dans le [journal des modifications](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications) sous "bugs connus", et d'autres dans les [issues](https://github.com/OpenBoard-org/OpenBoard/issues).
 
-## 1.4
+## 1.4 (22.3.2018)
 - Module Podcast sur Linux 
 - Grille de fond redimensionnable, et fond ligné
 - Amélioration de la fluidité du dessin
