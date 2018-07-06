@@ -1,8 +1,8 @@
 ## Version 1.4.1
 ### Nouvelles fonctionnalités
 * Le module podcast utilise maintenant la bibliothèque FFMPEG sous Mac
-* Nouveau widget QR code (grâce à basilstotz)
 * Nouvelle version du widget Calculator
+* Nouveau widget QR code (grâce à basilstotz)
 * Nouvelle traduction en Galicien
 * Nouvelle option dans les préférence permettant d'inverser l'ordre de deux écrans projetés (option cachée par défaut)
 * Le widget Mask peut maintenant être dupliqué, comme les autres widgets
