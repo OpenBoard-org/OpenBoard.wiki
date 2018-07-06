@@ -1,3 +1,15 @@
+## Version 1.4.1
+### Nouvelles fonctionnalités
+* Le module podcast utilise maintenant la bibliothèque FFMPEG sous Mac
+* Nouveau Widget (QR code)
+* Nouvelle traduction en Galicien
+* Nouvelle option dans les préférence permettant d'inverser l'ordre de deux écrans projetés (option cachée par défaut)
+### Corrections
+* Le son d'un podcast ne devrait plus boucler sur des enregistrements trop longs
+* Modification script d'installation pour Ubuntu 16.04 (meilleure gestion de dépendances)
+* Corrections pour la traduction en espagnol
+* Le widget Mask peut maintenant être dupliqué, comme les autres widgets.
+
 ## Version 1.4.0
 ### Nouvelles fonctionnalités
 #### Lissage des traits de stylo et surligneur 
