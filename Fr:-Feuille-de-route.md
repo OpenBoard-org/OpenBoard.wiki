@@ -13,9 +13,9 @@ Notre principal objectif est la correction des bugs, qui ne sont pas répertori�
 - Amélioration de la fluidité du dessin
 - Meilleur panneau de prévisualisation des pages, en mode tableau (autoriser le glissement des pages)
 
-## 1.4.1
+## 1.4.1 (6.7.2018)
 - Module podcast corrigé pour macOS
-- Mise à jour des widgets Calculatrice et GraphMe, nouveau widget (QR code)
+- Mise à jour du widget Calculatrice, nouveau widget (QR code)
 - Modification du paquet d'installation pour Ubuntu 16.04
 - Nouvelle traduction en galicien et correction en espagnol
 - Bouton Dupliquer pour le Masque
