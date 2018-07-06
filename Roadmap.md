@@ -12,9 +12,9 @@ Our main focus is on fixing bugs, which are not listed here but some of which ar
 - Improvements to stroke drawing
 - Better page preview pane, in board mode (allow dragging pages around)
 
-## 1.4.1
-- Podcast module corrected for macOS
-- Updated Calculator and GraphMe widgets, new widget (QR code)
+## 1.4.1 (6.7.2018)
+- Podcast module corrected for macOS and using the FFMPEG library
+- Updated Calculator widget, new widget (QR code)
 - Modification of the installation package for Ubuntu 16.04
 - New translation into Galician and correction for Spanish
 - Duplicate Button for the Mask 
