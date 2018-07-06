@@ -1,7 +1,7 @@
 ## Version 1.4.1
 ### New features
 * Podcast module for Mac is now using the FFMPEG library 
-* New widget (QR code)
+* New widget QR code (thanks to basilstotz)
 * New version of Calculator widget
 * New translation into Galician
 * New option in the preferences to be able to reverse the order if 2 projected screens (hidden by default)
