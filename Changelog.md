@@ -1,6 +1,6 @@
 ## Version 1.4.1
 ### New features
-* Podcast module is now using the FFMPEG library
+* Podcast module for Mac is now using the FFMPEG library 
 * New widget (QR code)
 * New translation into Galician
 * New option in the preferences to be able to reverse the order if 2 projected screens (hidden by default)
