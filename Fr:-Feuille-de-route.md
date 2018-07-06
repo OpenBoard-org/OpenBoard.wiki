@@ -23,7 +23,7 @@ Notre principal objectif est la correction des bugs, qui ne sont pas répertori�
 
 ## 1.4.2
 - version pour Ubuntu 18.04
-- ...
+- Intégration de la nouvelle version du widget GraphMe
 
 ## 1.5
 - Meilleure interface utilisateur pour le mode documents (permettre le tri des documents par nom, etc.)
