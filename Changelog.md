@@ -1,3 +1,15 @@
+## Version 1.4.1
+### New features
+Podcast module is now using the FFMPEG library
+New widget (QR code)
+New translation into Galician
+New option in the preferences to be able to reverse the order if 2 projected screens (hidden by default)
+### Bug Fixes
+Podcast audio should no longer loop when recording a long session
+Modification of the installation package for Ubuntu 16.04
+Correction for the Spanish translation
+The Mask widget can now be duplicated, like other widgets
+
 ## Version 1.4.0
 ### New features
 #### Simplified drawing
