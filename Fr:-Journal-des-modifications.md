@@ -5,7 +5,7 @@
 * Nouvelle traduction en Galicien
 * Nouvelle option dans les préférence permettant d'inverser l'ordre de deux écrans projetés (option cachée par défaut)
 ### Corrections
-* Le son d'un podcast ne devrait plus boucler sur des enregistrements trop longs
+* Le son d'un podcast ne devrait plus boucler sur des enregistrements longs
 * Modification script d'installation pour Ubuntu 16.04 (meilleure gestion de dépendances)
 * Corrections pour la traduction en espagnol
 * Le widget Mask peut maintenant être dupliqué, comme les autres widgets.
