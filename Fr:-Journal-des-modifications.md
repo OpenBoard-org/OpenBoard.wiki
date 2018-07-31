@@ -4,7 +4,7 @@
 * Nouvelle version du widget Calculator
 * Nouveau widget QR code (grâce à basilstotz)
 * Nouvelle traduction en Galicien
-* Nouvelle option dans les préférence permettant d'inverser l'ordre de deux écrans projetés (option cachée par défaut)
+* Nouvelle option dans les préférences permettant d'inverser l'ordre de deux écrans projetés (option cachée par défaut)
 * Le widget Mask peut maintenant être dupliqué, comme les autres widgets
 ### Corrections
 * Le son d'un podcast ne devrait plus boucler sur des enregistrements longs
