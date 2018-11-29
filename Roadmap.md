@@ -20,16 +20,19 @@ Our main focus is on fixing bugs, which are not listed here but some of which ar
 - Duplicate Button for the Mask 
 - New item in the preferences to be able to reverse the order if 2 projected screens
 
-## 1.4.2
-- version for Ubuntu 18.04
+## 1.5 (29.11.2018)
+- A whole new Document mode
+- Import/Export a folder
+- Mac Certification
+- New Translations
 - ...
 
-## 1.5
-- Better UI for documents mode (allow sorting of documents by name, etc.)
-- ...
+## 1.5.1
+- Improvements on Documents mode
+- Ubuntu 18.04 support
 
 ## Future, loosely ordered by priority
-
 - Building of 64 bit version on Windows, and easy switching between 32/64bit builds; support of msvc2015
 - More modular package structure for Linux, e.g to allow "clean" .deb package. Currently relies too much on hard-coded paths for files
 - Remove all references to Qt Webkit, which was removed as of Qt 5.6. Should be replaced by WebEngine.
+- Better handling of PDFs
