@@ -21,15 +21,20 @@ Notre principal objectif est la correction des bugs, qui ne sont pas répertori�
 - Bouton Dupliquer pour le Masque
 - Nouvel élément dans les préférences pour pouvoir inverser l'ordre si 2 écrans projetés
 
-## 1.4.2
-- version pour Ubuntu 18.04
-- Intégration de la nouvelle version du widget GraphMe
-
-## 1.5
-- Meilleure interface utilisateur pour le mode documents (permettre le tri des documents par nom, etc.)
+## 1.5 (29.11.2018)
+- Un tout nouveau mode Document
+- Importer/Exporter des dossiers
+- Certification Mac
+- Nouvelles traductions
+- Mise à jour du widget GraphMe
 - ...
+
+## 1.5.1
+- Améliorations du mode Document
+- Support d'Ubuntu 18.04 
 
 ## Futur (non rangé par priorité)
 - Elaboration de la version 64 bits sur Windows, et changement aisé entre les versions 32/64 bits ; support de msvc2015.
 - Structure de package plus modulaire pour Linux, par exemple pour permettre un package ".deb" propre. Utilise actuellement trop de chemins codés en dur pour les fichiers.
 - Supprimer toutes les références à Qt Webkit, qui a été supprimé à partir de Qt 5.6. Doit être remplacé par WebEngine.
+- Meilleure gestion des PDFs
