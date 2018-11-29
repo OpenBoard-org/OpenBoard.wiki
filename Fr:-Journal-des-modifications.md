@@ -1,3 +1,35 @@
+## Version 1.5.0
+### Nouvelles fonctionnalités
+#### Un tout nouveau mode Document
+Une refonte majeure du mode Document a été effectuée.
+
+##### Structure arborescente pour les documents
+Vous pouvez maintenant créer des structures imbriquées pour organiser votre travail. Le dossier "Documents sans titre" n'est plus pertinent et, s'il existe d'une précédente installation, peut être supprimé. Il est possible d'ajuster la taille de la zone des documents en jouant avec le séparateur vertical situé entre elle et la zone des aperçus.
+
+##### Tri des Documents 
+Les documents peuvent être triés, en utilisant le menu déroulant "Type de tri" et l’icône "Ordre de tri" à côté, par date de création, date de modification, ou ordre alphabétique. Une seconde colonne affiche la date de création ou de modification.
+
+##### Des icônes pour les dossiers et documents
+De nouveaux icônes ont été ajoutés dans la zone des documents pour améliorer la lisibilité et aider à la navigation
+
+##### Exporter/Importer un dossier
+Il est maintenant possible d'exporter un dossier entier (le dossier "Mes Documents" inclus), en utilisant la nouvelle option "Exporter au format OpenBoard (UBX)" dans le menu Exporter. Le dossier de destination pour l'importation du fichier UBX créé peut être choisi en cliquant/tapant sur le dossier où vous souhaitez voir le contenu importé.
+
+#### Certification Mac
+OpenBoard pour MacOS est maintenant signé numériquement, lui permettant d'être reconnu par Gatekeeper.
+
+#### Nouvelles traductions
+Des traductions pour l'ukrainien et le hongrois ont été amorcées et ajoutées aux langages supportés.
+
+### Corrections
+* Il n'était plus possible de redimensionner librement le masque.
+* L'onglet du panel Bibliothèque pouvait disparaître dans certains cas.
+
+### Problèmes connus
+* Cette refonte du mode Document était un développement complexe et plusieurs petits bugs cosmétiques peuvent encore se manifester, notamment des problèmes de focus.
+* Les documents dans la corbeille de votre installation OpenBoard 1.4 sont renommés _Trash:<nom> dans la version 1.5 et ne sont plus dans la corbeille. 
+* Une certaine lenteur dans le déplacement par glisser-déposer des documents/dossiers dans la nouvelle version peut être expérimentée sur MacOS 
+
 ## Version 1.4.1
 ### Nouvelles fonctionnalités
 * Le module podcast utilise maintenant la bibliothèque FFMPEG sous Mac
