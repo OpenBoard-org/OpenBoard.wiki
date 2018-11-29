@@ -21,6 +21,9 @@ OpenBoard pour MacOS est maintenant signé numériquement, lui permettant d'êtr
 #### Nouvelles traductions
 Des traductions pour l'ukrainien et le hongrois ont été amorcées et ajoutées aux langages supportés.
 
+#### Widgets
+Une nouvelle version du widget GraphMe a été intégrée.
+
 ### Corrections
 * Il n'était plus possible de redimensionner librement le masque.
 * L'onglet du panel Bibliothèque pouvait disparaître dans certains cas.
