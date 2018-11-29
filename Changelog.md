@@ -21,6 +21,10 @@ OpenBoard for macOS is now signed, allowing it to be recognized by Gatekeeper.
 #### New Translations
 Translations for Ukrainian and Hungarian has been started and added to the supported languages.
 
+#### Widgets
+A new version of the GraphMe widget has been integrated.
+
+
 ### Bug fixes
 * It was no longer possible to freely resize the mask
 * The tab on the library panel could disappear in some cases
