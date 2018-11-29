@@ -4,7 +4,7 @@
 A major overhaul of the Document mode has been carried out. 
 
 ##### Documents tree structure
-You can now create complex tree structures to organize your work. The "Untitled Folders" is no longer relevant and, if exists from a previous installation, can be deleted. You can adjust the size of the documents tree area by playing with the vertical splitter between it and the thumbnails area.
+You can now create complex tree structures to organize your work. The "Untitled Documents" folder is no longer relevant and, if exists from a previous installation, can be deleted. You can adjust the size of the documents tree area by playing with the vertical splitter between it and the thumbnails area.
 
 ##### Sortable documents
 Documents can be sorted, using the "Sort Kind" drop down list and the "Sort Order" icon beside, by creation date, modification date, or alphabetical order. A second column displays the date of creation or modification.
