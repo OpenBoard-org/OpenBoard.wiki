@@ -12,7 +12,7 @@ Documents can be sorted, using the "Sort Kind" drop down list and the "Sort Orde
 ##### Icons on Folders and Documents
 New icons have been added to the document tree structure to improve readability and help navigation
 
-#### Export/Import a folder
+##### Export/Import a folder
 You can now export an entire folder (including the "My Documents" folder), using the new option "Export to OpenBoard UBX" in the Export menu. You can choose where the import of the created UBX file is done by clicking/taping on the folder where you want the content of the UBX to be imported in. 
 
 #### Mac Certification
