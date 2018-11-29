@@ -1,3 +1,35 @@
+## Version 1.5.0
+### New features
+#### A whole new Document mode
+A major overhaul of the Document mode has been carried out. 
+
+##### Documents tree structure
+You can now create complex tree structures to organize your work. The "Untitled Folders" is no longer relevant and, if exists from a previous installation, can be deleted. You can adjust the size of the documents tree area by playing with the vertical splitter between it and the thumbnails area.
+
+##### Sortable documents
+Documents can be sorted, using the "Sort Kind" drop down list and the "Sort Order" icon beside, by creation date, modification date, or alphabetical order. A second column displays the date of creation or modification.
+
+##### Icons on Folders and Documents
+New icons have been added to the document tree structure to improve readability and help navigation
+
+#### Export/Import a folder
+You can now export an entire folder (including the "My Documents" folder), using the new option "Export to OpenBoard UBX" in the Export menu. You can choose where the import of the created UBX file is done by clicking/taping on the folder where you want the content of the UBX to be imported in. 
+
+#### Mac Certification
+OpenBoard for macOS is now signed, allowing it to be recognized by Gatekeeper.
+
+#### New Translations
+Translations for Ukrainian and Hungarian has been started and added to the supported languages.
+
+### Bug fixes
+* It was no longer possible to freely resize the mask
+* The tab on the library panel could disappear in some cases
+
+### Known issues
+* This redesign of the Documents mode was a complex development and several small cosmetic bugs may still remain, including focus issues
+* Documents in the trash of your OpenBoard 1.4 installation are renamed _Trash:<name> in the 1.5 version and no longer in the Trash. 
+* Some slow motion can be experienced in MacOS while using drag and drop in the new document tree structure.
+
 ## Version 1.4.1
 ### New features
 * Podcast module for Mac is now using the FFMPEG library 
