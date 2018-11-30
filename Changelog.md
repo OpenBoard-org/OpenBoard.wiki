@@ -12,7 +12,8 @@ Documents can be sorted, using the "Sort Kind" drop down list and the "Sort Orde
 ##### Icons on Folders and Documents
 New icons have been added to the document tree structure to improve readability and help navigation.
 
-##### The import of a ubz document is always done at its initial place in the folder hierarchy. If a document of the same name already exists there, OpenBoard displays a window to rename the imported document.
+##### Importing an ubz document
+The import of a ubz document is always done at its initial place in the folder hierarchy. If a document of the same name already exists there, OpenBoard displays a window to rename the imported document.
 
 ##### Export/Import a folder
 You can now export an entire folder (including the "My Documents" folder), using the new option "Export to OpenBoard UBX" in the Export menu. The exported hierarchy is preserved at import.
