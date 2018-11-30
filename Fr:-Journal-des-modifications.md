@@ -30,7 +30,7 @@ Une nouvelle version du widget GraphMe a été intégrée.
 
 ### Problèmes connus
 * Cette refonte du mode Document était un développement complexe et plusieurs petits bugs cosmétiques peuvent encore se manifester, notamment des problèmes de focus.
-* Les documents dans la corbeille de votre installation OpenBoard 1.4 sont renommés _Trash:<nom> dans la version 1.5 et ne sont plus dans la corbeille. 
+* Les dossiers dans la corbeille de votre installation OpenBoard 1.4 sont renommés _Trash:<nom> dans la version 1.5 et se retrouvent dans Mes Documents. Ils peuvent être mis à la corbeille. 
 * Une certaine lenteur dans le déplacement par glisser-déposer des documents/dossiers dans la nouvelle version peut être expérimentée sur MacOS 
 
 ## Version 1.4.1
