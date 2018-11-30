@@ -31,7 +31,7 @@ A new version of the GraphMe widget has been integrated.
 
 ### Known issues
 * This redesign of the Documents mode was a complex development and several small cosmetic bugs may still remain, including focus issues
-* Folders in the trash of your OpenBoard 1.4 installation are renamed _Trash:folder_name in the 1.5 version and are found in My Documents. They can put in the Trash. 
+* Folders in the trash of your OpenBoard 1.4 installation are renamed _Trash:folder_name in the 1.5 version and are found in My Documents. They can be put in the Trash. 
 * Some slow motion can be experienced in MacOS while using drag and drop in the new document tree structure.
 
 ## Version 1.4.1
