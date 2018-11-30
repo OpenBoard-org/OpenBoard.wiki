@@ -16,7 +16,7 @@ New icons have been added to the document tree structure to improve readability 
 The import of a ubz document is always done at its initial place in the folder hierarchy. If a document of the same name already exists there, OpenBoard displays a window to rename the imported document.
 
 ##### Export/Import a folder
-You can now export an entire folder (including the "My Documents" folder), using the new option "Export to OpenBoard UBX" in the Export menu. The exported hierarchy is preserved at import.
+You can now export an entire folder (including the "My Documents" folder), using the new option "Export to OpenBoard UBX" in the Export menu. The exported hierarchy is preserved at import. In this case, if documents of the same name already exist in the same places, OpenBoard displays for each of them a window for renaming the imported documents.
 
 #### Mac Certification
 OpenBoard for macOS is now signed, allowing it to be recognized by Gatekeeper.
