@@ -10,7 +10,7 @@ Vous pouvez maintenant créer des structures imbriquées pour organiser votre tr
 Les documents peuvent être triés, en utilisant le menu déroulant "Type de tri" et l’icône "Ordre de tri" à côté, par date de création, date de modification, ou ordre alphabétique. Une seconde colonne affiche la date de création ou de modification.
 
 ##### Des icônes pour les dossiers et documents
-De nouveaux icônes ont été ajoutés dans la zone des documents pour améliorer la lisibilité et aider à la navigation
+De nouveaux icônes ont été ajoutés dans la zone des documents pour améliorer la lisibilité et aider à la navigation.
 
 ##### Exporter/Importer un dossier
 Il est maintenant possible d'exporter un dossier entier (le dossier "Mes Documents" inclus), en utilisant la nouvelle option "Exporter au format OpenBoard (UBX)" dans le menu Exporter. Le dossier de destination pour l'importation du fichier UBX créé peut être choisi en cliquant/tapant sur le dossier où vous souhaitez voir le contenu importé.
