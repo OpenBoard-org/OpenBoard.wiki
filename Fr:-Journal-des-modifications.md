@@ -12,6 +12,9 @@ Les documents peuvent être triés, en utilisant le menu déroulant "Type de tri
 ##### Des icônes pour les dossiers et documents
 De nouveaux icônes ont été ajoutés dans la zone des documents pour améliorer la lisibilité et aider à la navigation.
 
+##### Importation d'un document ubz
+L’importation d’un document ubz s’effectue toujours à sa place initiale dans la hiérarchie des dossiers. Si un document du même nom existe déjà à cet endroit, OpenBoard affiche alors une fenêtre pour renommer le document importé.
+
 ##### Exporter/Importer un dossier
 Il est maintenant possible d'exporter un dossier entier (le dossier "Mes Documents" inclus), en utilisant la nouvelle option "Exporter au format OpenBoard (UBX)" dans le menu Exporter. La hiérarchie exportée est conservée à l'importation.
 
