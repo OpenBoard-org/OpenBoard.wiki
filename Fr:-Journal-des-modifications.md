@@ -13,7 +13,7 @@ Les documents peuvent être triés, en utilisant le menu déroulant "Type de tri
 De nouveaux icônes ont été ajoutés dans la zone des documents pour améliorer la lisibilité et aider à la navigation.
 
 ##### Exporter/Importer un dossier
-Il est maintenant possible d'exporter un dossier entier (le dossier "Mes Documents" inclus), en utilisant la nouvelle option "Exporter au format OpenBoard (UBX)" dans le menu Exporter. Le dossier de destination pour l'importation du fichier UBX créé peut être choisi en cliquant/tapant sur le dossier où vous souhaitez voir le contenu importé.
+Il est maintenant possible d'exporter un dossier entier (le dossier "Mes Documents" inclus), en utilisant la nouvelle option "Exporter au format OpenBoard (UBX)" dans le menu Exporter. La hiérarchie exportée est conservée à l'importation.
 
 #### Certification Mac
 OpenBoard pour MacOS est maintenant signé numériquement, lui permettant d'être reconnu par Gatekeeper.
