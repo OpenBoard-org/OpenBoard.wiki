@@ -16,7 +16,7 @@ De nouveaux icônes ont été ajoutés dans la zone des documents pour améliore
 L’importation d’un document ubz s’effectue toujours à sa place initiale dans la hiérarchie des dossiers. Si un document du même nom existe déjà à cet endroit, OpenBoard affiche une fenêtre pour renommer le document importé.
 
 ##### Exporter/Importer un dossier
-Il est maintenant possible d'exporter un dossier entier (le dossier "Mes Documents" inclus), en utilisant la nouvelle option "Exporter au format OpenBoard (UBX)" dans le menu Exporter. La hiérarchie exportée est conservée à l'importation.
+Il est maintenant possible d'exporter un dossier entier (le dossier "Mes Documents" inclus), en utilisant la nouvelle option "Exporter au format OpenBoard (UBX)" dans le menu Exporter. La hiérarchie exportée est conservée à l'importation. Dans ce cas, si des documents du même nom existent déjà aux mêmes endroits, OpenBoard affiche pour chacun d'eux une fenêtre pour renommer les documents importés.
 
 #### Certification Mac
 OpenBoard pour MacOS est maintenant signé numériquement, lui permettant d'être reconnu par Gatekeeper.
