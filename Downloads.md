@@ -1,6 +1,6 @@
 The latest version is 1.5.0. Details about this release can be found [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.5.0), and the complete list of changes is visible [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog).
 
-See also the [Downloads page on openBoard.ch (1.4.1 at this time, but will be updated soon)](http://openboard.ch/download.en.html).
+See also the [Downloads page on openBoard.ch](http://openboard.ch/download.en.html).
 
 ## Binaries
 Packages are provided for 
