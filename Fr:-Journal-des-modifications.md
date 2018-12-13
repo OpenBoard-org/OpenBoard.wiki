@@ -1,3 +1,16 @@
+## Version 1.5.1
+### Corrections
+* Le choix du fond de page n'était pas maintenu entre les pages des documents ni en quittant le logiciel.
+* La copie d’une page d’un document vers un autre situé dans un autre dossier déplaçait aussi le document. 
+* Le fichier dmg pour macOS ne s’ouvrait pas sur certaines versions de macOS.
+
+### Problèmes connus
+* Cette refonte du mode Document était un développement complexe et plusieurs petits bugs cosmétiques peuvent encore se manifester, notamment des problèmes de focus.
+* Les dossiers dans la corbeille de votre installation OpenBoard 1.4 sont renommés _Trash:nom_du_dossier dans la version 1.5 et se retrouvent dans Mes Documents. Ils peuvent être mis à la corbeille. 
+* Une certaine lenteur dans le déplacement par glisser-déposer des documents/dossiers dans la nouvelle version peut être expérimentée sur MacOS.
+* Le nouveau document créé automatiquement à l'ouverture OpenBoard, s'il n'est pas utilisé, n'est pas supprimé d’OpenBoard si un autre document a été modifié.
+
+
 ## Version 1.5.0
 ### Nouvelles fonctionnalités
 #### Un tout nouveau mode Document
