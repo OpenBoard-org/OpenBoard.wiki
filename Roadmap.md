@@ -27,9 +27,16 @@ Our main focus is on fixing bugs, which are not listed here but some of which ar
 - New Translations
 - ...
 
-## 1.5.1
+## 1.5.1 (13.12.2012)
+- The choice of the background was not maintained between the pages of the documents or when leaving the software.
+- Copying a page from one document to another located in a different folder also moved the document.
+- The dmg file for macOS did not open on some versions of macOS.
+
+
+## 1.5.2
 - Improvements on Documents mode
 - Ubuntu 18.04 support
+- Bug Fixing
 
 ## Future, loosely ordered by priority
 - Building of 64 bit version on Windows, and easy switching between 32/64bit builds; support of msvc2015
