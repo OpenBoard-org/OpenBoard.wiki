@@ -29,7 +29,12 @@ Notre principal objectif est la correction des bugs, qui ne sont pas répertori�
 - Mise à jour du widget GraphMe
 - ...
 
-## 1.5.1
+## 1.5.1 (13.12.2018)
+* Le choix du fond de page n'était pas maintenu entre les pages des documents ni en quittant le logiciel.
+* La copie d’une page d’un document vers un autre situé dans un autre dossier déplaçait aussi le document. 
+* Le fichier dmg pour macOS ne s’ouvrait pas sur certaines versions de macOS.
+
+## 1.5.2
 - Améliorations du mode Document
 - Support d'Ubuntu 18.04 
 
