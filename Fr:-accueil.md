@@ -1,4 +1,3 @@
-
 *[English page](https://github.com/DIP-SEM/OpenBoard/wiki)*
 
 ***
