@@ -23,7 +23,7 @@ Vous pouvez maintenant créer des structures imbriquées pour organiser votre tr
 Les documents peuvent être triés, en utilisant le menu déroulant "Type de tri" et l’icône "Ordre de tri" à côté, par date de création, date de modification, ou ordre alphabétique. Une seconde colonne affiche la date de création ou de modification.
 
 ##### Des icônes pour les dossiers et documents
-De nouveaux icônes ont été ajoutés dans la zone des documents pour améliorer la lisibilité et aider à la navigation.
+De nouvelles icônes ont été ajoutées dans la zone des documents pour améliorer la lisibilité et aider à la navigation.
 
 ##### Importer un document ubz
 L’importation d’un document ubz s’effectue toujours à sa place initiale dans la hiérarchie des dossiers. Si un document du même nom existe déjà à cet endroit, OpenBoard affiche une fenêtre pour renommer le document importé.
