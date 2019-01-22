@@ -3,7 +3,7 @@
 * The resizing of the Documents Mode areas is now persisted.
 ### Bug fixes
 * The new document created automatically when OpenBoard opens, if not used, is now deleted from OpenBoard even if another document has been edited.
-* OpenBoard could crash when trying to delete a page in the thumbnails view, if the user did not go to Documents Mode at least once before. 
+* OpenBoard would crash when trying to delete a page in the Board Mode, if the user did not go to Documents Mode at least once before. 
 
 ### Known issues
 * This redesign of the Documents mode was a complex development and several small cosmetic bugs may still remain, including focus issues
