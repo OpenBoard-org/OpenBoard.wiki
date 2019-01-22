@@ -30,13 +30,16 @@ Notre principal objectif est la correction des bugs, qui ne sont pas répertori�
 - ...
 
 ## 1.5.1 (13.12.2018)
-* Le choix du fond de page n'était pas maintenu entre les pages des documents ni en quittant le logiciel.
-* La copie d’une page d’un document vers un autre situé dans un autre dossier déplaçait aussi le document. 
-* Le fichier dmg pour macOS ne s’ouvrait pas sur certaines versions de macOS.
+- Le choix du fond de page n'était pas maintenu entre les pages des documents ni en quittant le logiciel.
+- La copie d’une page d’un document vers un autre situé dans un autre dossier déplaçait aussi le document. 
+- Le fichier dmg pour macOS ne s’ouvrait pas sur certaines versions de macOS.
 
-## 1.5.2
-- Améliorations du mode Document
-- Support d'Ubuntu 18.04 
+## 1.5.2 (22.01.2019)
+- Le redimensionnement des zones dans le Mode Documents est sauvegardé.
+- Corrections.
+
+## 1.5.3
+- Support d'Ubuntu 18.04
 
 ## Futur (non rangé par priorité)
 - Elaboration de la version 64 bits sur Windows, et changement aisé entre les versions 32/64 bits ; support de msvc2015.
