@@ -1,3 +1,15 @@
+## Version 1.5.2
+### Nouvelles fonctionnalités
+* Le redimensionnement des zones dans le Mode Document est maintenant sauvegardé.
+### Corrections
+* Le nouveau document créé automatiquement à l'ouverture d'OpenBoard, s'il n'est pas utilisé, est maintenant supprimé d’OpenBoard même si un autre document a été modifié.
+* OpenBoard plantait à la suppression d'une page depuis le mode Tableau, si l'utilisateur n'était pas passé au moins une fois par le Mode Document au préalable.
+
+### Problèmes connus
+* Cette refonte du mode Document était un développement complexe et plusieurs petits bugs cosmétiques peuvent encore se manifester, notamment des problèmes de focus.
+* Les dossiers dans la corbeille de votre installation OpenBoard 1.4 sont renommés _Trash:nom_du_dossier dans la version 1.5 et se retrouvent dans Mes Documents. Ils peuvent être mis à la corbeille. 
+* Une certaine lenteur dans le déplacement par glisser-déposer des documents/dossiers dans la nouvelle version peut être expérimentée sur MacOS.
+
 ## Version 1.5.1
 ### Corrections
 * Le choix du fond de page n'était pas maintenu entre les pages des documents ni en quittant le logiciel.
