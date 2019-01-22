@@ -1,3 +1,15 @@
+## Version 1.5.2
+### New Features
+* The resizing of the Documents Mode areas is now persisted.
+### Bug fixes
+* The new document created automatically when OpenBoard opens, if not used, is now deleted from OpenBoard even if another document has been edited.
+* OpenBoard could crash when trying to delete a page in the thumbnails view, if the user did not go to Documents Mode at least once before. 
+
+### Known issues
+* This redesign of the Documents mode was a complex development and several small cosmetic bugs may still remain, including focus issues
+* Folders in the trash of your OpenBoard 1.4 installation are renamed _Trash:folder_name in the 1.5 version and are found in My Documents. They can be put in the Trash. 
+* Some slow motion can be experienced in MacOS while using drag and drop in the new document tree structure.
+
 ## Version 1.5.1
 ### Bug fixes
 * The choice of the background was not maintained between the pages of the documents or when leaving the software. 
