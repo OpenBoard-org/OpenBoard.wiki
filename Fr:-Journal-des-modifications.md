@@ -1,8 +1,8 @@
 ## Version 1.5.2
 ### Nouvelles fonctionnalités
-* Le redimensionnement des zones dans le Mode Document est maintenant sauvegardé.
+* Le redimensionnement de la zone des dossiers et documents dans le Mode Document est maintenant sauvegardé.
 ### Corrections
-* Le nouveau document créé automatiquement à l'ouverture d'OpenBoard, s'il n'est pas utilisé, est maintenant supprimé d’OpenBoard même si un autre document a été modifié.
+* Le nouveau document créé automatiquement à l'ouverture d'OpenBoard, s'il n'est pas utilisé, est maintenant supprimé d’OpenBoard.
 * OpenBoard plantait à la suppression d'une page depuis le mode Tableau, si l'utilisateur n'était pas passé au moins une fois par le Mode Document au préalable.
 
 ### Problèmes connus
