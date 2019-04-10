@@ -1,6 +1,6 @@
 La dernière version, 1.5.3, peut être obtenue [ici](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.5.3), et l'historique des modifications est visible [ici](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications).
 
-Voir également [la page des téléchargements sur OpenBoard.ch (toujours en 1.5.2 pour le moment](http://openboard.ch/download.html).
+Voir également [la page des téléchargements sur OpenBoard.ch (toujours 1.5.2 pour le moment)](http://openboard.ch/download.html).
 
 ## Installeurs
 Des installeurs sont mis à disposition pour 
