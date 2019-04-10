@@ -14,8 +14,8 @@
 
 ### Problèmes connus
 * Cette refonte du mode Document était un développement complexe et plusieurs petits bugs cosmétiques peuvent encore se manifester, notamment des problèmes de focus.
-* Une certaine lenteur dans le déplacement par glisser-déposer des documents/dossiers dans la nouvelle version peut être expérimentée sur MacOS.
-* Sur OS X Yosemite (10.10), Installer la version signée pourrait ne pas fonctionner. Si tel est le cas, merci d'utiliser la version non signée fournie avec cette version 1.5.3.
+* Une certaine lenteur dans le déplacement par glisser-déposer des documents/dossiers dans la nouvelle version peut être expérimentée sur macOS.
+* Sur macOS Yosemite (10.10), installer la version signée pourrait ne pas fonctionner. Si tel est le cas, merci d'utiliser la version non signée fournie avec cette version 1.5.3.
 
 ## Version 1.5.2
 ### Nouvelles fonctionnalités
@@ -27,7 +27,7 @@
 ### Problèmes connus
 * Cette refonte du mode Document était un développement complexe et plusieurs petits bugs cosmétiques peuvent encore se manifester, notamment des problèmes de focus.
 * Les dossiers dans la corbeille de votre installation OpenBoard 1.4 sont renommés _Trash:nom_du_dossier dans la version 1.5 et se retrouvent dans Mes Documents. Ils peuvent être mis à la corbeille. 
-* Une certaine lenteur dans le déplacement par glisser-déposer des documents/dossiers dans la nouvelle version peut être expérimentée sur MacOS.
+* Une certaine lenteur dans le déplacement par glisser-déposer des documents/dossiers dans la nouvelle version peut être expérimentée sur macOS.
 
 ## Version 1.5.1
 ### Corrections
