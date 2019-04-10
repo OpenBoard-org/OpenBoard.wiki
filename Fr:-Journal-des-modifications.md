@@ -1,3 +1,22 @@
+## Version 1.5.3
+### Nouvelles fonctionnalités
+* Le support d'OpenSSL 1.1 a été ajouté pour les trois plateformes. Un grand merci à @super7ramp pour son aide.
+### Corrections
+* Des problèmes de dimensionnement pouvaient être expérimentés lors de l'exportation d'un document au format PDF.
+* Une image pouvait disparaître lors d'une duplication de page suivie de la suppression de celle-ci sur l'une des deux pages.
+* Une image pouvait disparaître lors d'une duplication de page dans le Mode Documents.
+* Lors de la duplication d'un groupe d'objets de types différents, l'ordre des couches n'était pas préservé.
+* Utiliser "Transformer en outil" sur une animation flash pouvait provoquer un crash.
+* Les pages web sécurisées ne se chargeaient pas, avec le navigateur interne sur Windows.
+* Des barres obliques pouvaient être utilisées dans les noms de dossier.
+* L'extension du fichier de traduction Ukrainien est maintenant uk, au lieu de ua. Un grand merci à @glixx de l'avoir signalé.
+
+
+### Problèmes connus
+* Cette refonte du mode Document était un développement complexe et plusieurs petits bugs cosmétiques peuvent encore se manifester, notamment des problèmes de focus.
+* Une certaine lenteur dans le déplacement par glisser-déposer des documents/dossiers dans la nouvelle version peut être expérimentée sur MacOS.
+* Sur OS X Yosemite (10.10), Installer la version signée pourrait ne pas fonctionner. Si tel est le cas, merci d'utiliser la version non signée fournie avec cette version 1.5.3.
+
 ## Version 1.5.2
 ### Nouvelles fonctionnalités
 * Le redimensionnement de la zone des dossiers et documents dans le Mode Document est maintenant sauvegardé.
