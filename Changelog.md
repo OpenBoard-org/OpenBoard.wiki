@@ -4,7 +4,7 @@
 ### Bug fixes
 * Some scaling issues could be experienced while exporting a document to PDF format. 
 * An image could be lost after a page duplication followed by the deletion of the image on one of the two pages.
-* An image could be lost after the duplication of a page in Document Mode.
+* An image could be lost after the duplication of a page in Documents Mode.
 * When duplicating grouped objects of different types, the z-order was not preserved.
 * Perform "Set As Tool" on a flash animation could result on a crash.
 * Secured web pages was not loading on Windows internal navigator.
