@@ -36,9 +36,13 @@ Notre principal objectif est la correction des bugs, qui ne sont pas répertori�
 
 ## 1.5.2 (22.01.2019)
 - Le redimensionnement des zones dans le Mode Documents est sauvegardé.
-- Corrections.
+- Corrections diverses (cf. Journal des modifications pour plus de détails)
 
-## 1.5.3
+## 1.5.3 (10.04.2019)
+- Support d'OpenSSL 1.1
+- Corrections diverses (cf. Journal des modifications pour plus de détails)
+
+## 1.5.4
 - Support d'Ubuntu 18.04
 
 ## Futur (non rangé par priorité)
