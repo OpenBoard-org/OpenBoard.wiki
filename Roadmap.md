@@ -35,9 +35,13 @@ Our main focus is on fixing bugs, which are not listed here but some of which ar
 
 ## 1.5.2 (22.01.2019)
 - Resizing of documents mode area is persisted
-- Bug Fixing
+- Bug fixing (see the changelog for more details)
 
-## 1.5.3
+## 1.5.3 (10.04.2019)
+- Support of OpenSSL 1.1
+- Bug fixing (see the changelog for more details)
+
+## 1.5.4
 - Ubuntu 18.04 support
 
 ## Future, loosely ordered by priority
