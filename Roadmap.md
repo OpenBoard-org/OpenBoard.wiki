@@ -40,12 +40,13 @@ Our main focus is on fixing bugs, which are not listed here but some of which ar
 ## 1.5.3 (10.04.2019)
 - Support of OpenSSL 1.1
 - Bug fixing (see the changelog for more details)
-
-## 1.5.4
 - Ubuntu 18.04 support
 
+## 1.5.4
+- Bug Fixes
+
 ## Future, loosely ordered by priority
-- Building of 64 bit version on Windows, and easy switching between 32/64bit builds; support of msvc2015
+- Porting OpenBoard to qt 5.9.5 (at least) with qtwebkit support. 
+- Building of 64 bit version on Windows, and easy switching between 32/64bit builds; support of msvc2017
 - More modular package structure for Linux, e.g to allow "clean" .deb package. Currently relies too much on hard-coded paths for files
-- Remove all references to Qt Webkit, which was removed as of Qt 5.6. Should be replaced by WebEngine.
 - Better handling of PDFs
