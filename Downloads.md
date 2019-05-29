@@ -10,7 +10,7 @@ and [Ubuntu 16.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/
 
 On macOS 10.10, if installing is not working with the 10.9+ package [please use this version instead](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.3/OpenBoard-1.5.3-not-signed.dmg). 
 
-On Ubuntu 18.04, an experimental release is available, see the details before considering using it : [download](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.3-ubuntu18/openboard_ubuntu_18.04_1.5.3_amd64.deb)
+On Ubuntu 18.04, an experimental release is available, see the details [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.5.3-ubuntu18) before considering using it : [download](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.3-ubuntu18/openboard_ubuntu_18.04_1.5.3_amd64.deb)
 
 ## Source
 See [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-from-source) for instructions on how to build OpenBoard from source code.
