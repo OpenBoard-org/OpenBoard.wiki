@@ -68,6 +68,16 @@ Below is a step-by-step guide to build OpenBoard from source. This was tested on
 
 Done! The executable can be found in `build/linux/release/product/OpenBoard`
 
+#### Ubuntu 18.04
+
+1. Install dependencies
+
+       sudo apt-get install git qt5-default libqt5svg5-dev libqt5webkit5-dev libqt5xmlpatterns5-dev qtscript5-dev libssl-dev libpaper-dev libmotif-dev qtmultimedia5-dev qttools5-dev libavcodec-dev libavformat-dev libswscale-dev
+
+2. Follow instructions for 16.04
+
+However, it got stalled.
+
 #### Debian 9 Stretch
 Building OpenBoard for Debian Stretch is similar to Ubuntu. Some packages have different names and Debian ships libssl 1.1 as default instaed of libssl 1.0 that is in Ubuntu. Issue https://github.com/OpenBoard-org/OpenBoard/issues/94 contains hints how to build OpenBoard for Debian Stretch.
 
