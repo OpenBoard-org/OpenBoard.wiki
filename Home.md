@@ -27,7 +27,7 @@ Main features include:
 - Screencast function
 - Desktop mode, to easily annotate anything outside of OpenBoard
 - Integrated web browser
-- ...
+
 
 
 
