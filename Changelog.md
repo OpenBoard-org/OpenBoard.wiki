@@ -1,3 +1,39 @@
+## Version 1.5.4
+### New Features
+* Added a preference in the display tab to show/hide the date column on alphabetical sort
+* Text color is inverted on background changes (white/black only)
+* Last used color is persisted if applied globally (during the same OpenBoard session)
+* Added the Bstgreek font to resources
+* Added GETypoLibre improvements (made by Neuchâtel)
+* Added 4 shapes with 'nofill' property
+* Added two options to periodically delete old documents in trash (`emptyTrashForOlderDocuments` and `emptyTrashDaysValue`)
+
+### Bug fixes
+* Improved naming behavior (now accepts "/" in documents name and replaces it with "-" for folders)
+* A crash could occur when replacing active document during import
+* Improvements in the selection of another document when the current one selected is deleted
+* Fixed an issue where the text could be in interaction mode without being selected
+* Fixed several issues regarding text boxes
+* The 'updated-at' metadata was not updating on Documents Mode when a document was moved to trash
+* Improved scrolling behavior on thumbnails view
+* Improvements on click handling on thumbnails view
+* Changed background color of the pen preview circle to make it more visible on white background
+* Renamed documents were not automatically reordered
+* On Windows, the version number was not displaying in the "Applications" panel
+* Improvements on German translation thanks to @gektor-de 
+* Fixed some typo in German translation thanks to @odo2063 
+* Fixed a massive memory leak in podcast thanks to @bartoszek 
+* Improved ffmpeg version test (distribution agnostic) thanks to @bartoszek 
+* Fixed UI with dark system themes thanks to @JBBgameich 
+* Added background color to QMenu, QPushButton and QComboBox  thanks to @JBBgameich
+* Updated Slovak translations @jrynik 
+
+
+### Known issues
+* Some slow motion can be experienced in MacOS while using drag and drop in the new document tree structure.
+* Changing font weight to bold could no work in macOS (10.14+)
+* On macOS Yosemite (10.10), installing the signed version of OpenBoard could not work. If so, please use the not signed version provided with this 1.5.4 release
+
 ## Version 1.5.3
 ### New Features
 * Support of OpenSSL 1.1 has been added on the three supported platforms. A special thanks to @super7ramp for his help. 
