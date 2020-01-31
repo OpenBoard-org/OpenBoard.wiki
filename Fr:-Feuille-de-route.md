@@ -43,11 +43,26 @@ Notre principal objectif est la correction des bugs, qui ne sont pas répertori�
 - Corrections diverses (cf. Journal des modifications pour plus de détails)
 - Support d'Ubuntu 18.04
 
-## 1.5.4
-- Corrections diverses
+## 1.5.4 (31.01.2020)
+- Une préférence a été ajoutée dans l'onglet Affichage pour afficher/cacher la colonne de date lors d'un tri alphabétique
+- La couleur d'un texte s'inverse au changement d'arrière plan (blanc/noir uniquement)
+- La dernière couleur utilisée est conservée quand appliquée globalement (jusqu'au prochain changement de document)
+- Ajout de la police d'écriture Bstgreek
+- Ajout des améliorations sur GETypoLibre (fournies par Neuchâtel)
+- Ajout de 4 formes avec la propriété 'pas de remplissage'
+- Ajout de deux options permettant la suppression périodique des document placés dans la corbeille (`emptyTrashForOlderDocuments` et `emptyTrashDaysValue`)
+- Corrections diverses (cf. Journal des modifications pour plus de détails)
+
+
+## 1.6.0
+- Qt 5.1x
+- Support de C+1x
+- Windows 64 bits
+- ffmpeg pour Windows
+- Migration de xpdf vers poppler
+- Support d'Ubuntu 20.04
+- ...
 
 ## Futur (non rangé par priorité)
-- Portage d'OpenBoard vers Qt 5.9.5 (à minima) avec qtwebkit
-- Elaboration de la version 64 bits sur Windows, et changement aisé entre les versions 32/64 bits ; support de msvc2017.
 - Structure de package plus modulaire pour Linux, par exemple pour permettre un package ".deb" propre. Utilise actuellement trop de chemins codés en dur pour les fichiers.
 - Meilleure gestion des PDFs
