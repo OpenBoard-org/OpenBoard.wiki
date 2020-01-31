@@ -1,3 +1,40 @@
+## Version 1.5.4
+### Nouvelles fonctionnalités
+* Une préférence a été ajoutée dans l'onglet Affichage pour afficher/cacher la colonne de date lors d'un tri alphabétique
+* La couleur d'un texte s'inverse au changement d'arrière plan (blanc/noir uniquement)
+* La dernière couleur utilisée est conservée quand appliquée globalement (jusqu'au prochain changement de document)
+* Ajout de la police d'écriture Bstgreek
+* Ajout des améliorations sur GETypoLibre (fournies par Neuchâtel)
+* Ajout de 4 formes avec la propriété 'pas de remplissage'
+* Ajout de deux options permettant la suppression périodique des document placés dans la corbeille (`emptyTrashForOlderDocuments` et `emptyTrashDaysValue`)
+
+### Corrections
+* Amélioration du comportement de nommage des documents ("/" est accepté pour les documents et remplacé par "-" pour les dossiers)
+* Un plantage pouvait se produire quand le document actif était écrasé à l'import
+* Améliorations dans la sélection d'un autre document quand celui actuellement sélectionné est supprimé
+* Correction d'un bug où un texte pouvait être en mode édition sans être sélectionné
+* Corrections multiples sur les boîtes de texte
+* La métadonnée 'Modifié le' ne se mettait pas à jour dans le Mode Documents quand un document était mis à la corbeille
+* Amélioration du comportement du défilement sur le chemin de fer (panel de gauche)
+* Amélioration sur la gestion des clics sur le chemin de fer (panel de gauche)
+* la Couleur de fond du cercle de prévisualisation du stylo a été changée afin d'être plus visible sur fond blanc
+* Les documents renommés n'étaient pas automatiquement réordonnés
+* Sur Windows, le numéro de version n'apparaissait pas dans le panel "Applications et fonctionnalités) 
+* Amélioration de la traduction allemande grâce à @gektor-de
+* Correction sur la traduction allemande grâce à @odo2063 
+* Correction d'une fuite mémoire importante à l'utilisation du podcast grâce à @bartoszek
+* Amélioration du test de version ffmpeg (non spécifique à une distribution) grâce à @bartoszek 
+* Correction UI pour les thèmes système sombres gràce à @JBBgameich
+* Ajout d'une couleur de fond à QMenu, QPushButton et QComboBox grâce à @JBBgameich
+* Mise à jour de la traduction slovaque grâce à @jrynik 
+
+
+### Problèmes connus
+* L'utilisation du gras sur les polices d'écriture peut ne pas fonctionner sur MacOS (10.14+)
+* Une certaine lenteur dans le déplacement par glisser-déposer des documents/dossiers dans la nouvelle version peut être expérimentée sur MacOS.
+* Sur macOS Yosemite (10.10), installer la version signée pourrait ne pas fonctionner. Si tel est le cas, merci d'utiliser la version non signée fournie avec cette version 1.5.4.
+
+
 ## Version 1.5.3
 ### Nouvelles fonctionnalités
 * Le support d'OpenSSL 1.1 a été ajouté pour les trois plateformes. Un grand merci à @super7ramp pour son aide.
