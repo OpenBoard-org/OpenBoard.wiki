@@ -2,7 +2,7 @@
 ### New Features
 * Added a preference in the display tab to show/hide the date column on alphabetical sort
 * Text color is inverted on background changes (white/black only)
-* Last used color is persisted if applied globally (during the same OpenBoard session)
+* Last used color applied globally is persisted (until the user loads another document)
 * Added the Bstgreek font to resources
 * Added GETypoLibre improvements (made by Neuchâtel)
 * Added 4 shapes with 'nofill' property
