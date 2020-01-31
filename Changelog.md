@@ -31,8 +31,8 @@
 
 ### Known issues
 * Some slow motion can be experienced in MacOS while using drag and drop in the new document tree structure.
-* Changing font weight to bold could no work in macOS (10.14+)
-* On macOS Yosemite (10.10), installing the signed version of OpenBoard could not work. If so, please use the not signed version provided with this 1.5.4 release
+* Changing font weight to bold could no work in MacOS (10.14+)
+* On MacOS Yosemite (10.10), installing the signed version of OpenBoard could not work. If so, please use the not signed version provided with this 1.5.4 release
 
 ## Version 1.5.3
 ### New Features
