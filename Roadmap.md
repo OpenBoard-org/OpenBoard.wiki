@@ -42,11 +42,25 @@ Our main focus is on fixing bugs, which are not listed here but some of which ar
 - Bug fixing (see the changelog for more details)
 - Ubuntu 18.04 support
 
-## 1.5.4
-- Bug Fixes
+## 1.5.4 (31.01.2020)
+- Added a preference in the display tab to show/hide the date column on alphabetical sort
+- Text color is inverted on background changes (white/black only)
+- Last used color applied globally is persisted (until the user loads another document)
+- Added the Bstgreek font to resources
+- Added GETypoLibre improvements (made by Neuchâtel)
+- Added 4 shapes with 'nofill' property
+- Added two options to periodically delete old documents in trash (`emptyTrashForOlderDocuments` and `emptyTrashDaysValue`)
+- Bug fixing (see the changelog for more details)
+
+## 1.6.0
+- Qt 5.1x
+- C+1x support
+- Windows 64 bits
+- ffmpeg on Windows
+- xpdf to poppler migration
+- Ubuntu 20.04 support
+- ...
 
 ## Future, loosely ordered by priority
-- Porting OpenBoard to qt 5.9.5 (at least) with qtwebkit support. 
-- Building of 64 bit version on Windows, and easy switching between 32/64bit builds; support of msvc2017
 - More modular package structure for Linux, e.g to allow "clean" .deb package. Currently relies too much on hard-coded paths for files
 - Better handling of PDFs
