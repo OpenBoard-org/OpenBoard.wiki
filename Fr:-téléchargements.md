@@ -5,7 +5,7 @@ Voir également [la page des téléchargements sur OpenBoard.ch](http://openboar
 ## Installeurs
 Des installeurs sont mis à disposition pour 
 [Windows (>= 7)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.4/OpenBoard_Installer_1.5.4.exe), 
-[macOS (>= 10.9)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.4/OpenBoard-1.5.4-signed.dmg), 
+[macOS (>= 10.11)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.4/OpenBoard-1.5.4-signed.dmg), 
 et [Ubuntu 16.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.4/openboard_ubuntu_16.04_1.5.4_amd64.deb).
 
 Sur macOS 10.10, si vous rencontrez des difficultés lors de l'installation, merci d'utiliser [cette version à la place](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.4/OpenBoard-1.5.4-not-signed.dmg).
