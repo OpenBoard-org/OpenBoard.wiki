@@ -8,7 +8,7 @@ Des installeurs sont mis à disposition pour
 [macOS (>= 10.11)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.4/OpenBoard-1.5.4-signed.dmg), 
 et [Ubuntu 16.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.4/openboard_ubuntu_16.04_1.5.4_amd64.deb).
 
-Sur macOS ≤ 10.11 et 10.15, merci d'utiliser la version non signée [cette version à la place](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.4/OpenBoard-1.5.4-not-signed.dmg).
+Sur macOS ≤ 10.11 et 10.15, merci d'utiliser la [version non signée](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.4/OpenBoard-1.5.4-not-signed.dmg).
 
 Sur Ubuntu 18.04, une version expérimentale est disponible. Lisez attentivement les détails [ici](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.5.3-ubuntu18) avant de penser à l'utiliser : [Téléchargement](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.4-ubuntu18/openboard_ubuntu_18.04_1.5.3_amd64.deb).
 
