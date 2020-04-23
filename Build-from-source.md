@@ -56,7 +56,7 @@ Below is a step-by-step guide to build OpenBoard from source. This was tested on
 
 4. Build the Open-Sankoré document importer (optional)
       
-       cd ../OpenBoard-Importer
+       cd ../../OpenBoard-Importer
        qmake OpenBoardImporter.pro -spec linux-g++
        make
 
