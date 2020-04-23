@@ -31,7 +31,7 @@ Below is a step-by-step guide to build OpenBoard from source. This was tested on
 
 1. Install dependencies
 
-       sudo apt-get install git qt5-default libqt5svg5-dev libqt5webkit5-dev libqt5xmlpatterns5-dev qtscript5-dev libssl-dev libpaper-dev libmotif-dev qtmultimedia5-dev qttools5-dev
+       sudo apt-get install git qt5-default libqt5svg5-dev libqt5webkit5-dev libqt5xmlpatterns5-dev qtscript5-dev libssl-dev libpaper-dev libmotif-dev qtmultimedia5-dev qttools5-dev libavcodec-dev libavformat-dev libswscale-dev libva-x11-2 libva-dev libsdl-console-dev libx264-dev libvpx-dev libvorbis-dev libtheora-dev libopus-dev libmp3lame-dev libfdk-aac-dev libass-dev
 
 2. Clone all three OpenBoard repositories
 
