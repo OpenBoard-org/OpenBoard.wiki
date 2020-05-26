@@ -39,7 +39,7 @@ chmod u+x qt-unified-linux-x64-3.1.1-online.run
 ```
 
 Follow the instructions and pick the <Qt_version> you want (for example 5.14.2), regarding that : 
-- no need for Web Assembly, Android compilers and sources though so you can deactivate them to reduce the amount of data installed)
+- no need for Web Assembly, Android compilers and sources though so you can deactivate them to reduce the amount of data installed
 - at the time this line is written, QtWebkit provides packages for Qt 5.14 only in their latest release, and you need to have the same version of Qt and QtWebkit. If you need another version, you'll have to compile QtWebkit by yourself.
 
 
