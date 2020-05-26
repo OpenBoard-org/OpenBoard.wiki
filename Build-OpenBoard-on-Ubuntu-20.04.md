@@ -101,8 +101,10 @@ sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev libpaper-dev 
 # C++ wrapper for ZIP/UNZIP (development files)
 sudo apt install libquazip5-dev
 
-# xcb
+# X C Binding, shape extension, development files
 sudo apt install libxcb-shape0-dev
+
+# X C Binding, xfixes extension, development files
 sudo apt install libxcb-xfixes0-dev
 
 ```
