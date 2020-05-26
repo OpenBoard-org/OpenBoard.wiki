@@ -48,7 +48,7 @@ Download QtWebKit :
 - http://download.qt.io/snapshots/ci/qtwebkit/5.212/latest/qtwebkit/
 
 For this example, we choose the qtwebkit-Linux-RHEL_7_6-GCC-Linux-RHEL_7_6-X86_64.7z binary
-- Uncompress it. And copy the folders in your Qt path (in this example /home/dev/Qt/5.13.1/gcc_64/)
+- Uncompress it. And copy the folders in your Qt path (for example /home/dev/Qt/5.14.2/gcc_64/)
 - Accept to merge the folders.
 
 
