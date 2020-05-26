@@ -21,7 +21,7 @@ git clone https://github.com/OpenBoard-org/OpenBoard-Importer.git
 ```
 
 #### Install Qt
-go to Qt downloads page and follow the instructions to download the opensource version of Qt
+Go to Qt downloads page and follow the instructions to download the opensource version of Qt
 
 - https://www.qt.io/download-open-source
 - at the bottom of the page, click on the "Download the Qt Online Installer" button
