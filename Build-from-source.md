@@ -15,7 +15,7 @@ OpenBoard can then be compiled with qmake, either in QtCreator or on the command
     qmake OpenBoard.pro -spec=macx-clang
     make
 
-(Replace macx-clang with linux-g++ or win32, depening on your platform.)
+(Replace macx-clang with linux-g++, linux-g++-64 or win32, depening on your platform.)
 
 ## Platform-specific instructions
 
@@ -42,31 +42,33 @@ Below is a step-by-step guide to build OpenBoard from source. This was tested on
 3. Build the Third-Party libraries
 
        cd OpenBoard-ThirdParty/freetype
-       qmake freetype.pro -spec linux-g++
+       qmake freetype.pro -spec linux-g++ # optionally, use linux-g++-64 for Ubuntu 20.04
        make
 
        cd ../quazip
-       qmake quazip.pro -spec linux-g++
+       qmake quazip.pro -spec linux-g++ # optionally, use linux-g++-64 for Ubuntu 20.04
        make
        cd ../xpdf/xpdf-3.04
        ./configure --with-freetype2-library="../../freetype/lib/linux" --with-freetype2-includes="../../freetype/freetype-2.6.1/include"
        cd ..
-       qmake xpdf.pro -spec linux-g++
+       qmake xpdf.pro -spec linux-g++ # optionally, use linux-g++-64 for Ubuntu 20.04
        make
 
 4. Build the Open-Sankoré document importer (optional)
       
        cd ../../OpenBoard-Importer
-       qmake OpenBoardImporter.pro -spec linux-g++
+       qmake OpenBoardImporter.pro -spec linux-g++ # optionally, use linux-g++-64 for Ubuntu 20.04
        make
 
 5. Build OpenBoard
 
        cd ../OpenBoard
-       qmake OpenBoard.pro -spec linux-g++-64
+       qmake OpenBoard.pro -spec linux-g++-64 # using Ubuntu 20.04, can appear a warning: sh: 1: Syntax error: "&" unexpected, three times each
        make    
 
-Done! The executable can be found in `build/linux/release/product/OpenBoard`
+Done! The executable can be found in `build/linux/release/product/OpenBoard`:
+
+./build/linux/release/product/OpenBoard
 
 #### Ubuntu 18.04
 
@@ -76,7 +78,17 @@ Done! The executable can be found in `build/linux/release/product/OpenBoard`
 
 2. Follow instructions for 16.04
 
-However, it got stalled.
+However, it got installed.
+
+#### Ubuntu 20.04
+
+1. Install dependencies
+
+       sudo apt-get install git qt5-default libqt5svg5-dev libqt5webkit5-dev libqt5xmlpatterns5-dev qtscript5-dev libssl-dev libpaper-dev libmotif-dev qtmultimedia5-dev qttools5-dev libavcodec-dev libavformat-dev libswscale-dev libva-x11-2 libva-dev libsdl-console-dev libx264-dev libvpx-dev libvorbis-dev libtheora-dev libopus-dev libmp3lame-dev libfdk-aac-dev libass-dev libxcb-xfixes0-dev libxcb-shape0-dev
+
+2. Follow instructions for 16.04
+
+However, it got installed.
 
 #### Debian 9 Stretch
 Building OpenBoard for Debian Stretch is similar to Ubuntu. Some packages have different names and Debian ships libssl 1.1 as default instaed of libssl 1.0 that is in Ubuntu. Issue https://github.com/OpenBoard-org/OpenBoard/issues/94 contains hints how to build OpenBoard for Debian Stretch.
