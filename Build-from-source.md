@@ -68,7 +68,7 @@ Below is a step-by-step guide to build OpenBoard from source. This was tested on
 
 Done! The executable can be found in `build/linux/release/product/OpenBoard`:
 
-./build/linux/release/product/OpenBoard
+       ./build/linux/release/product/OpenBoard
 
 #### Ubuntu 18.04
 
