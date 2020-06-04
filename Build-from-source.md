@@ -82,13 +82,7 @@ However, it got installed.
 
 #### Ubuntu 20.04
 
-1. Install dependencies
-
-       sudo apt-get install git qt5-default libqt5svg5-dev libqt5webkit5-dev libqt5xmlpatterns5-dev qtscript5-dev libssl-dev libpaper-dev libmotif-dev qtmultimedia5-dev qttools5-dev libavcodec-dev libavformat-dev libswscale-dev libva-x11-2 libva-dev libsdl-console-dev libx264-dev libvpx-dev libvorbis-dev libtheora-dev libopus-dev libmp3lame-dev libfdk-aac-dev libass-dev libxcb-xfixes0-dev libxcb-shape0-dev
-
-2. Follow instructions for 16.04
-
-However, it got installed.
+Please follow the instructions on this page => https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-20.04
 
 #### Debian 9 Stretch
 Building OpenBoard for Debian Stretch is similar to Ubuntu. Some packages have different names and Debian ships libssl 1.1 as default instaed of libssl 1.0 that is in Ubuntu. Issue https://github.com/OpenBoard-org/OpenBoard/issues/94 contains hints how to build OpenBoard for Debian Stretch.
