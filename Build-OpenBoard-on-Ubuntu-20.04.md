@@ -117,9 +117,7 @@ cd Openboard
 
 First, make sure you're on the right branch
 ```
-# At the time this line is written, you need to place yourself in the dev-qt5.1x branch
-# When 1.6.0 is released, you can avoid this part and compile from master branch
-
+# For now, you need to place yourself in the dev-qt5.1x branch. This page will be updated when 1.6 is officially released.
 git checkout dev-qt5.1x
 ```
 
