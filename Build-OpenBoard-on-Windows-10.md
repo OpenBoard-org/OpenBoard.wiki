@@ -1,3 +1,4 @@
+### Prepare your environment
 #### Install git bash
 * https://gitforwindows.org/
 
