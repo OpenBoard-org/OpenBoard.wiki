@@ -119,7 +119,7 @@ set INNO_EXE=%PROGRAMS_FILE_PATH%\Inno Setup 6\iscc.exe
  
 ```
 
-Then, launch the packaging
+#### Launch the packaging
 ```
 release.win7.vc9.bat
 ```
