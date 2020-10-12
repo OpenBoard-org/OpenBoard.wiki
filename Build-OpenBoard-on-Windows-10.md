@@ -1,7 +1,3 @@
-# How to build OpenBoard
-
-## Windows 10
-### Prepare your environement
 #### Install git bash
 * https://gitforwindows.org/
 
