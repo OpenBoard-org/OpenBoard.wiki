@@ -1,3 +1,4 @@
+### Prepare your environment
 #### Install git
 ```
 sudo apt install git
@@ -109,7 +110,7 @@ sudo apt install libxcb-xfixes0-dev
 
 ```
 
-#### Compile OpenBoard
+### Compile OpenBoard
 ``` 
 cd <path_to_openboard>
 cd Openboard
@@ -128,7 +129,7 @@ qmake OpenBoard.pro
 make
 ``` 
 
-#### Package OpenBoard
+### Package OpenBoard
 ```
 cd release_scripts
 cd linux
