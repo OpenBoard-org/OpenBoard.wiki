@@ -13,4 +13,4 @@ On macOS ≤ 10.11 and 10.15, please use the [not signed version](https://github
 On Ubuntu 18.04, an experimental release of OpenBoard 1.5.3 is available, see the details [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.5.3-ubuntu18) before considering using it : [download](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.5.3-ubuntu18/openboard_ubuntu_18.04_1.5.3_amd64.deb).
 
 ## Source
-See [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-from-source) for instructions on how to build OpenBoard from source code.
+See [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-from-source) for instructions on how to build OpenBoard from source code. 
