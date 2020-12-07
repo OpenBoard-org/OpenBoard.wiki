@@ -2,11 +2,11 @@ This Quickstart Guide covers the essential tools and functionality to get starte
 
 **Summary of Contents**
 
-Download and Install OpenBoard Software
-Common Whiteboard Tools
-Save a Whiteboard Document
-Open a Saved Document
-Add a Page
-Go Back to the Whiteboard Screen
+Download and Install OpenBoard Software<br/>
+Common Whiteboard Tools<br/>
+Save a Whiteboard Document<br/>
+Open a Saved Document<br/>
+Add a Page<br/>
+Go Back to the Whiteboard Screen<br/>
 
 [OpenBoard Quickstart Guide PDF](https://pdfhost.io/v/hitqyykYW_openboardquickstartpdf.pdf)
