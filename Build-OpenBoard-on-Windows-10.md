@@ -114,7 +114,6 @@ Open release.win7.vc9.bat in your favourite text editor, and modify these lines 
 set QT_DIR=C:\Qt\5.14.2\msvc2017_64
  
 #...
-set VS_BIN=%PROGRAMS_FILE_PATH%\Microsoft Visual Studio 14.0\VC\bin
 set INNO_EXE=%PROGRAMS_FILE_PATH%\Inno Setup 6\iscc.exe
  
 ```
