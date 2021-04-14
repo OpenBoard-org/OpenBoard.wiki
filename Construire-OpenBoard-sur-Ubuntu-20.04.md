@@ -39,7 +39,7 @@ chmod u+x qt-unified-linux-x64-3.1.1-online.run
 
 Suivre les instruction puis choisir la <Qt_version> désirée (dans cet exemple 5.14.2). A noter : 
 - Pas besoin de "Web Assembly", "Android compilers" and "sources" qu'il est possible de décocher pour réduire la taille des données à installe
-- À l'écriture de ces lignes, QtWebkit fournit des paquets pour Qt 5.14 seulement dans sa dernière version, et les version de Qt et QtWebkit doivent être identiques. Si besoin d'une autre version, il faudra également recompiler QtWebKit
+- QtWebkit ne fournit que des paquets pour Qt 5.15 dans leur dernière version. Si vous souhaitez utilisez une autre version de Qt, vous devrez recompiler QtWebKit vous même.
 
 
 #### Installer QtWebKit
@@ -47,7 +47,7 @@ Télécharger QtWebKit :
 - http://download.qt.io/snapshots/ci/qtwebkit/5.212/latest/qtwebkit/
 
 Dans cet exemple, télécharger qtwebkit-Linux-RHEL_7_6-GCC-Linux-RHEL_7_6-X86_64.7z
-- Décompresser l'archive et copier les dossiers dans votre répertoire Qt (par exemple /home/dev/Qt/5.14.2/gcc_64/)
+- Décompresser l'archive et copier les dossiers dans votre répertoire Qt (par exemple /home/dev/Qt/5.15.2/gcc_64/)
 - Accepter de fusionner les dossiers.
 
 
@@ -56,7 +56,7 @@ Dans cet exemple, télécharger qtwebkit-Linux-RHEL_7_6-GCC-Linux-RHEL_7_6-X86_6
 sudo apt install qtchooser
 
 #remplacer <path_to_your_Qt_folder> par la bonne valeur (par exemple, "/home/dev/Qt")
-#remplacer <Qt_version> par la bonne valeur (par exemple, "5.14.2")
+#remplacer <Qt_version> par la bonne valeur (par exemple, "5.15.2")
 echo "<path_to_your_Qt_folder>/<Qt_version>/gcc_64/bin/" >> default.conf
 echo "<path_to_your_Qt_folder>/<Qt_version>/gcc_64/lib/" >> default.conf
 
@@ -112,18 +112,6 @@ sudo apt install libxcb-xfixes0-dev
 ``` 
 cd <path_to_openboard>
 cd Openboard
-```
-
-D'abord, se placer sur la bonne branche
-```
-# À l'écriture des ces lignes, se placer impérativement sur la branche dev-qt5.1x
-# Après la sortie d'OpenBoard 1.6.0, Il sera possible de se placer sur la branche master
-
-git checkout dev-qt5.1x
-```
-
-Ensuite, compiler OpenBoard
-```
 qmake OpenBoard.pro
 make
 ``` 
