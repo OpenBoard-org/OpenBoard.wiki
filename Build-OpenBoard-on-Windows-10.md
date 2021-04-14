@@ -5,7 +5,6 @@
 #### Install VS 2019 Community
 * Download https://visualstudio.microsoft.com/fr/thank-you-downloading-visual-studio/?sku=Community&rel=16
 * Choose Desktop Development in C++
-* Then, mandatory, pick "MSVC v141 - VS 2017 C++ x64/x86 Build Tools (v14.16)"
 
 #### Create an 'openboard' folder and download the sources in it
 * Open git bash
@@ -35,9 +34,9 @@ go to Qt downloads page and follow the instructions to download the opensource v
 - click on the "Download" button
 
 
-Follow the instructions (for this example, Qt is installed in C:\ and pick the <Qt_version> you want (for example 5.14.2), regarding that : 
+Follow the instructions (for this example, Qt is installed in C:\ and pick the <Qt_version> you want (for example 5.15.2), regarding that : 
 - no need for Web Assembly, Android compilers or even sources so you can deactivate them to reduce the amount of data installed
-- QtWebkit only provides packages for Qt 5.14 in their latest release, and you need to have the same version of Qt and QtWebkit. If you need another version, you'll have to compile QtWebkit by yourself.
+- QtWebkit only provides packages for Qt 5.15 in their latest release. If you use another version of Qt, you'll have to compile QtWebkit by yourself.
 
 For the rest of this tutorial, we supposed Qt is installed at "C:\Qt"
 
@@ -46,32 +45,28 @@ For the rest of this tutorial, we supposed Qt is installed at "C:\Qt"
 Download QtWebKit :
 - http://download.qt.io/snapshots/ci/qtwebkit/5.212/latest/qtwebkit/qtwebkit-Windows-Windows_10-MSVC2017-Windows-Windows_10-X86_64.7z
 For this example, we choose the  binary
-- Uncompress it. And copy the folders in your Qt path (in this example C:/Qt/5.14.2/msvc2017_64/)
+- Uncompress it. And copy the folders in your Qt path (in this example C:/Qt/5.15.2/msvc2019_64/)
 - Accept to merge the folders.
 
 #### Add qmake to environment variables
 * Add qmake folder to environment variables :
     - search for "Environment Variables" on Windows searchbar, click on it.
     - click on the last button at the bottom of the page, called "environment variables"
-    - on the "system variables" window, add the Qt bin folder - where qmake.exe, using msvc 2017, is located - to the `Path` variable  (for example "C:\Qt\5.14.2\msvc2017_64\bin")
+    - on the "system variables" window, add the Qt bin folder - where qmake.exe, using msvc 2019, is located - to the `Path` variable  (for example "C:\Qt\5.14.2\msvc2019_64\bin")
 
-#### Be sure to use the msvc 2017 compiler
-* search for "Developer Command Prompt for VS 2019" on Windwos searchbar, click on it, and launch the following command (adapt to the path you set for VS 2019) :
+#### Be sure to use the msvc 2019 compiler
+* search for "Developer Command Prompt for VS 2019" on Windwos searchbar, click on it
 
-```
-C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvarsall.bat x64 -vcvars_ver=14.16
-```
-
-After this, you can verify that you correctly configured qmake and nmake by respectively taping `qmake -v` and `nmake/?`
+You can verify that you correctly configured qmake and nmake by respectively taping `qmake -v` and `nmake/?`
 these commands should show something like following : 
 
 ```
 C:\Program Files (x86)\Microsoft Visual Studio\2019\Community>qmake -v
 QMake version x.y
-Using Qt version <Qt_version> in <path_to_your_Qt_folder>/<Qt_version>/msvc2017_64/lib
+Using Qt version <Qt_version> in <path_to_your_Qt_folder>/<Qt_version>/msvc2019_64/lib
 
 C:\Program Files (x86)\Microsoft Visual Studio\2019\Community>nmake /?
-Microsoft (R) Program Maintenance Utility Version 14.16.27034.0
+Microsoft (R) Program Maintenance Utility Version 14.26.27034.0
 Copyright (C) Microsoft Corporation. Tous droits réservés.
 ```
 
@@ -108,16 +103,13 @@ qmake xpdf.pro
 nmake
 ```
 
-Then, go to OpenBard's directory, and make sure you're on the right branch
+Then, go to OpenBard's directory
 ```
-# At the time this line is written, you need to place yourself in the dev-qt5.1x branch
-# When 1.6.0 is released, you can avoid this part and compile from master branch
 cd <path_to_openboard>
 cd Openboard
-git checkout dev-qt5.1x
 ```
 
-Then, you can compile OpenBoard
+You can compile OpenBoard
 ```
 qmake OpenBoard.pro
 nmake
@@ -138,7 +130,7 @@ cd release_scripts\windows
 Open release.win7.vc9.bat in your favourite text editor, and modify these lines to point to the correct locations :
 ```
 #In our example
-set QT_DIR=C:\Qt\5.14.2\msvc2017_64
+set QT_DIR=C:\Qt\5.15.2\msvc2019_64
  
 #...
 set INNO_EXE=%PROGRAMS_FILE_PATH%\Inno Setup 6\iscc.exe
