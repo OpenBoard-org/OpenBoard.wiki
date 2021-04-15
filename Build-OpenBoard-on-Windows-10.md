@@ -43,8 +43,8 @@ For the rest of this tutorial, we supposed Qt is installed at "C:\Qt"
 
 #### Install QtWebKit
 Download QtWebKit :
-- http://download.qt.io/snapshots/ci/qtwebkit/5.212/latest/qtwebkit/qtwebkit-Windows-Windows_10-MSVC2017-Windows-Windows_10-X86_64.7z
-For this example, we choose the  binary
+- https://download.qt.io/snapshots/ci/qtwebkit/5.212/latest/qtwebkit/
+For this example, we choose the  binary `qtwebkit-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z`
 - Uncompress it. And copy the folders in your Qt path (in this example C:/Qt/5.15.2/msvc2019_64/)
 - Accept to merge the folders.
 
