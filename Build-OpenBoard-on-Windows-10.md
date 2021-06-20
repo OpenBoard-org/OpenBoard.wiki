@@ -3,8 +3,8 @@
 * https://gitforwindows.org/
 
 #### Install VS 2019 Community
-* Download https://visualstudio.microsoft.com/fr/thank-you-downloading-visual-studio/?sku=Community&rel=16
-* Choose Desktop Development in C++
+1. Download https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=16
+2. Choose Desktop Development in C++
 
 #### Create an 'openboard' folder and download the sources in it
 * Open git bash
