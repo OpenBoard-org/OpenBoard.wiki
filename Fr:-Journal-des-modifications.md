@@ -1,3 +1,51 @@
+## Version 1.6.1
+### Nouvelles fonctionnalités
+* Mise à jour de Qt vers la version 5.15.0
+* Le pointeur laser est maintenant configurable dans le fichier prévu à cet effet, grâce à @letsfindaway. Vous pouvez changer sa valeur en modifiant le paramètre `PointerDiameter` dans la section `[Board]`
+* Il est maintenant possible de dessiner des lignes intermédiaires sur le quadrillage de fond, grâce à @letsfindaway. Vous pouvez activer cette option en passant le paramètre `EnableIntermediateLines` à `true` dans le fichier de configuration. 
+* Une nouvelle application appelée "Axes" a été ajoutée grâce à @letsfindaway. Vous pouvez l'activer en passant le paramètre `EnableToolAxes` à `true` dans le fichier de configuration. 
+* Une nouvelle application appelée "Papier" (déjà disponible auparavant dans certaines écoles) a été ajoutée, grâce à François Le Cléac'h
+* Une nouvelle option permettant d'activer ou désactiver le nouveau travail sur l'amélioration des performances de rendu PDF lors d'un zoom (activé par défaut) a été ajoutée.
+* Ajouté 4 formes dans la bibliothèque
+* Portage de la bibliothèque QScriptEngine vers QJSonDocument, grâce à @JBBgameich
+* Mise à jour des traductions en russe , grâce à @mariiaalt
+* Ajouté un paramètre `zoomBehavior` pour tester certaines fonctionnalités concernant les performances de rendu PDF, grâce à @jpapale
+
+### Nouvelles corrections
+* Il n'était plus possible d'effectuer une sélection au dessus d'un fond d'écran PDF. Dans certains cas, annuler l'action précédente pouvait  provoquer le détachement du PDF en tant que fond.
+* Ajouté les raccourcis clavier sur le panel d'aperçu des pages ou "chemin de fer"
+* Les mouvements d'objet n'étaient pas mémorisés en utilisant l'outil "doigt magique" dans certains cas.
+* La couleur de stylo sélectionnée n'était plus visible dans la barre principale.
+* Dans une boîte de texte, un réajustement de la taille de la boîte était appliqué même si seule la couleur du texte était modifiée.
+* Correction potentielle pour la superposition des écrans (arrive parfois sur certaines configurations Linux).
+* Les métadonnées n'étaient pas correctement sauvegardées quand la dernière action était de supprimer une page en mode Tableau. 
+* Corrigé deux erreurs concernant les fichiers UBX, où l'import pouvait échouer si certains dossiers et fichiers portaient le même nom. 
+* Corrigé une erreur où le renommage d'un dossier pouvait casser la hiérarchie des dossiers. 
+* Corrigé les noms affichés en bas des couleurs dans la barre principale. 
+* Corrigé une erreur où modifier la taille des widgets modifiait tout le contenu proportionnellement plutôt que d'agrandir la taille de la fenêtre.
+* Corrigé une erreur où OpenBoard pouvait planter si un glisser/déposer quelconque était relâché sur le panel d'aperçu des pages.
+* Corrigé une erreur où les données n'étaient pas correctement sauvegardées après plusieurs modifications de l'alignement du texte.
+* Corrigé une erreur avec les raccourcis sur certaines dispositions de claviers allemandes, grâce à @letsfindaway.
+* Corrigé une erreur où modifier l'outil en cours d'utilisation pendant que le bouton principal était pressé pouvait résulter en un plantage, grâce à @letsfindaway
+* Corrigé une erreur où le cercle de prévisualisation de la gomme ne disparaissait pas après le relâchement du bouton, grâce à @letsfindaway
+* Corrigé deux erreurs où la métadonnée `pageCount` pouvait être corrompue
+* Corrigé un certain nombre de variables non initialisées, grâce à @multun
+* Corrigé certaines traductions en polonais grâce à @marcin-serwin
+#### Linux
+* La dépendance libavcodec-extra est maintenant moins restrictive (le paquet OpenBoard peut ainsi être plus facilement installé sur Kubuntu 20.04)
+#### Windows
+* L'installation de vc_redist a été remplacée par deux nouveaux, afin de prévenir toute erreur de type "msvcrt10x.dll est manquante" 
+* Ajouté les codecs système LAV_Filters à l'installation, nécessaires à Qt pour lire des fichiers multimédia.
+#### OSX
+* Corrigé le mode Bureau, grâce à @jpapale
+* Corrigé la capture d'écran en mode bureau, pour les écrans avec un devicePixelRatio différent de 1
+* Corrigé une erreur où le glisser/déposer était cassé avec Qt 5.15 ou des versions de macOS supérieures ou égales à 10.15, si QMimeData::setUrls était remplis avec des urls vides.
+* Demande de permission pour l'utilisation du micro.
+
+### Problèmes connus
+#### Linux
+* La barre des tâches Gnome située à gauche devrait être placée en bas pour contourner une erreur avec la palette OpenBoard inaccessible si placée au dessus. (cf. https://bugreports.qt.io/browse/QTBUG-81341 pour plus de détails).
+
 ## Version 1.5.4
 ### Nouvelles fonctionnalités
 * Une préférence a été ajoutée dans l'onglet Affichage pour afficher/cacher la colonne de date lors d'un tri alphabétique
