@@ -9,7 +9,7 @@ Packages are provided for
 and [Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.1/openboard_ubuntu_20.04_1.6.1_amd64.deb).
 
 
-For openSUSE Leap and Tumbleweed OpenBoard 1.5.4 is available in the [Education](https://build.opensuse.org/package/show/Education/OpenBoard) project in the openbuild service and can be installed from the [openSUSE software inventory](https://software.opensuse.org/package/OpenBoard) as experimental package.
+For openSUSE Leap OpenBoard 1.6.1 is available in the [Education](https://build.opensuse.org/package/show/Education/OpenBoard) project in the openbuild service and can be installed from the [openSUSE software inventory](https://software.opensuse.org/download/package?package=OpenBoard&project=Education) as experimental package.
 
 ## Source
 See [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-from-source) for instructions on how to build OpenBoard from source code. 
