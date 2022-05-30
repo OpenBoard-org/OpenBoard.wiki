@@ -1,26 +1,18 @@
 
-| Paramètre  |                         Catégorie                      |                                                |
-|------------|--------------------------------------------------------|------------------------------------------------|
-|            | `[App]`                                                |                                                |
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-| Linux      | `/opt/openboard/etc/`                                  | `$HOME/.local/share/OpenBoard/`                |
-| OS X       | `/Applications/OpenBoard.app/ Contents/Resources/etc/` | `$HOME/Library/Application Support/OpenBoard/` |
-| Windows    | `%PROGRAMFILES%\OpenBoard\etc\ `                       | `%USERPROFILE%\AppData\Local\OpenBoard\ `      |
+| Parameter  |                         Section                        | Description                                    |Default value|Status|
+|------------|--------------------------------------------------------|------------------------------------------------|-------------|---------|
+|            |                                                 |                                                |             ||
+|`AngleTolerance`|`[App]`|used during rotation, makes it "jump" to the closest angle (multiple of 15), when rotation enters the range [angle - `AngleTolerance`; angle + `AngleTolerance`] |`4`||
+|`HideCheckForSoftwareUpdate`|`[App]`|If `true`, hides the button "Check for software updates" in the main menu|`false`||
+|`HideSwapDisplayScreens`|`[App]`|If `true`, hides the checkbox in the preferences enabling |`false`|No longer used|
+|`EnableAutomaticSoftwareUpdates`|`[App]`|If `true`, checks at launch if a new version of OpenBoard is available |`true`||
+| `EnableSoftwareUpdates`|||`default`|No longer used|
 
 
-[App]
 
-HideCheckForSoftwareUpdate=false
-HideSwapDisplayScreens=true
-EnableAutomaticSoftwareUpdates=true
-EnableSoftwareUpdates=true
+
+
+```
 EnableStartupHints=false
 FavoriteToolURIs=openboardtool://openboard/mask, openboardtool://ruler, openboardtool://compass, openboardtool://protractor, openboardtool://triangle, openboardtool://magnifier, openboardtool://cache
 IsInSoftwareUpdateProcess=false
@@ -175,3 +167,4 @@ UseExternalBrowser=false
 [YouTube]
 CredentialsPersistence=false
 UserEMail=
+```
