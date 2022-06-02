@@ -1,3 +1,87 @@
+## Version 1.6.2
+
+### Nouvelles fonctionnalités
+- Ajout d'une barre de progression au démarrage lors du chargement des documents
+- Meilleure gestion de l'export au format PDF :
+  -   Restauration du support complet des PDFs (versions 1.0 à 1.4) à l'export et autorisation de support partiel pour les versions supérieures (1.5 à 1.7) : Un bug introduit en 1.5.2 empêchait l'utilisation de cette méthode pour les version 1.0 à 1.4. Aussi, auparavant, les pages PDF exportées étaient aplaties en images de haute résolution, si le PDF importé initialement était d'un format > 1.4, ou si une erreur se produisait durant l'export
+  - les PDFs exportés sont maintenant beaucoup plus légers et le texte contenu dans le PDF exporté à nouveau sélectionnable/parcourable.
+  - si une erreur se produit durant l'export, la méthode précédente (images aplaties de chaque page) est utilisée.
+- Ajout de plusieurs messages lors d'opérations longues pour notifier l'utilisateur lors d'opération potentiellement longues.
+- Il est maintenant possible de double-cliquer sur un document OpenBoard (`.ubz`) afin de lancer OpenBoard et d'ouvrir le document par la même occasion, sur chaque plateforme officiellement supportée.
+- Doublé la taille des flèches en Mode Bureau, rendant plus facile de cliquer sur elles avec un stylet, grace à @temaps
+- Mise à jour des traductions en Russe de l'application GraphMe, grace à @temaps
+- Mise à jour des traductions en Polonais, grace à @marcin-serwin
+- Mise à jour des traductions en Hongrois, grace à @ovari 
+- Mise à jour des traductions en Portugais Brésilien, grace à @alexrsoares
+- Mise à jour des traductions en Chinois Traditionnel, grace à @SiderealArt
+- Ajouté la possibilité d'exporter la couleur et le quadrillage de fond dans les PDFs, via deux nouveaux paramètres (`ExportBackgroundGrid`, `ExportBackgroundColor`), grace à @letsfindaway
+- Ajouté une condition à la construction du paquet d'installation pour permettre l'empaquetage d'OpenBoard sur Raspberry 3 et 4, grace à @mothsART
+
+### Corrections
+- Apporté de multiples corrections autour de la génération des aperçus de page
+- Fixé plusieurs anomalies concernant la sélection en Mode Documents
+- Fixé plusieurs anomalies après insertion d'images ou d'un dossier d'images
+- Fixé  "mode Bureau : comportements incorrects après avoir cliqué sur la bibliothèque en mode stylo"
+- Fixé "une boite de texte ou une annotation revient à sa position précédente après un déplacement (dans certains cas)"
+- Fixé "Effacer à la gomme plusieurs traits puis juste après effacer complètement le tableau conduit à un crash au changement de page"
+- Fixé "La loupe rectangulaire sur le poste maître apparaît comme ronde sur l'écran élève en mode étendu"
+- Fixé "Mode Documents: Impossible de supprimer un document directement après ouverture"
+- Fixé "Différence de comportement entre un nouveau masque et un masque dupliqué"
+- Fixé "il est possible de lancer plusieurs instances d'OpenBoard"
+- Fixé "Texte erroné sous l'icône corbeille"
+- Fixé "Décalage de l'affichage au beamer après avoir utilisé les boutons précédents et suivants"
+- Fixé "comportement incorrect après "Effacer un fond PDF puis annuler""
+- Fixé "actualisation incorrecte des boutons sur lecture vidéo et audio"
+- Fixé "Pas de message d'erreur lorsqu'on crée plusieurs fichiers de même nom dans un même dossier."
+- Fixé "Crash à la suppression de plusieurs documents de la corbeille"
+- Fixé "curseur d'épaisseur de ligne non mis à jour dans les onglets Maternelle et Millimétré" dans l'application Papier, et suppression de liens externes
+- Fixé un bug où la police sélectionnée par défaut dans la boite de dialogue n'était pas la bonne
+- Fixé "crash lors de suppression de toutes les pages d'une document". Aussi, il n'est plus possible d'essayer de supprimer toutes les pages d'un document. Il faut sélectionner le document et le supprimer lui pour ce faire.
+- Fixé "Impossible de reprendre la lecture après la première lecture"
+- Fixé "plantage lors de copie de plusieurs pages d'un doc à un autre"
+- Fixé "Importation PDF : rajout d'une page blanche non désirée"
+- Fixé "Génération des aperçus d'un document à plusieurs reprises sans raison"
+- Fixé "Crash après effacer le fond PDF + annuler + rétablir + clic sur chemin de fer"
+- Fixé "Aperçus Mode Tableau : la barre apparaissant lors du glisser-déposer ne s'adapte pas correctement à la taille de l'aperçu"
+- Fixé "Boîtes de texte : perte de curseur lors d'une sauvegarde automatique"
+- Fixé "Apparition aléatoire d'un second écran empêchant toute action en mode Bureau"
+- Fixé "Aperçus mode Tableau : Déclenchement du glisser-déposer au clic sur l'aperçu si la sauvegarde de la page prend beaucoup de temps"
+- Fixé "Perte d'objets svg après avoir copié une page vers une autre"
+- Fixé "Après rotation, flèches de redimensionnement mal orientées"
+- Fixé "Dimension du stylo non conforme à l'affichage"
+- Fixé "Pas d'aperçu de la dernière page d'un doc importé dans un doc existant"
+- Fixé "Copie d'une page dans un autre doc : pas de vignettes dans le chemin de fer puis crash"
+- Fixé "Crash si double-clic sur .ubx"
+- Fixé "Problèmes duplication de page en mode Documents"
+- Fixé "Pas possible d'insérer successivement plusieurs fichiers en fin de document"
+- Fixé "Problème de visibilité du document actif en mode Documents dans certains cas"
+- Fixé "Le bouton renommer ne fonctionne pas juste après être passé en mode Documents, ou l'édition n'est pas proposée sur le document sélectionné"
+- Fixé "Crash en cas de suppression de plusieurs pages du document actif en mode Tableau
+- Fixé "Compiler avec poppler >= 22.01", grace à @letsfindaway 
+- Fixé "Coordonnées avec l'écran élève à gauche", grace à @letsfindaway
+- Fixé "cursor shown on a ruler using pen tool", grace à @letsfindaway
+- Fixé "suppression de profil sRGB incorrect de données iCCP dans des fichiers PNG", grace à @letsfindaway
+- Fixé "redimensionnement de palette et outil", thanks to @letsfindaway
+
+#### Linux 
+
+- Fixé "Pas d'icône pour des fichiers ubz"
+- Fixé plusieurs plantages arrivant pendant la suppression de plusieurs pages d'un coup
+
+#### MacOS
+
+- Fixé une anomalie ou le clavier virtuel système n'était pas utilisable pour macOS > 10.13. Le nouveau clavier "Accessibility Keyboard" est maintenant utilisé pour les versions macOS > 10.13.
+- Fixé une erreur où la vidéo commençait juste après le glisser-déposer.
+- Corrigé le numéro de version affiché dans le Finder.
+
+### Problèmes connus
+- Quand l'écran "maître" n'est pas l'écran le plus à gauche, le menu principal d'OpenBoard n'apparaîtra pas où il faudrait. Il s'agit d'un bug Qt (cf. https://bugreports.qt.io/browse/QTBUG-84462 pour plus de détails)
+- Avec OpenBoard ne pouvant plus être lancé plusieurs fois en même temps, double-cliquer sur un fichier ubz alors qu'OpenBoard est déjà lancé ne l'ouvrira pas.
+#### Linux
+- La barre des tâches Gnome située à gauche devrait être placée en bas pour contourner une erreur avec la palette OpenBoard inaccessible si placée au dessus. (cf. https://bugreports.qt.io/browse/QTBUG-81341 pour plus de détails).
+#### MacOS
+- Pour permettre à une vidéo de ne pas jouer immédiatement après le glisser-déposer, nous avons du arrêter l'opération "play puis pause" que nous opérions jusqu'à maintenant pour charger la première image. Cela implique que le lecteur d'adapte pas sa taille à celle qu'occupera la vidéo une fois le bouton "play" cliqué.
+
 ## Version 1.6.1
 ### Nouvelles fonctionnalités
 * Mise à jour de Qt vers la version 5.15.0
