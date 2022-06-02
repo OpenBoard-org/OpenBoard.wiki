@@ -52,7 +52,7 @@ Our main focus is on fixing bugs, which are not listed here but some of which ar
 - Added two options to periodically delete old documents in trash (`emptyTrashForOlderDocuments` and `emptyTrashDaysValue`)
 - Bug fixing (see the changelog for more details)
 
-## 1.6.0
+## 1.6.0 ()
 - Qt 5.1x
 - C+1x support
 - Windows 64 bits
