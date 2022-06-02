@@ -1,15 +1,19 @@
-The latest version is 1.6.1. Details about this release can be found [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.6.1), and the changes history is visible [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog).
+The latest version is 1.6.2. Details about this release can be found [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.6.2), and the changes history is visible [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog).
 
-See also the [Downloads page on openBoard.ch](http://openboard.ch/download.en.html). See below for latest binaries.
+The official website will be updated soon. See below for latest binaries.
 
 ## Binaries
+#### Official packages
 Packages are provided for 
-[Windows 10](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.1/OpenBoard_Installer_1.6.1.exe), 
-[macOS 10.13+](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.1/OpenBoard-1.6.1.dmg), 
-and [Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.1/openboard_ubuntu_20.04_1.6.1_amd64.deb).
+[Windows 10](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.2/OpenBoard_Installer_1.6.2.exe), 
+[macOS 10.13](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.2/OpenBoard-1.6.2_10.13.dmg), 
+[macOS 10.14+](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.2/OpenBoard-1.6.2.dmg), 
+[Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.2/openboard_ubuntu_20.04_1.6.2_amd64.deb). Ubuntu 22.04 binaries will be added soon.
 
 
-For openSUSE Leap OpenBoard 1.6.1 is available in the [Education](https://build.opensuse.org/package/show/Education/OpenBoard) project in the openbuild service and can be installed from the [openSUSE software inventory](https://software.opensuse.org/download/package?package=OpenBoard&project=Education) as experimental package.
+#### Community-driven packages
+##### openSUSE Leap 
+OpenBoard 1.6.1 is available in the [Education](https://build.opensuse.org/package/show/Education/OpenBoard) project in the openbuild service and can be installed from the [openSUSE software inventory](https://software.opensuse.org/download/package?package=OpenBoard&project=Education) as experimental package.
 
 ## Source
 See [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-from-source) for instructions on how to build OpenBoard from source code. 
