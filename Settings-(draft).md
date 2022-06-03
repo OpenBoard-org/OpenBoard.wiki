@@ -1,3 +1,5 @@
+This page enumerates all the parameters you can edit to make OpenBoard behave the way you like. Some parameters are no longer used but maintained on the list for traceability (find commits related to a parameter when we change our mind and want to reuse it) and curious people.
+
 ### `App` Section
 `App` Section contains global parameters, It starts in the configuration file by the declaration of the section as followed : `[App]`. The following parameters can be used in it : 
 | Parameter  | Description                                    |Default value|Status|
@@ -6,20 +8,20 @@
 |`HideCheckForSoftwareUpdate`|If `true`, hides the button "Check for software updates" in the main menu|`false`||
 |`HideSwapDisplayScreens`|If `true`, hides the checkbox in the preferences enabling |`false`|No longer used|
 |`EnableAutomaticSoftwareUpdates`|If `true`, checks at launch if a new version of OpenBoard is available |`true`||
-|`EnableSoftwareUpdates`||`default`|No longer used|
-|`EnableStartupHints`||`false`||
+|`EnableSoftwareUpdates`||`true`|No longer used.|
+|`EnableStartupHints`|if `true`, |`false`|No longer used. (2022) Internal discussions occurred to determine whether it could be interesting to reuse it.|
 |`FavoriteToolURIs`||`openboardtool://openboard/mask, openboardtool://ruler, openboardtool://compass, openboardtool://protractor, openboardtool://triangle, openboardtool://magnifier, openboardtool://cache`||
-|`IsInSoftwareUpdateProcess`||`false`||
-|`LastSessionDocumentUUID`||empty by default||
-|`LastSessionPageIndex`||`0`||
+|`IsInSoftwareUpdateProcess`||`false`|No Longer used.|
+|`LastSessionDocumentUUID`||empty by default|No Longer used.|
+|`LastSessionPageIndex`||`0`|No Longer used.|
 |`LookForOpenSankoreInstall`||`true`||
-|`PageCacheSize`||`20`||
+|`PageCacheSize`||`20`|No Longer used.|
 |`PreferredLanguage`||`fr_CH`||
 |`ProductWebAddress`||`http://www.openboard.ch`||
-|`RunInWindow`||`false`||
+|`RunInWindow`||`false`|will be available with 1.7.0 version|
 |`SoftwareUpdateURL`||`http://www.openboard.ch/update.json`||
 |`StartMode`||``||
-|`SwapControlAndDisplayScreens`||`false`||
+|`SwapControlAndDisplayScreens`||`false`|will no longer be useful with 1.7.0 version and display manager rework|
 |`ToolBarDisplayText`||`true`||
 |`ToolBarOrientationVertical`||`false`||
 |`ToolBarPositionedAtTop`||`true`||
@@ -52,7 +54,7 @@
 |`MagnifierDrawingMode`||`0`||
 |`MarkerAlpha`||`0.5`||
 |`MarkerColorIndex`||`0`||
-`MarkerDarkBackgroundColors`||`#FFFF00, #FF4400, #66C0FF, #81FF5C, #B68360, #FF497E, #8D69FF, #FFFFFF`||
+|`MarkerDarkBackgroundColors`||`#FFFF00, #FF4400, #66C0FF, #81FF5C, #B68360, #FF497E, #8D69FF, #FFFFFF`||
 |`MarkerDarkBackgroundSelectedColors`||`#FFFF00, #FF4400, #66C0FF, #81FF5C, #B68360`||
 |`MarkerFineWidth`||`12`||
 |`MarkerLightBackgroundColors`||`#E3FF00, #FF0000, #004080, #008000, #C87400, #800040, #008080, #000000`||
