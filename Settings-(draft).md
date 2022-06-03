@@ -9,18 +9,18 @@ This page enumerates all the parameters you can edit to make OpenBoard behave th
 |`HideSwapDisplayScreens`|If `true`, hides the checkbox in the preferences enabling |`false`|No longer used|
 |`EnableAutomaticSoftwareUpdates`|If `true`, checks at launch if a new version of OpenBoard is available |`true`||
 |`EnableSoftwareUpdates`||`true`|No longer used.|
-|`EnableStartupHints`|if `true`, |`false`|No longer used. (2022) Internal discussions occurred to determine whether it could be interesting to reuse it.|
-|`FavoriteToolURIs`||`openboardtool://openboard/mask, openboardtool://ruler, openboardtool://compass, openboardtool://protractor, openboardtool://triangle, openboardtool://magnifier, openboardtool://cache`||
-|`IsInSoftwareUpdateProcess`||`false`|No Longer used.|
-|`LastSessionDocumentUUID`||empty by default|No Longer used.|
-|`LastSessionPageIndex`||`0`|No Longer used.|
-|`LookForOpenSankoreInstall`||`true`||
-|`PageCacheSize`||`20`|No Longer used.|
-|`PreferredLanguage`||`fr_CH`||
-|`ProductWebAddress`||`http://www.openboard.ch`||
-|`RunInWindow`||`false`|will be available with 1.7.0 version|
-|`SoftwareUpdateURL`||`http://www.openboard.ch/update.json`||
-|`StartMode`||``||
+|`EnableStartupHints`|if `true`, a popup appears at launch and displays news, tips, etc. The user can choose to not show it again next time. |`false`|No longer used. (2022) Internal discussions occurred to determine whether it could be interesting to reuse it.|
+|`FavoriteToolURIs`|Automatically places the selected in the Favorite folder of the library|`openboardtool://openboard/mask, openboardtool://ruler, openboardtool://compass, openboardtool://protractor, openboardtool://triangle, openboardtool://magnifier, openboardtool://cache`|No longer used.|
+|`IsInSoftwareUpdateProcess`|Was probably used to indicate that a "diff install" was processing|`false`|No Longer used.|
+|`LastSessionDocumentUUID`|If not empty, reopen OpenBoard with the specified document (was probably done automatically at exit|empty by default|No Longer used.|
+|`LastSessionPageIndex`|If previous parameter is not empty, indicates the page that should be active|`0`|No Longer used.|
+|`LookForOpenSankoreInstall`|if `true`, searches for OpenSankoré install and offers to import OpenSankoré documents found, in OpenBoard|`true`||
+|`PageCacheSize`|Defines the max number of document pages that would be cached|`20`|No Longer used.|
+|`PreferredLanguage`|Used to force a language at start|`fr_CH`|No longer used.|
+|`ProductWebAddress`|The value defined in this parameter is used as the value of the `HomePage` parameter of the `Web` section. No idea why...|`http://www.openboard.ch`||
+|`RunInWindow`|if `true`, OpenBoard starts in windowed mode, instead of usual fullscreen mode|`false`|will be available with 1.7.0 version|
+|`SoftwareUpdateURL`|The url where to check if a new version is available|`http://www.openboard.ch/update.json`||
+|`StartMode`|Defines the Mode used at start (Currently, only `Desktop` and `Board` Modes are supported)|Empty by default. Board Mode is the default startMode|`0` for Board Mode, `1` for Desktop Mode|
 |`SwapControlAndDisplayScreens`||`false`|will no longer be useful with 1.7.0 version and display manager rework|
 |`ToolBarDisplayText`||`true`||
 |`ToolBarOrientationVertical`||`false`||
