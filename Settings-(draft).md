@@ -1,7 +1,7 @@
 This page enumerates all the parameters you can edit to make OpenBoard behave the way you like. Some parameters are no longer used but maintained on the list for traceability (find commits related to a parameter when we change our mind and want to reuse it) and curious people.
 
 ### `App` Section
-`App` Section contains global parameters, It starts in the configuration file by the declaration of the section as followed : `[App]`. The following parameters can be used in it : 
+`App` Section contains global parameters. It starts in the configuration file by the declaration of the section as followed : `[App]`. The following parameters can be used in it : 
 | Parameter  | Description                                    |Default value|Status|
 |------------|------------------------------------------------|-------------|---------|
 |`AngleTolerance`|Used during the rotation of an object. Makes the rotation "jump" to the closest angle (multiple of 15), when rotation enters the range [angle - `AngleTolerance`; angle + `AngleTolerance`] |`4`||
