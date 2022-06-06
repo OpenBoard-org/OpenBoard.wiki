@@ -12,10 +12,10 @@ et [Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v
 
 #### Installeurs fournis par la communauté
 ##### openSUSE Leap 
-OpenBoard 1.6.1 est disponible dans le projet [Education](https://build.opensuse.org/package/show/Education/OpenBoard) au sein du service openbuild et peut être installé à partir du [gestionnaire d'application openSUSE](https://software.opensuse.org/download/package?package=OpenBoard&project=Education) en tant que paquet expérimental.
+OpenBoard 1.6.2 est disponible dans le projet [Education](https://build.opensuse.org/package/show/Education/OpenBoard) au sein du service openbuild et peut être installé à partir du [gestionnaire d'application openSUSE](https://software.opensuse.org/download/package?package=OpenBoard&project=Education) en tant que paquet expérimental.
 
 ##### FlatHub
-OpenBoard 1.6.1 est disponible en tant que paquet flathub [ici](https://flathub.org/apps/details/ch.openboard.OpenBoard), grace à [@JBBgameich](https://github.com/JBBgameich).
+OpenBoard 1.6.2 est disponible en tant que paquet flathub [ici](https://flathub.org/apps/details/ch.openboard.OpenBoard), grace à [@JBBgameich](https://github.com/JBBgameich).
 
 ## Source
 Cf. [instructions d'installation](https://github.com/DIP-SEM/OpenBoard/wiki/Fr:-installation).
