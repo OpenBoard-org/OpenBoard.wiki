@@ -1,14 +1,14 @@
-The latest version is 1.6.2. Details about this release can be found [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.6.2), and the changes history is visible [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog).
+The latest version is 1.6.3. Details about this release can be found [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.6.3), and the changes history is visible [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog).
 
 The official website will be updated soon. See below for latest binaries.
 
 ## Binaries
 #### Official packages
 Packages are provided for 
-[Windows 10](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.2/OpenBoard_Installer_1.6.2.exe), 
-[macOS 10.13](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.2/OpenBoard-1.6.2_10.13.dmg), 
-[macOS 10.14+](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.2/OpenBoard-1.6.2.dmg), 
-[Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.2/openboard_ubuntu_20.04_1.6.2_amd64.deb) and [Ubuntu 22.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.2/openboard_ubuntu_22.04_1.6.2_amd64.deb).
+[Windows 10](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.32/OpenBoard_Installer_1.6.3.exe), 
+[macOS 10.13](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.3/OpenBoard-1.6.3_10.13.dmg), 
+[macOS 10.14+](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.3/OpenBoard-1.6.3.dmg), 
+[Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.3/openboard_ubuntu_20.04_1.6.3_amd64.deb) and [Ubuntu 22.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.3/openboard_ubuntu_22.04_1.6.3_amd64.deb).
 
 
 #### Community-driven packages
