@@ -1,3 +1,16 @@
+## Version 1.6.3
+
+### Corrections
+- Corrigé un bug où utiliser la règle rendait le totalement dessin inopérant, grace à @vivianecs et @letsfindaway 
+
+### Problèmes connus
+- Quand l'écran "maître" n'est pas l'écran le plus à gauche, le menu principal d'OpenBoard n'apparaîtra pas où il faudrait. Il s'agit d'un bug Qt (cf. https://bugreports.qt.io/browse/QTBUG-84462 pour plus de détails)
+- Avec OpenBoard ne pouvant plus être lancé plusieurs fois en même temps, double-cliquer sur un fichier ubz alors qu'OpenBoard est déjà lancé ne l'ouvrira pas.
+#### Linux
+- La barre des tâches Gnome située à gauche devrait être placée en bas pour contourner une erreur avec la palette OpenBoard inaccessible si placée au dessus. (cf. https://bugreports.qt.io/browse/QTBUG-81341 pour plus de détails).
+#### MacOS
+- Pour permettre à une vidéo de ne pas jouer immédiatement après le glisser-déposer, nous avons du arrêter l'opération "play puis pause" que nous opérions jusqu'à maintenant pour charger la première image. Cela implique que le lecteur d'adapte pas sa taille à celle qu'occupera la vidéo une fois le bouton "play" cliqué.
+
 ## Version 1.6.2
 
 ### Nouvelles fonctionnalités
