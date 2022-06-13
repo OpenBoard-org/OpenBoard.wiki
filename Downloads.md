@@ -13,7 +13,7 @@ Packages are provided for
 
 #### Community-driven packages
 ##### openSUSE Leap 
-OpenBoard 1.6.2 is available in the [Education](https://build.opensuse.org/package/show/Education/OpenBoard) project in the openbuild service and can be installed from the [openSUSE software inventory](https://software.opensuse.org/download/package?package=OpenBoard&project=Education) as experimental package, thanks to [@letsfindaway](https://github.com/letsfindaway). 
+OpenBoard 1.6.3 is available in the [Education](https://build.opensuse.org/package/show/Education/OpenBoard) project in the openbuild service and can be installed from the [openSUSE software inventory](https://software.opensuse.org/download/package?package=OpenBoard&project=Education) as experimental package, thanks to [@letsfindaway](https://github.com/letsfindaway). 
 
 ##### FlatHub
 OpenBoard 1.6.2 is available as a flathub package [here](https://flathub.org/apps/details/ch.openboard.OpenBoard), thanks to [@JBBgameich](https://github.com/JBBgameich).
