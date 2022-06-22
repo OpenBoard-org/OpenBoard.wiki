@@ -11,8 +11,9 @@ Packages are provided for
 [Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.3/openboard_ubuntu_20.04_1.6.3_amd64.deb), and [Ubuntu 22.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.3/openboard_ubuntu_22.04_1.6.3_amd64.deb)
 
 #### Community-driven packages
-##### openSUSE Leap 
-OpenBoard 1.6.3 is available in the [Education](https://build.opensuse.org/package/show/Education/OpenBoard) project in the openbuild service and can be installed from the [openSUSE software inventory](https://software.opensuse.org/download/package?package=OpenBoard&project=Education) as experimental package, thanks to [@letsfindaway](https://github.com/letsfindaway). 
+##### openSUSE Leap and Tumbleweed
+
+For openSUSE preview packages for the upcoming 1.7.0 release are officially available for Tumbleweed. For Leap 15.2, 15.3 and 15.4 the same packages are available as experimental packages from the Education project in the [openSUSE software inventory](https://software.opensuse.org/package/OpenBoard), thanks to [@letsfindaway](https://github.com/letsfindaway). 
 
 ##### FlatHub
 OpenBoard 1.6.3 is available as a flathub package [here](https://flathub.org/apps/details/ch.openboard.OpenBoard), thanks to [@JBBgameich](https://github.com/JBBgameich).
