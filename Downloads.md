@@ -1,4 +1,4 @@
-The latest version is 1.6.3. Details about this release can be found [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.6.3), and the changes history is visible [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog).
+The latest version is 1.6.3. Details about this release can be found [here](https://tracker.iplocation.net/hscs), and the changes history is visible [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog).
 
 The official website will be updated soon. See below for latest binaries.
 
