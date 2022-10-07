@@ -1,3 +1,23 @@
+## Version 1.6.4
+
+### Nouvelles fonctionnalités
+- Ajouté la possibilité de zooémer en utilisant ctrl/cmd + la moelette de la souris, d'effectuer un défilement vertical avec la molette de la souris, et d'effectuer un défilement horizontal avec  alt + la molette de la souris, grace à @letsfindaway
+- Mise à jour des traductions en chinois simplifié, grace à @wcxu21 
+- Mise à jour des traductions en basque, grace à @alexgabi
+
+### Corrections
+- Corrigé une anomalie où un PDF importé dans OpenBoard, puis exporté en tant que PDF, pouvait avoir le PDF original à l'intérieur mis à l'échelle de manière incorrecte, avec l'aide de @letsfindaway
+- Amélioré les performances à la construction de la liste des polices de caractère disponible, grace à @letsfindaway 
+
+### Problèmes connus
+- Quand l'écran "maître" n'est pas l'écran le plus à gauche, le menu principal d'OpenBoard n'apparaîtra pas où il faudrait. Il s'agit d'un bug Qt (cf. https://bugreports.qt.io/browse/QTBUG-84462 pour plus de détails)
+- Avec OpenBoard ne pouvant plus être lancé plusieurs fois en même temps, double-cliquer sur un fichier ubz alors qu'OpenBoard est déjà lancé ne l'ouvrira pas.
+#### Linux
+- La barre des tâches Gnome située à gauche devrait être placée en bas pour contourner une erreur avec la palette OpenBoard inaccessible si placée au dessus. (cf. https://bugreports.qt.io/browse/QTBUG-81341 pour plus de détails).
+#### MacOS
+- Pour permettre à une vidéo de ne pas jouer immédiatement après le glisser-déposer, nous avons du arrêter l'opération "play puis pause" que nous opérions jusqu'à maintenant pour charger la première image. Cela implique que le lecteur d'adapte pas sa taille à celle qu'occupera la vidéo une fois le bouton "play" cliqué.
+- La lecture des vidéos ne fonctionne pas sur Mac M1 avec macOS 12
+
 ## Version 1.6.3
 
 ### Corrections
