@@ -1,7 +1,7 @@
 ## Version 1.6.4
 
 ### Nouvelles fonctionnalités
-- Ajouté la possibilité de zooémer en utilisant ctrl/cmd + la moelette de la souris, d'effectuer un défilement vertical avec la molette de la souris, et d'effectuer un défilement horizontal avec  alt + la molette de la souris, grace à @letsfindaway
+- Ajouté la possibilité de zoomer en utilisant ctrl/cmd + la moelette de la souris, d'effectuer un défilement vertical avec la molette de la souris, et d'effectuer un défilement horizontal avec  alt + la molette de la souris, grace à @letsfindaway
 - Mise à jour des traductions en chinois simplifié, grace à @wcxu21 
 - Mise à jour des traductions en basque, grace à @alexgabi
 
