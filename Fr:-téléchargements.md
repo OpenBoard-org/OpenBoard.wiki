@@ -1,14 +1,14 @@
-La dernière version est la 1.6.3, et peut être obtenue [ici](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.6.3), et l'historique des modifications est visible [ici](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications).
+La dernière version est la 1.6.4, et peut être obtenue [ici](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.6.4), et l'historique des modifications est visible [ici](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications).
 
 Le site officiel sera mis à jour prochainement.
 
 ## Installeurs
 #### Installeurs officiels
 Des installeurs sont mis à disposition pour 
-[Windows (>= 10)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.3/OpenBoard_Installer_1.6.3.exe), 
-[macOS (10.13)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.3/OpenBoard-1.6.3_10.13.dmg), 
-[macOS (>= 10.14)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.3/OpenBoard-1.6.3.dmg), 
-[Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.3/openboard_ubuntu_20.04_1.6.3_amd64.deb), et [Ubuntu 22.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.3/openboard_ubuntu_22.04_1.6.3_amd64.deb)
+[Windows (>= 10)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.4/OpenBoard_Installer_1.6.4.exe), 
+[macOS (10.13)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.4/OpenBoard-1.6.4_10.13.dmg), 
+[macOS (>= 10.14)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.4/OpenBoard-1.6.4.dmg), 
+[Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.4/openboard_ubuntu_20.04_1.6.4_amd64.deb)
 
 #### Installeurs fournis par la communauté
 ##### openSUSE Leap 
