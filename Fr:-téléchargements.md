@@ -8,7 +8,7 @@ Des installeurs sont mis à disposition pour
 [Windows (>= 10)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.4/OpenBoard_Installer_1.6.4.exe), 
 [macOS (10.13)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.4/OpenBoard-1.6.4_10.13.dmg), 
 [macOS (>= 10.14)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.4/OpenBoard-1.6.4.dmg), 
-[Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.4/openboard_ubuntu_20.04_1.6.4_amd64.deb)
+[Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.4/openboard_ubuntu_20.04_1.6.4_amd64.deb) et [Ubuntu 22.04](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.4/openboard_ubuntu_22.04_1.6.4_amd64.deb)
 
 #### Installeurs fournis par la communauté
 ##### openSUSE Leap 
