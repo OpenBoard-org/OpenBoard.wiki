@@ -1,6 +1,6 @@
 La dernière version est la 1.6.4, et peut être obtenue [ici](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.6.4), et l'historique des modifications est visible [ici](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications).
 
-Le site officiel sera mis à jour prochainement.
+Le site officiel est à jour.
 
 ## Installeurs
 #### Installeurs officiels
