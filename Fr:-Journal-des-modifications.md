@@ -1,13 +1,13 @@
 ## Version 1.6.4
 
 ### Nouvelles fonctionnalités
-- Ajouté la possibilité de zoomer en utilisant ctrl/cmd + la moelette de la souris, d'effectuer un défilement vertical avec la molette de la souris, et d'effectuer un défilement horizontal avec  alt + la molette de la souris, grace à @letsfindaway
-- Mise à jour des traductions en chinois simplifié, grace à @wcxu21 
-- Mise à jour des traductions en basque, grace à @alexgabi
+- Ajouté la possibilité de zoomer en utilisant ctrl/cmd + la molette de la souris, d'effectuer un défilement vertical avec la molette de la souris, et d'effectuer un défilement horizontal avec  alt + la molette de la souris, grace à @letsfindaway
+- Mise à jour des traductions en chinois simplifié, grâce à @wcxu21 
+- Mise à jour des traductions en basque, grâce à @alexgabi
 
 ### Corrections
 - Corrigé une anomalie où un PDF importé dans OpenBoard, puis exporté en tant que PDF, pouvait avoir le PDF original à l'intérieur mis à l'échelle de manière incorrecte, avec l'aide de @letsfindaway
-- Amélioré les performances à la construction de la liste des polices de caractère disponible, grace à @letsfindaway 
+- Amélioré les performances à la construction de la liste des polices de caractère disponible, grâce à @letsfindaway 
 
 ### Problèmes connus
 - Quand l'écran "maître" n'est pas l'écran le plus à gauche, le menu principal d'OpenBoard n'apparaîtra pas où il faudrait. Il s'agit d'un bug Qt (cf. https://bugreports.qt.io/browse/QTBUG-84462 pour plus de détails)
