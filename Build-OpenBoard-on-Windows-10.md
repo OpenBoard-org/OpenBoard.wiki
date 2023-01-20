@@ -74,11 +74,8 @@ First, you need to compile the third-party libraries that OpenBoard is going to 
 
 Still in this Command Prompt, go to Openboard-ThirdParty's directory
 ``` 
-# At the time this line is written, you need to place yourself in the dev-qt5.1x branch
-# When 1.6.0 is released, you can avoid this part and compile from master branch
 cd <path_to_openboard>
 cd Openboard-ThirdParty
-git checkout dev-qt5.1x
 ```
 
 ##### freetype
