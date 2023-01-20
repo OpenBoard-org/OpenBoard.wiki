@@ -1,9 +1,22 @@
 ### Prepare your environment
-#### Install git
-
 #### Install XCode
+Install Xcode via Apple Store. Then, open a terminal and run the following command : 
+
+```
+xcode-select --install
+
+sudo xcodebuild -license
+```
 
 #### Install MacPorts
+Go to https://www.macports.org/install.php and pick the package corresponding to the version of your OS.
+
+Once downloaded, double click on it and follow the instructions to install it. Then, go to your terminal and run : 
+
+```
+sudo port -v selfupdate
+sudo port upgrade outdated
+```
 
 #### Create an 'openboard' folder and download the sources in it
 ```
