@@ -10,7 +10,7 @@ Macports provides Qt WebEngine packages (with proprietary codecs) built with Qt 
 `sudo port install qt5-qtwebengine`
 
 
-These instructions are made for Qt6 branches only, which are based on cmake, instead of qmake. If you still need to build your own qtwebengine with Qt5, which uses qmake, you'can probably make these instruction work by replacing cmake instructions with qmake ones (`qmake .. -- -proprietary-codecs` and then `make` and `make install`)
+These instructions are made for Qt6 branches only, which are based on cmake, instead of qmake. If you still need to build your own qtwebengine with Qt5, which uses qmake, you'can probably make these instructions work by replacing cmake instructions with qmake ones (`qmake .. -- -proprietary-codecs` and then `make` and `make install`)
 
 ---
 ## Let's Go ! 
