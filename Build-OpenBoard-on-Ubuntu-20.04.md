@@ -128,7 +128,7 @@ cd release_scripts
 cd linux
 ```
 
-First, open build.sh in your favourite text editor, and modify this line point to the correct Qt path :
+First, open build.sh in your favourite text editor, and modify this line to point to the correct Qt path :
 ```
  QT_PATH="<path_to_your_Qt_folder>/<Qt_version>/gcc_64"
 ```
