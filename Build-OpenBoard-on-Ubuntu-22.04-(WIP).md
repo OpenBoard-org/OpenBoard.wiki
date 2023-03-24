@@ -22,7 +22,7 @@ git clone https://github.com/OpenBoard-org/OpenBoard.git
 
 #### Install Qt
 ##### Install Ubuntu's default version of Qt (Qt 5.15.3)
-If you want to install another version, please refer to [this section](#install-another-version-of-qt)
+If you want to install another version of Qt, please refer to [this section](#install-another-version-of-qt)
 ```
 sudo apt install qtcreator qtbase5-dev qt5-qmake
 ```
@@ -40,7 +40,7 @@ echo "/usr/lib/x86_64-linux-gnu/qt5/bin/" >> default.conf
 echo "/usr/lib/x86_64-linux-gnu/qt5/lib/" >> default.conf
 ```
 
-If you installed another Qt version : 
+If you installed another version of Qt : 
 ```
 #replace the <path_to_your_Qt_folder> by the correct value (for example, "/home/dev/Qt")
 #replace the <Qt_version> by the correct value (for example, "5.15.2")
