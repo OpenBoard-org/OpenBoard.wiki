@@ -6,7 +6,7 @@ I personally struggled a few days because of a lack of understanding of how some
 I thus felt the need to provide a readme to prevent anyone else loosing so much time, and hope this will help some people. 
 
 Note that if you need a version of Qt WebEngine working with Qt 5, you can stop right there ! 
-Macports provides Qt WebEngine packages (with proprietary codecs) built with Qt 5.15.13, so just install them with the following command : 
+Macports provides Qt WebEngine packages (with proprietary codecs) built with Qt 5.15.8, so just install them with the following command : 
 `sudo port install qt5-qtwebengine`
 
 
