@@ -63,7 +63,7 @@ And add the following line (the location of the qmake binary, when installed wit
 
 ### Install OpenBoard dependencies
 At the time you are reading this page, using macports to install the following libraries with `+universal` won't work, because of a boost issue. So we need to compile them by our own
-##### Build boost universal 
+#### Build boost universal 
 ```
 git clone --recursive https://github.com/boostorg/boost.git
 cd boost
@@ -98,7 +98,7 @@ sudo ./build.sh
 ```
 
 
-##### Build Poppler universal
+#### Build Poppler universal
 ```
 git clone https://github.com/freedesktop/poppler.git
 
@@ -111,7 +111,7 @@ make -j8
 sudo make install 
 ```
 
-##### Build Quazip universal
+#### Build Quazip universal
 
 ```
 cmake .. -DCMAKE_OSX_ARCHITECTURES="x86_64;arm64" -DQUAZIP_QT_MAJOR_VERSION=6 -DCMAKE_INSTALL_PREFIX=/opt/local -DCMAKE_INSTALL_NAME_DIR=/opt/local/lib
