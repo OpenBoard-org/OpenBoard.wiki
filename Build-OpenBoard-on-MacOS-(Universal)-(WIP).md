@@ -143,7 +143,16 @@ cd <path_to_openboard>
 cd Openboard
 ```
 
-You can now compile OpenBoard
+Open the OpenBoard.pro file, and edit it as following : 
+```
+# For universal builds
+# QMAKE_APPLE_DEVICE_ARCHS="x86_64 arm64" <-- uncomment
+QMAKE_APPLE_DEVICE_ARCHS = arm64 <-- comment
+```
+
+Thus, Qt will build OpenBoard as a universal binary.
+
+You can now compile OpenBoard : 
 ```
 qmake OpenBoard.pro
 make
