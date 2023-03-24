@@ -143,7 +143,7 @@ cd <path_to_openboard>
 cd Openboard
 ```
 
-You can compile OpenBoard
+You can now compile OpenBoard
 ```
 qmake OpenBoard.pro
 make
