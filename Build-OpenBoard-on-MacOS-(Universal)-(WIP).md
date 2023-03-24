@@ -116,7 +116,7 @@ make
 sudo make install
 ```
 
-#### Create an 'openboard' folder and download the sources in it
+### Download OpenBoard sources
 ```
 # place yourself in the directory you want 
 # (in this example at user's home directory)
