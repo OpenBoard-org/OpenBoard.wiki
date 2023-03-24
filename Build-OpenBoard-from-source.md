@@ -1,6 +1,6 @@
-**Important Note** : that if you just want to install OpenBoard and use it, you can simply download it. If so, please go to the [Downloads page](https://github.com/OpenBoard-org/OpenBoard/wiki/Downloads).
+Please follow the instructions corresponding to the operating system you want to build OpenBoard on. 
 
-However, if you would rather build it from source, please refer to the instructions below.
+**Important Note** : if you just want to install OpenBoard and use it, you can simply download it. If so, please go to the [Downloads page](https://github.com/OpenBoard-org/OpenBoard/wiki/Downloads).
 
 ### GNU/Linux
 #### Ubuntu 18.04
