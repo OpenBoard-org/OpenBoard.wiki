@@ -21,26 +21,6 @@ sudo port -v selfupdate
 sudo port upgrade outdated
 ```
 
-#### Create an 'openboard' folder and download the sources in it
-```
-# place yourself in the directory you want 
-# (in this example at user's home directory)
-cd
-
-# create the folder
-mkdir openboard
-
-# enter in it
-cd openboard
-
-# download openboard sources
-git clone https://github.com/OpenBoard-org/OpenBoard.git
-
-# place yourself on the dev branch
-cd OpenBoard
-git checkout dev
-```
-
 #### Install Qt
 ```
 sudo port install qt5
@@ -61,6 +41,26 @@ And add the following line (the location of the qmake binary, when installed wit
 ```
 sudo port install poppler 
 sudo port install quazip 
+```
+
+### Download OpenBoard sources
+```
+# place yourself in the directory you want 
+# (in this example at user's home directory)
+cd
+
+# create the folder
+mkdir openboard
+
+# enter in it
+cd openboard
+
+# download openboard sources
+git clone https://github.com/OpenBoard-org/OpenBoard.git
+
+# place yourself on the dev branch
+cd OpenBoard
+git checkout dev
 ```
 
 ### Compile OpenBoard
