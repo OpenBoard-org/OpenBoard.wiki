@@ -139,7 +139,7 @@ cd OpenBoard
 git checkout dev
 ```
 
-### Build OpenBoard
+## Compile OpenBoard
 Then, go to OpenBard's directory
 ```
 cd <path_to_openboard>
