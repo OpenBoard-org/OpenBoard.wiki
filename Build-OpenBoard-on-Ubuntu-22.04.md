@@ -84,7 +84,7 @@ sudo apt install libxcb-shape0-dev
 sudo apt install libxcb-xfixes0-dev
 ```
 
-### Download 'OpenBoard' sources
+### Download OpenBoard sources
 ```
 # place yourself in the directory you want 
 # (in this example at user's home directory)
