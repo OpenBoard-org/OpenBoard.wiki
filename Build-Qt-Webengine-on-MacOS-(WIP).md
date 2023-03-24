@@ -65,18 +65,9 @@ Qt WebEngine is built using Qt, so we need to install a version of Qt6.
 
 Download Qt installer from this page : https://www.qt.io/download-qt-installer
 
-open a terminal, and give execution right to user on the file you just downloaded (in our example : `qt-unified-linux-x64-4.5.1-online.run`): 
-```
-chmod u+x qt-unified-linux-x64-4.5.1-online.run
-```
+Open it and follow the instructions. 
 
-Then, launch it and follow the instructions : 
-
-```
-./qt-unified-linux-x64-4.5.1-online.run
-```
-
-select the Qt version you want to install. For this wiki, we'll use the Qt 6.3.2 version, and we simply select : 
+Select the Qt version you want to install. For this wiki, we'll use the Qt 6.3.2 version, and we simply select : 
 - [x] macOS
 
 Note that for this example, Qt was installed in user's home directory (i-e `/Users/username/Qt`)
