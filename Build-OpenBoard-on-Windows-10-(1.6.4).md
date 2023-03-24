@@ -1,3 +1,6 @@
+### ⚠️ Disclaimer ⚠️ 
+These instructions work only for OpenBoard 1.6.4, and will no longer work for the upcoming version. We recommend you to follow the instructions for OpenBoard 1.7 instead. To do so, please follow [this link](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10-(1.7))
+
 ### Prepare your environment
 #### Install git bash
 * https://gitforwindows.org/
