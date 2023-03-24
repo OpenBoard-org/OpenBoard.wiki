@@ -6,40 +6,25 @@ I personally struggled a few days because of a lack of understanding of how some
 I thus felt the need to provide a readme to prevent anyone else loosing so much time, and hope this will help some people. 
 
 ---
-## Let's Go ! 
-### Install all the needed dependencies and tools
-```
-git bash
-GPerf https://gnuwin32.sourceforge.net/downlinks/gperf.php
-Python 2.7 https://www.python.org/ftp/python/2.7.18/python-2.7.18.amd64.msi
-Bison http://downloads.sourceforge.net/gnuwin32/bison-2.4.1-setup.exe
-Flex https://gnuwin32.sourceforge.net/downlinks/flex.php
+## Prepare your environment
+### Install git bash
+* https://gitforwindows.org/
 
-```
+### Install VS 2019 Community
+1. Download https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=16
+2. Choose Desktop Development in C++
 
-### Download the source code
-##### Clone the repository
-Open git bash
-```
-git clone https://code.qt.io/cgit/qt/qtwebengine.git
-# OR
-git clone https://github.com/qt/qtwebengine.git
-```
+### Install GPerf
+Follow this link : https://gnuwin32.sourceforge.net/downlinks/gperf.php
 
-##### Choose the branch you want to build
-```
-cd qtwebengine
-git checkout 5.15.12
-```
+### Install Python 2.7
+Follow this link : https://www.python.org/ftp/python/2.7.18/python-2.7.18.amd64.msi
 
-##### Initialize the third party submodules (chromium, gn and ninja)
-In the Qt wiki, we can read : "In case you cloned Qt WebEngine as a separate module from git, you might need to initialize out the src/3rdparty submodule that contains the Chromium and Ninja code: `cd qtwebengine git submodule update --init`". 
-We are in this case, so we do it, but we add `--progress`option to have more output (useful when the operation can take an hour !).
+### Install Bison
+Follow this link : http://downloads.sourceforge.net/gnuwin32/bison-2.4.1-setup.exe
 
-```
-cd qtwebengine #skip if already in
-git submodule update --init --progress
-```
+### Install Flex
+Follow this link : https://gnuwin32.sourceforge.net/downlinks/flex.php
 
 ### Install Qt
 go to Qt downloads page and follow the instructions to download the opensource version of Qt
@@ -55,19 +40,31 @@ Follow the instructions (for this example, Qt is installed in C:\ and pick the <
     
 For the rest of this tutorial, we suppose Qt is installed at "C:\Qt"
 
-### Check versions
-To compare the packages you installed with the versions used when this documentation was written, check the versions of the programs installed.
+## Download the source code
+#### Clone the repository
+Open git bash
+```
+git clone https://code.qt.io/cgit/qt/qtwebengine.git
+# OR
+git clone https://github.com/qt/qtwebengine.git
+```
 
-Note that for now, Python 3 is not supported, so `python --version` must return a python 2 version (but we installed `python`, which installs the `pyhton-is-python2` package so it should be OK)
+#### Choose the branch you want to build
+```
+cd qtwebengine
+git checkout 5.15.12
+```
+
+#### Initialize the third party submodules (chromium, gn and ninja)
+In the Qt wiki, we can read : "In case you cloned Qt WebEngine as a separate module from git, you might need to initialize out the src/3rdparty submodule that contains the Chromium and Ninja code: `cd qtwebengine git submodule update --init`". 
+We are in this case, so we do it, but we add `--progress`option to have more output (useful when the operation can take an hour !).
 
 ```
-qmake -v
-#output : QMake version 3.1
-#output : Using Qt version 5.15.0 in /home/username/Qt/5.15.0/gcc_64/lib
-
-python --version
-#output : Python 2.7.18
+cd qtwebengine #skip if already in
+git submodule update --init --progress
 ```
+
+**Important note** : for now, Python 3 is not supported.
 
 ### Configure Qt WebEngine
 To pass Qt WebEngine config options to qmake, you have to add `--` to mark the end of the qmake options, and then pass your Qt WebEngine arguments.
