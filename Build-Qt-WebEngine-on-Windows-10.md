@@ -99,5 +99,5 @@ Libraries, binaries, mkspecs, etc are moved to the Qt directory you used.
 nmake install
 ```
 
-## Done ! 
+That's all ! Well done !
 
