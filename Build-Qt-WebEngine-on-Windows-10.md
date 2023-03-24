@@ -42,6 +42,28 @@ Follow the instructions (for this example, Qt is installed in C:\ and pick the <
     
 For the rest of this tutorial, we suppose Qt is installed at "C:\Qt"
 
+### Add qmake to environment variables
+* Add qmake folder to environment variables :
+    - search for "Environment Variables" on Windows searchbar, click on it.
+    - click on the last button at the bottom of the page, called "environment variables"
+    - on the "system variables" window, add the Qt bin folder - where qmake.exe, using msvc 2019, is located - to the `Path` variable  (for example "C:\Qt\5.14.2\msvc2019_64\bin")
+
+* search for "Developer Command Prompt for VS 2019" on Windwos searchbar, click on it
+
+You can verify that you correctly configured qmake and nmake by respectively taping `qmake -v` and `nmake/?`
+these commands should show something like following : 
+
+```
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community>qmake -v
+QMake version x.y
+Using Qt version <Qt_version> in <path_to_your_Qt_folder>/<Qt_version>/msvc2019_64/lib
+
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community>nmake /?
+Microsoft (R) Program Maintenance Utility Version 14.26.27034.0
+Copyright (C) Microsoft Corporation. Tous droits réservés.
+```
+
+
 ## Download Qt WebEngine sources
 ### Clone the repository
 Open git bash
