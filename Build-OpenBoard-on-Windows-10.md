@@ -6,25 +6,6 @@
 1. Download https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=16
 2. Choose Desktop Development in C++
 
-#### Create an 'openboard' folder and download the sources in it
-* Open git bash
-```
-# place yourself in the directory you want 
-# (in this example at user's home directory)
-cd
-
-# create the folder
-mkdir openboard
-
-# enter in it
-cd openboard
-
-# download openboard sources
-git clone https://github.com/OpenBoard-org/OpenBoard.git
-git clone https://github.com/OpenBoard-org/OpenBoard-Importer.git
-git clone https://github.com/OpenBoard-org/OpenBoard-ThirdParty.git
-```
-
 #### Install Qt
 go to Qt downloads page and follow the instructions to download the opensource version of Qt
 
@@ -68,6 +49,26 @@ C:\Program Files (x86)\Microsoft Visual Studio\2019\Community>nmake /?
 Microsoft (R) Program Maintenance Utility Version 14.26.27034.0
 Copyright (C) Microsoft Corporation. Tous droits réservés.
 ```
+
+#### Download OpenBoard sources
+* Open git bash
+```
+# place yourself in the directory you want 
+# (in this example at user's home directory)
+cd
+
+# create the folder
+mkdir openboard
+
+# enter in it
+cd openboard
+
+# download openboard sources
+git clone https://github.com/OpenBoard-org/OpenBoard.git
+git clone https://github.com/OpenBoard-org/OpenBoard-Importer.git
+git clone https://github.com/OpenBoard-org/OpenBoard-ThirdParty.git
+```
+
 
 ### Compile OpenBoard
 First, you need to compile the third-party libraries that OpenBoard is going to need.
