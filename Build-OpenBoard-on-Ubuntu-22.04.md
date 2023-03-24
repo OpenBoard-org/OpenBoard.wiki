@@ -1,12 +1,12 @@
-### ⚠️ Disclaimer ⚠️ 
+## ⚠️ Disclaimer ⚠️ 
 These instructions only work for the upcoming version : OpenBoard 1.7. At the time you are reading, you need to place yourself on the `dev` branch (explained below). If you want to build OpenBoard 1.6.4, you'll need to install QtWebKit instead of QtWebEngine, but we strongly recommend you to use the QtWebEngine library and the `dev` branch. If you still want to build OpenBoard 1.6.4, please refer to the instructions written for Ubuntu 20.04 : [click here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-20.04)
 
-### Prepare your environment
-#### Install git
+## Prepare your environment
+### Install git
 ```
 sudo apt install git
 ```
-#### Install Qt
+### Install Qt
 We'll install Ubuntu's default version of Qt (Qt 5.15.3).
 
 If you want to install another version of Qt, please refer to [this section](#install-another-version-of-qt)
@@ -16,7 +16,7 @@ sudo apt install qtcreator qtbase5-dev qt5-qmake
 
 **Important Note** : Qt Creator is Qt's IDE. It is not mandatory. If you want to use another one, you don't need to install it.
 
-#### Configure qtchooser/qmake
+### Configure qtchooser/qmake
 ```
 sudo apt install qtchooser
 ```
@@ -48,7 +48,7 @@ QMake version x.y
 Using Qt version <Qt_version> in <path_to_your_Qt_lib_folder>/lib
 ```
 
-#### Install needed packages
+### Install OpenBoard dependencies
 ```
 # Informational list of build-essential packages
 sudo apt install build-essential
@@ -85,7 +85,7 @@ sudo apt install libxcb-shape0-dev
 sudo apt install libxcb-xfixes0-dev
 ```
 
-### Download OpenBoard sources
+## Download OpenBoard sources
 ```
 # place yourself in the directory you want 
 # (in this example at user's home directory)
@@ -101,7 +101,7 @@ cd openboard
 git clone https://github.com/OpenBoard-org/OpenBoard.git
 ```
 
-### Compile OpenBoard
+## Compile OpenBoard
 ``` 
 cd <path_to_openboard>
 cd Openboard
@@ -113,19 +113,19 @@ qmake OpenBoard.pro
 make
 ``` 
 
-### Package OpenBoard
+## Package OpenBoard
 ```
 cd release_scripts
 cd linux
 ```
 
-#### If you installed another version of Qt
+### If you installed another version of Qt
 First, open build.sh and package.sh in your favorite text editor, and modify this line to point to the correct Qt path :
 ```
  QT_PATH="<path_to_your_Qt_folder>/<Qt_version>/gcc_64"
 ```
 
-#### Execute the scripts
+### Execute the scripts
 
 Launch the build
 ```
@@ -143,7 +143,7 @@ That's all ! Well done !
 
 
 --------------------------------
-#### Install another version of Qt
+### Install another version of Qt
 If you want to install another version of Qt, go to Qt downloads page and follow the instructions to download the opensource version of Qt
 
 - https://www.qt.io/download-open-source
