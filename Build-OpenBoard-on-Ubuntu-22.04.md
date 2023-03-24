@@ -7,7 +7,8 @@ These instructions work only for the upcoming version : OpenBoard 1.7. At the ti
 sudo apt install git
 ```
 #### Install Qt
-##### Install Ubuntu's default version of Qt (Qt 5.15.3)
+We'll install Ubuntu's default version of Qt (Qt 5.15.3).
+
 If you want to install another version of Qt, please refer to [this section](#install-another-version-of-qt)
 ```
 sudo apt install qtcreator qtbase5-dev qt5-qmake
