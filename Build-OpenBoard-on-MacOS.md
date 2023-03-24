@@ -35,6 +35,10 @@ cd openboard
 
 # download openboard sources
 git clone https://github.com/OpenBoard-org/OpenBoard.git
+
+# place yourself on the dev branch
+cd OpenBoard
+git checkout dev
 ```
 
 #### Install Qt
