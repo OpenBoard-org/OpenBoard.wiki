@@ -41,7 +41,7 @@ Follow the instructions (for this example, Qt is installed in C:\ and pick the <
 For the rest of this tutorial, we suppose Qt is installed at "C:\Qt"
 
 ## Download the source code
-#### Clone the repository
+### Clone the repository
 Open git bash
 ```
 git clone https://code.qt.io/cgit/qt/qtwebengine.git
@@ -49,13 +49,13 @@ git clone https://code.qt.io/cgit/qt/qtwebengine.git
 git clone https://github.com/qt/qtwebengine.git
 ```
 
-#### Choose the branch you want to build
+### Choose the branch you want to build
 ```
 cd qtwebengine
 git checkout 5.15.12
 ```
 
-#### Initialize the third party submodules (chromium, gn and ninja)
+### Initialize the third party submodules (chromium, gn and ninja)
 In the Qt wiki, we can read : "In case you cloned Qt WebEngine as a separate module from git, you might need to initialize out the src/3rdparty submodule that contains the Chromium and Ninja code: `cd qtwebengine git submodule update --init`". 
 We are in this case, so we do it, but we add `--progress`option to have more output (useful when the operation can take an hour !).
 
@@ -66,7 +66,7 @@ git submodule update --init --progress
 
 **Important note** : for now, Python 3 is not supported.
 
-### Configure Qt WebEngine
+## Configure Qt WebEngine
 To pass Qt WebEngine config options to qmake, you have to add `--` to mark the end of the qmake options, and then pass your Qt WebEngine arguments.
 In the following example, we add -proprietary-codecs option to support HTML5 players, Vimeo players, etc.
 
@@ -84,7 +84,7 @@ cd build
 qmake .. -- -proprietary-codecs
 ```
 
-### Build Qt WebEngine
+## Compile Qt WebEngine
 This operation will take several hours even on a good PC. 
 
 ```
@@ -93,7 +93,7 @@ set CL=/MP
 nmake
 ```
 
-### Install Qt WebEngine 
+## Install Qt WebEngine 
 Libraries, binaries, mkspecs, etc are moved to the Qt directory you used.
 ```
 nmake install
