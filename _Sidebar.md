@@ -3,7 +3,7 @@
 - [Home](https://github.com/OpenBoard-org/OpenBoard/wiki)
 - [Downloads](https://github.com/OpenBoard-org/OpenBoard/wiki/Downloads)
 - Documentation
-    - [Build OpenBoard from source](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-from-source)
+    - [Build OpenBoard from source](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-from-source)
         - [Ubuntu 22.04](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-22.04)
         - [Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-20.04)
         - [Windows 10](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10)
