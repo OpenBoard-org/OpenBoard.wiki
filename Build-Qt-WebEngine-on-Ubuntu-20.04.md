@@ -138,7 +138,8 @@ make -j$(nproc)
 make -j2 #for example
 ```
 
-### Install Qt WebEngine (libraries, binaries, mkspecs, etc are moved to the Qt directory you used)
+### Install Qt WebEngine
+Libraries, binaries, mkspecs, etc are moved to the Qt directory you used.
 ```
 sudo make install
 ```
