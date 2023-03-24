@@ -6,7 +6,7 @@
     - [Build OpenBoard from source](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-from-source)
         - [Ubuntu 22.04](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-22.04)
         - [Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-20.04)
-        - [Windows 10](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10)
+        - [Windows 10](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10-(-=-1.6.4))
         - [MacOS](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS)
     - [Settings](https://github.com/OpenBoard-org/OpenBoard/wiki/Settings)
 - [Changelog](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog)
