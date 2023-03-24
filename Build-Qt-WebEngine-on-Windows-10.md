@@ -20,6 +20,8 @@ Follow this link : https://gnuwin32.sourceforge.net/downlinks/gperf.php
 ### Install Python 2.7
 Follow this link : https://www.python.org/ftp/python/2.7.18/python-2.7.18.amd64.msi
 
+**Important note** : for now, Python 3 is not supported.
+
 ### Install Bison
 Follow this link : http://downloads.sourceforge.net/gnuwin32/bison-2.4.1-setup.exe
 
@@ -63,8 +65,6 @@ We are in this case, so we do it, but we add `--progress`option to have more out
 cd qtwebengine #skip if already in
 git submodule update --init --progress
 ```
-
-**Important note** : for now, Python 3 is not supported.
 
 ## Configure Qt WebEngine
 To pass Qt WebEngine config options to qmake, you have to add `--` to mark the end of the qmake options, and then pass your Qt WebEngine arguments.
