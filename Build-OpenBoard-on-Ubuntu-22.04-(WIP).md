@@ -1,5 +1,5 @@
 ### ⚠️ Disclaimer ⚠️ 
-These instructions work only for the coming version : OpenBoard 1.7. At the time you are reading, you need to place yourself on the `dev` branch (explained below). If you want to build OpenBoard 1.6.4, you'll need to install QtWebKit instead of QtWebEngine, but we strongly recommend you to use the QtWebEngine library and the `dev` branch instead. If you still want to build OpenBoard 1.6.4, please refer to the instructions written for Ubuntu 20.04 : [click here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-20.04)
+These instructions work only for the upcoming version : OpenBoard 1.7. At the time you are reading, you need to place yourself on the `dev` branch (explained below). If you want to build OpenBoard 1.6.4, you'll need to install QtWebKit instead of QtWebEngine, but we strongly recommend you to use the QtWebEngine library and the `dev` branch instead. If you still want to build OpenBoard 1.6.4, please refer to the instructions written for Ubuntu 20.04 : [click here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-20.04)
 
 ### Prepare your environment
 #### Install git
@@ -175,5 +175,5 @@ Follow the instructions and pick the <Qt_version> you want (for example 6.3.2). 
 
 **Important note** : The QtWebEngine binary provided by Qt does not come with proprietary codecs enabled, which means that you won't be able to play videos using a proprietary codec for sound or video. Some major video platforms like Vimeo and PeerTube won't work. 
 
-When you successfuly installed Qt, go back to [this section](#configure-qtchooserqmake)
+When you successfully installed Qt, go back to [this section](#configure-qtchooserqmake)
 
