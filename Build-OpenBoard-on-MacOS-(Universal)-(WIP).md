@@ -21,22 +21,25 @@ sudo port -v selfupdate
 sudo port upgrade outdated
 ```
 
-#### Install Qt
-If you want to install another version of Qt, go to Qt downloads page and follow the instructions to download the opensource version of Qt
+### Install Qt
+#### Download
+*If you already have Qt and added Qt bin path to PATH, you can go to the [next section](#configure-qt-webengine).*
 
-- https://www.qt.io/download-open-source
-- at the bottom of the page, click on the "Download the Qt Online Installer" button
-- on the next page, Qt chose automatically the version corresponding to your current OS, so be sure it is the version you want to download (for this example, "Qt Online Installer for Linux (64-bit)")
-- click on the "Download" button
+Qt WebEngine is built using Qt, so we need to install a version of Qt6. 
 
-You need to add the right to your user to execute this file : 
+Download Qt installer from this page : https://www.qt.io/download-qt-installer
+
+Open it and follow the instructions. 
+
+Select the Qt version you want to install. For this wiki, we'll use the Qt 6.3.2 version, and we simply select : 
+- [x] macOS
+
+Note that for this example, Qt was installed in user's home directory (i-e `/Users/username/Qt`)
+
+#### Add Qt bin path to PATH
+Open `/etc/paths` in your favorite text editor, and add the following entry (adapted to the path you chose to install Qt in) : 
 ```
-#for this example, I had to execute the followings commands
-cd
-cd Downloads
-chmod u+x qt-unified-linux-x64-3.1.1-online.run
-# launch the installer (and follow the instructions) by executing this command :
-./qt-unified-linux-x64-3.1.1-online.run
+/Users/username/Qt/6.3.2/macOS/bin
 ```
 
 Follow the instructions and pick the <Qt_version> you want (for example 6.3.2). You'll need : 
@@ -58,8 +61,8 @@ And add the following line (the location of the qmake binary, when installed wit
 /opt/local/libexec/qt5/bin
 ```
 
-#### Install OpenBoard's dependencies
-At the time this wiki is written, installing the following libraries with `+universal` won't work, because of a boost issue. So we need to compile them by our own
+### Install OpenBoard dependencies
+At the time you are reading this page, using macports to install the following libraries with `+universal` won't work, because of a boost issue. So we need to compile them by our own
 ##### Build boost universal 
 ```
 git clone --recursive https://github.com/boostorg/boost.git
@@ -136,7 +139,7 @@ cd OpenBoard
 git checkout dev
 ```
 
-### Compile OpenBoard
+### Build OpenBoard
 Then, go to OpenBard's directory
 ```
 cd <path_to_openboard>
