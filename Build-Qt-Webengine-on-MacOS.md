@@ -92,7 +92,8 @@ This part of the process will take hours to finish.
 cmake --build . --parallel
 ```
 
-### Install Qt WebEngine (libraries, binaries, mkspecs, etc are moved to the Qt directory you used)
+### Install Qt WebEngine 
+Libraries, binaries, mkspecs, etc are moved to the Qt directory you used.
 ```
 sudo cmake --install .
 ```
