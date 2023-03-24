@@ -18,7 +18,7 @@ These instructions are made for Qt6 branches only, which are based on cmake, ins
 #### Download
 Download CMake dmg (tested with 3.25) : [click](https://github.com/Kitware/CMake/releases/download/v3.26.1/cmake-3.26.1-macos-universal.dmg) and follow the instructions to install it.
 
-### add cmake to PATH
+#### add cmake to PATH
 Open `/etc/paths` in your favorite text editor, and add the following entry : 
 ```
 /Applications/CMake.app/Contents/bin
