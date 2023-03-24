@@ -40,7 +40,7 @@ Follow the instructions (for this example, Qt is installed in C:\ and pick the <
     
 For the rest of this tutorial, we suppose Qt is installed at "C:\Qt"
 
-## Download the source code
+## Download Qt WebEngine sources
 ### Clone the repository
 Open git bash
 ```
