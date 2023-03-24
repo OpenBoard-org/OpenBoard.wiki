@@ -21,52 +21,35 @@ git clone https://github.com/OpenBoard-org/OpenBoard.git
 ```
 
 #### Install Qt
-##### Install Ubuntu default version of Qt (Qt 5.15.3)
+##### Install Ubuntu's default version of Qt (Qt 5.15.3)
+If you want to install another version, please refer to [this section](#install-another-version-of-qt)
 ```
 sudo apt install qtcreator qtbase5-dev qt5-qmake
 ```
 
 **Important Note** : Qt Creator is Qt's IDE. It is not mandatory. If you want to use another one, you don't need to install it.
 
-##### Install another version of Qt
-If you want to install another version of Qt, go to Qt downloads page and follow the instructions to download the opensource version of Qt
-
-- https://www.qt.io/download-open-source
-- at the bottom of the page, click on the "Download the Qt Online Installer" button
-- on the next page, Qt chose automatically the version corresponding to your current OS, so be sure it is the version you want to download (for this example, "Qt Online Installer for Linux (64-bit)")
-- click on the "Download" button
-
-You need to add the right to your user to execute this file : 
-```
-#for this example, I had to execute the followings commands
-cd
-cd Downloads
-chmod u+x qt-unified-linux-x64-3.1.1-online.run
-# launch the installer (and follow the instructions) by executing this command :
-./qt-unified-linux-x64-3.1.1-online.run
-```
-
-Follow the instructions and pick the <Qt_version> you want (for example 6.3.2). You'll need : 
-* Desktop gcc 64-bit
-* Qt Multimedia
-* Qt WebEngine
-* Qt Positioning
-* Qt WebChannel
-* Qt 5 Compatibility Module (for Qt 6 only)
-* Qt Debug Information Files (recommended but not mandatory)
-
-
-**Important note** : The QtWebEngine binary provided by Qt does not come with proprietary codecs enabled, which means that you won't be able to play videos using a proprietary codec for sound or video. Some major video platforms like Vimeo and PeerTube won't work. 
-
 #### Configure qtchooser/qmake
 ```
 sudo apt install qtchooser
+```
 
+If you installed Ubuntu's default Qt binaries : 
+```
+echo "/usr/lib/x86_64-linux-gnu/qt5/bin/" >> default.conf
+echo "/usr/lib/x86_64-linux-gnu/qt5/lib/" >> default.conf
+```
+
+If you installed another Qt version : 
+```
 #replace the <path_to_your_Qt_folder> by the correct value (for example, "/home/dev/Qt")
 #replace the <Qt_version> by the correct value (for example, "5.15.2")
 echo "<path_to_your_Qt_folder>/<Qt_version>/gcc_64/bin/" >> default.conf
 echo "<path_to_your_Qt_folder>/<Qt_version>/gcc_64/lib/" >> default.conf
+```
 
+Finally, move it to the qtchooser directory : 
+```
 sudo mv default.conf /usr/lib/x86_64-linux-gnu/qtchooser/
 ```
 
@@ -158,3 +141,36 @@ sudo ./package.sh
 ```
 
 Now, you should see your OpenBoard package in `<path_to_openboard>/Openboard/install/linux>`
+
+##### Install another version of Qt
+If you want to install another version of Qt, go to Qt downloads page and follow the instructions to download the opensource version of Qt
+
+- https://www.qt.io/download-open-source
+- at the bottom of the page, click on the "Download the Qt Online Installer" button
+- on the next page, Qt chose automatically the version corresponding to your current OS, so be sure it is the version you want to download (for this example, "Qt Online Installer for Linux (64-bit)")
+- click on the "Download" button
+
+You need to add the right to your user to execute this file : 
+```
+#for this example, I had to execute the followings commands
+cd
+cd Downloads
+chmod u+x qt-unified-linux-x64-3.1.1-online.run
+# launch the installer (and follow the instructions) by executing this command :
+./qt-unified-linux-x64-3.1.1-online.run
+```
+
+Follow the instructions and pick the <Qt_version> you want (for example 6.3.2). You'll need : 
+* Desktop gcc 64-bit
+* Qt Multimedia
+* Qt WebEngine
+* Qt Positioning
+* Qt WebChannel
+* Qt 5 Compatibility Module (for Qt 6 only)
+* Qt Debug Information Files (recommended but not mandatory)
+
+
+**Important note** : The QtWebEngine binary provided by Qt does not come with proprietary codecs enabled, which means that you won't be able to play videos using a proprietary codec for sound or video. Some major video platforms like Vimeo and PeerTube won't work. 
+
+When you successfuly installed Qt, go back to [this section](#configure-qtchooserqmake)
+
