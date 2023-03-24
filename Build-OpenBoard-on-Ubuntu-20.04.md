@@ -7,23 +7,6 @@ These instructions work only for OpenBoard 1.6.4, and will no longer work for th
 sudo apt install git
 ```
 
-#### Create an 'openboard' folder and download the sources in it
-```
-# place yourself in the directory you want 
-# (in this example at user's home directory)
-cd
-
-# create the folder
-mkdir openboard
-
-# enter in it
-cd openboard
-
-# download openboard sources
-git clone https://github.com/OpenBoard-org/OpenBoard.git
-git clone https://github.com/OpenBoard-org/OpenBoard-Importer.git
-```
-
 #### Install Qt
 Go to Qt downloads page and follow the instructions to download the opensource version of Qt
 
@@ -111,6 +94,23 @@ sudo apt install libxcb-shape0-dev
 
 # X C Binding, xfixes extension, development files
 sudo apt install libxcb-xfixes0-dev
+```
+
+### Download OpenBoard sources
+```
+# place yourself in the directory you want 
+# (in this example at user's home directory)
+cd
+
+# create the folder
+mkdir openboard
+
+# enter in it
+cd openboard
+
+# download openboard sources
+git clone https://github.com/OpenBoard-org/OpenBoard.git
+git clone https://github.com/OpenBoard-org/OpenBoard-Importer.git
 ```
 
 ### Compile OpenBoard
