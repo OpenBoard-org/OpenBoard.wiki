@@ -48,7 +48,7 @@ QMake version x.y
 Using Qt version <Qt_version> in <path_to_your_Qt_lib_folder>/lib
 ```
 
-### Install OpenBoard dependencies
+## Install OpenBoard dependencies
 ```
 # Informational list of build-essential packages
 sudo apt install build-essential
