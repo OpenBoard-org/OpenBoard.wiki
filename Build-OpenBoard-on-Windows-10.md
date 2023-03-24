@@ -50,7 +50,7 @@ Microsoft (R) Program Maintenance Utility Version 14.26.27034.0
 Copyright (C) Microsoft Corporation. Tous droits réservés.
 ```
 
-#### Download OpenBoard sources
+### Download OpenBoard sources
 * Open git bash
 ```
 # place yourself in the directory you want 
