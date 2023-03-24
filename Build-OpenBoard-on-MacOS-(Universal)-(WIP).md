@@ -119,7 +119,7 @@ make
 sudo make install
 ```
 
-### Download OpenBoard sources
+## Download OpenBoard sources
 ```
 # place yourself in the directory you want 
 # (in this example at user's home directory)
@@ -161,20 +161,20 @@ qmake OpenBoard.pro
 make
 ``` 
 
-### Package OpenBoard
+## Package OpenBoard
 
 Go the the `release_scripts` directory : 
 ```
 cd release_scripts/osx
 ```
 
-#### Edit qmake path in build.sh and package.sh
+### Edit qmake path in build.sh and package.sh
 Now, we need to edit the scripts to define where qmake is located. Open build.sh and package.sh and change the value of `BASE_QT_DIR` to : 
 ```
 BASE_QT_DIR=/opt/local/libexec/qt5
 ```
 
-#### Execute the scripts
+### Execute the scripts
 When you want to package a new version of OpenBoard, you have 4 scripts to execute, to create a fully built, packaged, signed and notarized application. Note that you need an Apple developer account to sign and notarize your app.  : 
 
 
