@@ -1,3 +1,6 @@
+### ⚠️ Disclaimer ⚠️ 
+These instructions work only for OpenBoard 1.6.4, and will no longer work for the upcoming version. We recommend you to follow the instructions for Ubuntu 22.04 instead, with the option "Install another version of Qt". To do so, please follow [this link](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-22.04)
+
 ### Prepare your environment
 #### Install git
 ```
