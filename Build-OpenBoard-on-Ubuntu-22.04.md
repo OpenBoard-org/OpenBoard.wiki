@@ -143,7 +143,7 @@ Well done !
 
 
 --------------------------------
-##### Install another version of Qt
+#### Install another version of Qt
 If you want to install another version of Qt, go to Qt downloads page and follow the instructions to download the opensource version of Qt
 
 - https://www.qt.io/download-open-source
