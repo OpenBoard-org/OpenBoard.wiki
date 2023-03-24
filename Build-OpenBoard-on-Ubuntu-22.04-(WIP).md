@@ -61,7 +61,7 @@ this command should result on :
 
 ```
 QMake version x.y
-Using Qt version <Qt_version> in <path_to_your_Qt_folder>/<Qt_version>/gcc_64/lib
+Using Qt version <Qt_version> in <path_to_your_Qt_lib_folder>/lib
 ```
 
 #### Install needed packages
@@ -119,25 +119,19 @@ cd release_scripts
 cd linux
 ```
 
-First, open build.sh in your favourite text editor, and modify this line point to the correct Qt path :
+#### If you installed another version of Qt
+First, open build.sh and package.sh in your favorite text editor, and modify this line to point to the correct Qt path :
 ```
  QT_PATH="<path_to_your_Qt_folder>/<Qt_version>/gcc_64"
 ```
 
-Then, launch the build
+#### Execute the scripts
+
+Launch the build
 ```
 sudo ./build.sh
 ```
 
-Modify package.sh the same way : Go to Qt downloads page and follow the instructions to download the opensource version of Qt
-
-https://www.qt.io/download-open-source
-at the bottom of the page, click on the "Download the Qt Online Installer" button
-on the next page, Qt chose automatically the version corresponding to your current OS, so be sure it is the version you want to download (for this example, "Qt Online Installer for Linux (64-bit)")
-click on the "Download" button
-```
-QT_PATH="<path_to_your_Qt_folder>/<Qt_version>/gcc_64"
-```
 Finally, launch the packaging
 ```
 sudo ./package.sh
