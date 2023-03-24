@@ -2,7 +2,7 @@
 
 It is recommended to install OpenBoard using the installers provided on the Downloads page.
 
-However, if you would rather install it from source, please refer to the instructions below.
+However, if you would rather build it from source, please refer to the instructions below.
 
 ### GNU/Linux
 #### Ubuntu 18.04
