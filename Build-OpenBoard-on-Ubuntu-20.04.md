@@ -1,13 +1,13 @@
-### ⚠️ Disclaimer ⚠️ 
+## ⚠️ Disclaimer ⚠️ 
 These instructions work only for OpenBoard 1.6.4, and will no longer work for the upcoming version. We recommend you to follow the instructions for Ubuntu 22.04 instead, with the option "Install another version of Qt". To do so, please follow [this link](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-22.04)
 
-### Prepare your environment
-#### Install git
+## Prepare your environment
+### Install git
 ```
 sudo apt install git
 ```
 
-#### Install Qt
+### Install Qt
 Go to Qt downloads page and follow the instructions to download the opensource version of Qt
 
 - https://www.qt.io/download-open-source
@@ -30,7 +30,7 @@ Follow the instructions and pick the <Qt_version> you want (for example 5.15.2),
 - QtWebkit only provides packages for Qt 5.15 in their latest release. If you use another version of Qt, you'll have to compile QtWebkit by yourself.
 
 
-#### Install QtWebKit
+### Install QtWebKit
 Download QtWebKit :
 - http://download.qt.io/snapshots/ci/qtwebkit/5.212/latest/qtwebkit/
 
@@ -39,7 +39,7 @@ For this example, we choose the qtwebkit-Linux-RHEL_7_6-GCC-Linux-RHEL_7_6-X86_6
 - Accept to merge the folders.
 
 
-#### Configure qtchooser/qmake
+### Configure qtchooser/qmake
 ```
 sudo apt install qtchooser
 
@@ -59,7 +59,7 @@ QMake version x.y
 Using Qt version <Qt_version> in <path_to_your_Qt_folder>/<Qt_version>/gcc_64/lib
 ```
 
-#### Install needed packages
+### Install OpenBoard dependencies
 ```
 # Informational list of build-essential packages
 sudo apt install build-essential
@@ -96,7 +96,7 @@ sudo apt install libxcb-shape0-dev
 sudo apt install libxcb-xfixes0-dev
 ```
 
-### Download OpenBoard sources
+## Download OpenBoard sources
 ```
 # place yourself in the directory you want 
 # (in this example at user's home directory)
@@ -113,7 +113,7 @@ git clone https://github.com/OpenBoard-org/OpenBoard.git
 git clone https://github.com/OpenBoard-org/OpenBoard-Importer.git
 ```
 
-### Compile OpenBoard
+## Compile OpenBoard
 ``` 
 cd <path_to_openboard>
 cd Openboard
@@ -125,7 +125,7 @@ qmake OpenBoard.pro
 make
 ``` 
 
-### Package OpenBoard
+## Package OpenBoard
 ```
 cd release_scripts
 cd linux
