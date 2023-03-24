@@ -9,6 +9,7 @@
         - [Windows 10 (1.6.4)](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10-(1.6.4))
         - [Windows 10 (1.7)](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10-(1.7))
         - [MacOS](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS)
+        - [MacOS (Universal)](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS-(Universal))
     - [Settings](https://github.com/OpenBoard-org/OpenBoard/wiki/Settings)
 - [Changelog](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog)
 - [Roadmap](https://github.com/OpenBoard-org/OpenBoard/wiki/Roadmap)
