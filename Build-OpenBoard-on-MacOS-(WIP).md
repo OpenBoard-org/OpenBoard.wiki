@@ -35,10 +35,20 @@ git clone https://github.com/OpenBoard-org/OpenBoard.git
 ```
 
 #### Install Qt
-
+```
+sudo port install qt5
+sudo port install qt5-qtwebengine
+```
 
 #### Add qmake to environment variables
-
+Open `/etc/paths` in a text editor with administrator rights :
+```bash
+sudo nano /etc/paths
+```
+And add the following line (the location of the qmake binary, when installed with macports) : 
+```
+/opt/local/libexec/qt5/bin
+```
 
 ### Compile OpenBoard
 Then, go to OpenBard's directory
