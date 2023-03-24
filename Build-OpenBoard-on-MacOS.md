@@ -50,6 +50,12 @@ And add the following line (the location of the qmake binary, when installed wit
 /opt/local/libexec/qt5/bin
 ```
 
+#### Install OpenBoard's dependencies
+```
+sudo port install poppler 
+sudo port install quazip 
+```
+
 ### Compile OpenBoard
 Then, go to OpenBard's directory
 ```
