@@ -6,23 +6,6 @@ These instructions work only for the upcoming version : OpenBoard 1.7. At the ti
 ```
 sudo apt install git
 ```
-
-#### Create an 'openboard' folder and download the sources in it
-```
-# place yourself in the directory you want 
-# (in this example at user's home directory)
-cd
-
-# create the folder
-mkdir openboard
-
-# enter in it
-cd openboard
-
-# download openboard sources
-git clone https://github.com/OpenBoard-org/OpenBoard.git
-```
-
 #### Install Qt
 ##### Install Ubuntu's default version of Qt (Qt 5.15.3)
 If you want to install another version of Qt, please refer to [this section](#install-another-version-of-qt)
@@ -99,6 +82,22 @@ sudo apt install libxcb-shape0-dev
 
 # X C Binding, xfixes extension, development files
 sudo apt install libxcb-xfixes0-dev
+```
+
+### Download 'OpenBoard' sources
+```
+# place yourself in the directory you want 
+# (in this example at user's home directory)
+cd
+
+# create the folder
+mkdir openboard
+
+# enter in it
+cd openboard
+
+# download openboard sources
+git clone https://github.com/OpenBoard-org/OpenBoard.git
 ```
 
 ### Compile OpenBoard
