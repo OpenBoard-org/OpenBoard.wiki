@@ -19,3 +19,6 @@ Building OpenBoard for Debian Stretch is similar to Ubuntu. Some packages have d
 
 ### Windows
 Please follow the instructions on this page => https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10
+
+### MacOS
+Please follow the instructions on this page => https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS
