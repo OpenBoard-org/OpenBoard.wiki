@@ -1,3 +1,6 @@
+### ⚠️ Disclaimer ⚠️ 
+These instructions only work for the upcoming version : OpenBoard 1.7. At the time you are reading, you need to place yourself on the `dev` branch (explained below). If you want to build OpenBoard 1.6.4, you'll need to install QtWebKit instead of QtWebEngine, but we strongly recommend you to use the QtWebEngine library and the `dev` branch. If you still want to build OpenBoard 1.6.4, please refer to the instructions written for OpenBoard 1.6.4 : [click here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10)
+
 ### Prepare your environment
 #### Install git bash
 * https://gitforwindows.org/
@@ -63,6 +66,10 @@ cd openboard
 git clone https://github.com/OpenBoard-org/OpenBoard.git
 git clone https://github.com/OpenBoard-org/OpenBoard-Importer.git
 git clone https://github.com/OpenBoard-org/OpenBoard-ThirdParty.git
+
+# Place yourself on the dev branch
+cd OpenBoard
+git checkout dev
 ```
 
 
