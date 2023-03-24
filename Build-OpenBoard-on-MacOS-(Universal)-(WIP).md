@@ -22,10 +22,10 @@ sudo port upgrade outdated
 ```
 
 ### Install Qt
-#### Download
 *If you already have Qt and added Qt bin path to PATH, you can go to the [next section](#configure-qt-webengine).*
 
-Qt WebEngine is built using Qt, so we need to install a version of Qt6. 
+#### Download Qt
+Qt WebEngine is built using Qt, so we need to install Qt 6.
 
 Download Qt installer from this page : https://www.qt.io/download-qt-installer
 
