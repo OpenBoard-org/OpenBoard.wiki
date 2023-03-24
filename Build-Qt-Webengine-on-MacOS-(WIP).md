@@ -87,6 +87,7 @@ qt-configure-module .. -webengine-proprietary-codecs
 ```
 
 ### Build Qt WebEngine
+This part of the process will take hours to finish. 
 ```
 cmake --build . --parallel
 ```
