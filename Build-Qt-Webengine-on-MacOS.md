@@ -29,6 +29,27 @@ Go to https://www.macports.org/install.php and pick the package corresponding to
 
 Once downloaded, double click on it and follow the instructions to install it. Then, go to your terminal and run : 
 
+### Install Qt
+#### Download
+*If you already have Qt and added Qt bin path to PATH, you can go to the [next section](#configure-qt-webengine).*
+
+Qt WebEngine is built using Qt, so we need to install a version of Qt6. 
+
+Download Qt installer from this page : https://www.qt.io/download-qt-installer
+
+Open it and follow the instructions. 
+
+Select the Qt version you want to install. For this wiki, we'll use the Qt 6.3.2 version, and we simply select : 
+- [x] macOS
+
+Note that for this example, Qt was installed in user's home directory (i-e `/Users/username/Qt`)
+
+#### Add Qt bin path to PATH
+Open `/etc/paths` in your favorite text editor, and add the following entry (adapted to the path you chose to install Qt in) : 
+```
+/Users/username/Qt/6.3.2/macOS/bin
+```
+
 ```
 sudo port -v selfupdate
 sudo port upgrade outdated
@@ -65,27 +86,6 @@ We are in this case, so we do it, but we add `--progress`option to have more out
 ```
 cd qtwebengine #skip if already in
 git submodule update --init --progress
-```
-
-### Install Qt
-#### Download
-*If you already have Qt and added Qt bin path to PATH, you can go to the [next section](#configure-qt-webengine).*
-
-Qt WebEngine is built using Qt, so we need to install a version of Qt6. 
-
-Download Qt installer from this page : https://www.qt.io/download-qt-installer
-
-Open it and follow the instructions. 
-
-Select the Qt version you want to install. For this wiki, we'll use the Qt 6.3.2 version, and we simply select : 
-- [x] macOS
-
-Note that for this example, Qt was installed in user's home directory (i-e `/Users/username/Qt`)
-
-#### Add Qt bin path to PATH
-Open `/etc/paths` in your favorite text editor, and add the following entry (adapted to the path you chose to install Qt in) : 
-```
-/Users/username/Qt/6.3.2/macOS/bin
 ```
 
 ## Configure Qt WebEngine
