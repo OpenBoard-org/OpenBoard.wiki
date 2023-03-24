@@ -51,7 +51,7 @@ go to Qt downloads page and follow the instructions to download the opensource v
 
 Follow the instructions (for this example, Qt is installed in C:\ and pick the <Qt_version> you want (for example 5.15.0), then select :
 
-[x] Desktop 64-bit
+- [x] Desktop 64-bit
     
 For the rest of this tutorial, we suppose Qt is installed at "C:\Qt"
 
