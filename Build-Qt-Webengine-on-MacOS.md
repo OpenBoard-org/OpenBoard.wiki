@@ -59,7 +59,7 @@ git submodule update --init --progress
 
 ### Install Qt
 
-*If you already have Qt and qtchooser installed, you can skip this part and go to the [next section](#configure-qt-webengine).*
+*If you already have Qt and added Qt bin path to PATH, you can go to the [next section](#configure-qt-webengine).*
 
 Qt WebEngine is built using Qt, so we need to install a version of Qt6. 
 
