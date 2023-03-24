@@ -20,7 +20,9 @@ Download CMake dmg (tested with 3.25) : [click](https://github.com/Kitware/CMake
 
 ### add cmake to PATH
 Open `/etc/paths` in your favorite text editor, and add the following entry : 
-```/Applications/CMake.app/Contents/bin```
+```
+/Applications/CMake.app/Contents/bin
+```
 
 ### Install all the dependencies
 ```
