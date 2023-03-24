@@ -145,6 +145,10 @@ sudo ./package.sh
 
 Now, you should see your OpenBoard package in `<path_to_openboard>/Openboard/install/linux>`
 
+Well done !
+
+
+--------------------------------
 ##### Install another version of Qt
 If you want to install another version of Qt, go to Qt downloads page and follow the instructions to download the opensource version of Qt
 
