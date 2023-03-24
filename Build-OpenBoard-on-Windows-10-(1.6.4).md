@@ -103,7 +103,8 @@ qmake xpdf.pro
 nmake
 ```
 
-Then, go to OpenBard's directory
+### OpenBoard
+Now, you can go back to OpenBard's directory
 ```
 cd <path_to_openboard>
 cd Openboard
