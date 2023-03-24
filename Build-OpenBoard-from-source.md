@@ -1,6 +1,4 @@
-# Build OpenBoard from source
-
-Note that if you just want to install OpenBoard and use it, you can simply download it. If so, please go to the [Downloads page](https://github.com/OpenBoard-org/OpenBoard/wiki/Downloads).
+**Important Note** : that if you just want to install OpenBoard and use it, you can simply download it. If so, please go to the [Downloads page](https://github.com/OpenBoard-org/OpenBoard/wiki/Downloads).
 
 However, if you would rather build it from source, please refer to the instructions below.
 
