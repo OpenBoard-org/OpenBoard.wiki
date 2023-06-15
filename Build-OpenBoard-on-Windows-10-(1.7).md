@@ -34,7 +34,7 @@ For the rest of this tutorial, we supposed Qt is installed at "C:\Qt"
     - click on the last button at the bottom of the page, called "environment variables"
     - on the "system variables" window, add the Qt bin folder - where qmake.exe, using msvc 2019, is located - to the `Path` variable  (for example "C:\Qt\5.14.2\msvc2019_64\bin")
 
-* search for "Developer Command Prompt for VS 2019" on Windwos searchbar, click on it
+* search for "x86_x64 Cross Tools Command Prompt for VS 2019" on Windwos searchbar, click on it
 
 You can verify that you correctly configured qmake and nmake by respectively taping `qmake -v` and `nmake/?`
 these commands should show something like following : 
