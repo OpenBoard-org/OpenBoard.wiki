@@ -114,6 +114,11 @@ sudo make install
 ### Build Quazip universal
 
 ```
+git clone https://github.com/stachenov/quazip.git
+cd quazip
+mkdir build
+cd build
+
 cmake .. -DCMAKE_OSX_ARCHITECTURES="x86_64;arm64" -DQUAZIP_QT_MAJOR_VERSION=6 -DCMAKE_INSTALL_PREFIX=/opt/local -DCMAKE_INSTALL_NAME_DIR=/opt/local/lib
 make
 sudo make install
