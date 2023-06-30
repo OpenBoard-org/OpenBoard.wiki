@@ -44,6 +44,10 @@ sudo port install quazip
 sudo port install ffmpeg
 ```
 
+## Install Iceberg
+
+click on this link and install Iceberg => http://s.sudre.free.fr/Software/files/Iceberg.dmg
+
 ## Download OpenBoard sources
 ```
 # place yourself in the directory you want 
