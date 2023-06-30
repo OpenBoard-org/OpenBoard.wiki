@@ -115,6 +115,7 @@ sudo make install
 
 ```
 git clone https://github.com/stachenov/quazip.git
+
 cd quazip
 mkdir build
 cd build
