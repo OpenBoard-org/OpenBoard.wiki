@@ -41,6 +41,7 @@ And add the following line (the location of the qmake binary, when installed wit
 ```
 sudo port install poppler 
 sudo port install quazip 
+sudo port install ffmpeg
 ```
 
 ## Download OpenBoard sources
