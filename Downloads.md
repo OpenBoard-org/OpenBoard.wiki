@@ -16,7 +16,7 @@ Packages are provided for
 For openSUSE preview packages for the upcoming 1.7.0 release are officially available for Tumbleweed. For Leap 15.2, 15.3 and 15.4 the same packages are available as experimental packages from the Education project in the [openSUSE software inventory](https://software.opensuse.org/package/OpenBoard), thanks to [@letsfindaway](https://github.com/letsfindaway). 
 
 ##### FlatHub
-OpenBoard 1.6.3 is available as a flathub package [here](https://flathub.org/apps/details/ch.openboard.OpenBoard), thanks to [@JBBgameich](https://github.com/JBBgameich).
+OpenBoard 1.6.4 is available as a flathub package [here](https://flathub.org/apps/details/ch.openboard.OpenBoard), thanks to [@JBBgameich](https://github.com/JBBgameich).
 
 ## Source
 See [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-from-source) for instructions on how to build OpenBoard from source code. 
