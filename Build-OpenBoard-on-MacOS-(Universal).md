@@ -74,7 +74,6 @@ sudo port install nss +universal
 sudo port install curl +universal
 sudo port install freetype +universal
 sudo port install jpeg +universal
-
 ```
 
 ### Build boost universal 
