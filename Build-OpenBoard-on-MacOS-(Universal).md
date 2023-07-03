@@ -62,7 +62,21 @@ And add the following line (the location of the qmake binary, when installed wit
 ```
 
 ## Install OpenBoard dependencies
-At the time you are reading this page, using macports to install the following libraries with `+universal` won't work, because of a boost issue. So we need to compile them by our own
+At the time you are reading this page, using macports to install the following libraries with `+universal` won't work, because of a boost issue. So we need to compile them by our own. For every other library that may be necessary to build OpenBoard, you can install it using MacPorts, using the `universal` variant, i.e `sudo port install ffmpeg +universal`
+
+```
+sudo port install qt5 +universal
+sudo port install ffmpeg +universal
+sudo port install cairo +universal
+sudo port install openjpeg +universal
+sudo port install fontconfig +universal
+sudo port install nss +universal
+sudo port install curl +universal
+sudo port install freetype +universal
+sudo port install jpeg +universal
+
+```
+
 ### Build boost universal 
 ```
 git clone --recursive https://github.com/boostorg/boost.git
