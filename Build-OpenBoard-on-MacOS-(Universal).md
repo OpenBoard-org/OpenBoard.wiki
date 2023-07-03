@@ -62,7 +62,7 @@ And add the following line (the location of the qmake binary, when installed wit
 ```
 
 ## Install OpenBoard dependencies
-At the time you are reading this page, using macports to install quazpip and poppler with `+universal` won't work, because of a boost issue. So we need to compile them by our own. For every other library that may be necessary to build OpenBoard, you can install it using MacPorts, using the `universal` variant, i.e `sudo port install ffmpeg +universal`
+At the time you are reading this page, using macports to install quazip and poppler with `+universal` won't work, because of a boost issue. So we need to compile them by our own. For every other library that may be necessary to build OpenBoard, you can install it using MacPorts, using the `universal` variant, i.e `sudo port install ffmpeg +universal`
 
 ```
 sudo port install qt5 +universal
