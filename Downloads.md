@@ -2,7 +2,7 @@ The latest version is 1.6.4. Details about this release can be found [here](http
 
 The official website has been updated. See below for latest binaries.
 
-## Binaries
+## Installers
 #### Official packages
 Packages are provided for 
 [Windows 10](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.6.4/OpenBoard_Installer_1.6.4.exe), 
