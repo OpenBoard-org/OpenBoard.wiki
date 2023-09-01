@@ -17,6 +17,10 @@ sudo apt install qtcreator qtbase5-dev qt5-qmake
 **Important Note** : Qt Creator is Qt's IDE. It is not mandatory. If you want to use another one, you don't need to install it.
 
 ### Configure qtchooser/qmake
+
+If you type `qmake -v` on a terminal and it already returns something like this : 
+
+
 ```
 sudo apt install qtchooser
 ```
