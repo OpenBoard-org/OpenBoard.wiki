@@ -83,6 +83,9 @@ sudo apt install libxcb-shape0-dev
 
 # X C Binding, xfixes extension, development files
 sudo apt install libxcb-xfixes0-dev
+
+#Qt libs needed for OpenBoard
+sudo apt install libqt5svg5-dev qttools5-dev qtmultimedia5-dev qtwebengine5-dev
 ```
 
 ## Download OpenBoard sources
