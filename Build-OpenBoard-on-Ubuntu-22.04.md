@@ -1,59 +1,14 @@
-## ⚠️ Disclaimer ⚠️ 
-These instructions only work for the upcoming version : OpenBoard 1.7. At the time you are reading, you need to place yourself on the `dev` branch (explained below). If you want to build OpenBoard 1.6.4, you'll need to install QtWebKit instead of QtWebEngine, but we strongly recommend you to use the QtWebEngine library and the `dev` branch. If you still want to build OpenBoard 1.6.4, please refer to the instructions written for Ubuntu 20.04 : [click here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-20.04)
-
 ## Prepare your environment
-### Install git
-```
-sudo apt install git
-```
 ### Install Qt
-We'll install Ubuntu's default version of Qt (Qt 5.15.3).
+We'll use Ubuntu's default version of Qt (Qt 5.15.3).
 
 If you want to install another version of Qt, please refer to [this section](#install-another-version-of-qt)
-```
-sudo apt install qtcreator qtbase5-dev qt5-qmake
-```
-
-**Important Note** : Qt Creator is Qt's IDE. It is not mandatory. If you want to use another one, you don't need to install it.
-
-### Configure qtchooser/qmake
-If you type `qmake -v` on a terminal and it already returns something like this :
-```
-QMake version x.y
-Using Qt version <Qt_version> in <path_to_your_Qt_lib_folder>/lib
-```
-
-You don't need to congigure qmake via qtchooser, and you can directly go to [this section](#install-openboard-dependencies)
-
-
-First, install qtchooser
+### Install qmake
 
 ```
-sudo apt install qtchooser
+sudo apt install qt5-qmake
 ```
-
-If you installed Ubuntu's default Qt binaries : 
-```
-echo "/usr/lib/x86_64-linux-gnu/qt5/bin/" >> default.conf
-echo "/usr/lib/x86_64-linux-gnu/qt5/lib/" >> default.conf
-```
-
-If you installed another version of Qt : 
-```
-#replace the <path_to_your_Qt_folder> by the correct value (for example, "/home/dev/Qt")
-#replace the <Qt_version> by the correct value (for example, "5.15.2")
-echo "<path_to_your_Qt_folder>/<Qt_version>/gcc_64/bin/" >> default.conf
-echo "<path_to_your_Qt_folder>/<Qt_version>/gcc_64/lib/" >> default.conf
-```
-
-Finally, move it to the qtchooser directory : 
-```
-sudo mv default.conf /usr/lib/x86_64-linux-gnu/qtchooser/
-```
-
-After this, you can verify that you correctly configured qmake by taping `qmake -v`
-this command should result on : 
-
+If you type `qmake -v` on a terminal and it should returns something like this :
 ```
 QMake version x.y
 Using Qt version <Qt_version> in <path_to_your_Qt_lib_folder>/lib
@@ -61,42 +16,25 @@ Using Qt version <Qt_version> in <path_to_your_Qt_lib_folder>/lib
 
 ## Install OpenBoard dependencies
 ```
-# Informational list of build-essential packages
-sudo apt install build-essential
+# what is going to be installed :
+- build-essential # Informational list of build-essential packages (needed to build debian (.deb) packages)
+- libgl1-mesa-dev # free implementation of the OpenGL API -- GLX development files
+- libssl-dev # Secure Sockets Layer toolkit - development files
+- libpoppler-dev # PDF rendering library -- development files
+- libpoppler-cpp-dev # PDF rendering library -- development files (CPP interface)
+- libpoppler-private-dev # PDF rendering library -- private development files
+- libavcodec-dev libavformat-dev libswscale-dev libpaper-dev libva-dev libxcb-shm0-dev
+  libasound2-dev libx264-dev libvpx-dev libvorbis-dev  libtheora-dev libmp3lame-dev 
+  libsdl1.2-dev libopus-dev  libfdk-aac-dev libass-dev liblzma-dev libbz2-dev # ffmpeg libraries and associated dependencies
+- libquazip5-dev # C++ wrapper for ZIP/UNZIP (development files)
+- libxcb-shape0-dev # X C Binding, shape extension, development files
+- libxcb-xfixes0-dev # X C Binding, xfixes extension, development files
+- libqt5svg5-dev qttools5-dev qtmultimedia5-dev qtwebengine5-dev # Additional Qt libs needed for OpenBoard
 
-# free implementation of the OpenGL API -- GLX development files
-sudo apt install libgl1-mesa-dev
+# execute the following command line to install all of the above
 
-# generic font configuration library - runtime
-sudo apt install libfontconfig1 
+sudo apt install build-essential libgl1-mesa-dev libssl-dev libpoppler-dev libpoppler-cpp-dev libpoppler-private-dev libavcodec-dev libavformat-dev libswscale-dev libpaper-dev libva-dev libxcb-shm0-dev libasound2-dev libx264-dev libvpx-dev libvorbis-dev  libtheora-dev libmp3lame-dev libsdl1.2-dev libopus-dev  libfdk-aac-dev libass-dev liblzma-dev libbz2-dev libquazip5-dev libxcb-shape0-dev libxcb-xfixes0-dev libqt5svg5-dev qttools5-dev qtmultimedia5-dev qtwebengine5-dev
 
-# Secure Sockets Layer toolkit - development files
-sudo apt install libssl-dev
-
-# PDF rendering library -- development files
-sudo apt install libpoppler-dev
-
-# PDF rendering library -- development files (CPP interface)
-sudo apt install libpoppler-cpp-dev
-
-# PDF rendering library -- private development files
-sudo apt install  libpoppler-private-dev
-
-# ffmpeg libraries and associated dependencies
-sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev libpaper-dev libva-dev libxcb-shm0-dev libasound2-dev libx264-dev libvpx-dev libvorbis-dev  libtheora-dev li
-bmp3lame-dev libsdl1.2-dev libopus-dev  libfdk-aac-dev libass-dev liblzma-dev libbz2-dev
-
-# C++ wrapper for ZIP/UNZIP (development files)
-sudo apt install libquazip5-dev
-
-# X C Binding, shape extension, development files
-sudo apt install libxcb-shape0-dev
-
-# X C Binding, xfixes extension, development files
-sudo apt install libxcb-xfixes0-dev
-
-#Qt libs needed for OpenBoard
-sudo apt install libqt5svg5-dev qttools5-dev qtmultimedia5-dev qtwebengine5-dev
 ```
 
 ## Download OpenBoard sources
@@ -126,6 +64,32 @@ Then, you can compile OpenBoard
 qmake OpenBoard.pro
 make
 ``` 
+
+If you want to populate OpenBoard's library with its default applications, sounds, and so on, you'll have to copy them from the `resources` directory to the location of the executable : 
+
+```
+cp -r resources/library build/linux/release/product/
+```
+
+If you want to use different translations : 
+```
+cp -r resources/i18n build/linux/release/product/
+```
+
+You will find the executable in the following directory : 
+```
+cd build/linux/release/product/
+```
+
+and can execute the version of OpenBoard you compiled yourself like following : 
+```
+# supposing you placed yourself in build/linux/release/product/
+
+./OpenBoard
+
+# or in another language
+./OpenBoard -lang ja
+```
 
 ## Package OpenBoard
 ```
@@ -187,5 +151,29 @@ Follow the instructions and pick the <Qt_version> you want (for example 6.3.2). 
 
 **Important note** : The QtWebEngine binary provided by Qt does not come with proprietary codecs enabled, which means that you won't be able to play videos using a proprietary codec for sound or video. Some major video platforms like Vimeo and PeerTube won't work. 
 
-When you successfully installed Qt, go back to [this section](#configure-qtchooserqmake)
+#### Install qtchooser
+
+```
+sudo apt install qtchooser
+```
+
+```
+#replace the <path_to_your_Qt_folder> by the correct value (for example, "/home/dev/Qt")
+#replace the <Qt_version> by the correct value (for example, "5.15.2")
+echo "<path_to_your_Qt_folder>/<Qt_version>/gcc_64/bin/" >> default.conf
+echo "<path_to_your_Qt_folder>/<Qt_version>/gcc_64/lib/" >> default.conf
+```
+
+Finally, move it to the qtchooser directory : 
+```
+sudo mv default.conf /usr/lib/x86_64-linux-gnu/qtchooser/
+```
+
+If you type `qmake -v` on a terminal and it should returns something like this :
+```
+QMake version x.y
+Using Qt version <Qt_version> in <path_to_your_Qt_lib_folder>/lib
+```
+
+When you successfully installed Qt, go back to [this section](#install-openboard-dependencies)
 
