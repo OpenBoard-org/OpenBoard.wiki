@@ -8,7 +8,7 @@ If you want to install another version of Qt, please refer to [this section](#in
 ```
 sudo apt install qt5-qmake
 ```
-If you type `qmake -v` on a terminal and it should returns something like this :
+If you type `qmake -v` on a terminal, it should returns something like this :
 ```
 QMake version x.y
 Using Qt version <Qt_version> in <path_to_your_Qt_lib_folder>/lib
