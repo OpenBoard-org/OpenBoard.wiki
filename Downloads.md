@@ -19,4 +19,4 @@ For openSUSE preview packages for the upcoming 1.7.0 release are officially avai
 OpenBoard 1.6.4 is available as a flathub package [here](https://flathub.org/apps/details/ch.openboard.OpenBoard), thanks to [@JBBgameich](https://github.com/JBBgameich).
 
 ## Source
-See [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-from-source) for instructions on how to build OpenBoard from source code. 
+See [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-from-source) for instructions on how to build OpenBoard from source code. 
