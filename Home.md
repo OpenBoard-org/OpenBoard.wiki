@@ -3,7 +3,7 @@
 
 ***
 
-<img src="https://github.com/DIP-SEM/OpenBoard/blob/fe428263d87ac18870dee4ab7ad217af7ff97539/resources/images/banner_linear.png" width=650px>
+<img src="https://github.com/OpenBoard-org/OpenBoard/blob/fe428263d87ac18870dee4ab7ad217af7ff97539/resources/images/banner_linear.png" width=650px>
 
 ## About
 
@@ -16,7 +16,7 @@ OpenBoard is intended for use primarily in schools, and can be used both with in
 
 ## Download
 
-Information about the latest release can be found on the [Downloads](https://github.com/DIP-SEM/OpenBoard/wiki/Downloads) page.
+Information about the latest release can be found on the [Downloads](https://github.com/OpenBoard-org/OpenBoard/wiki/Downloads) page.
 
 ## Features
 Main features include:
