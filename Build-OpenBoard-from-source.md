@@ -1,13 +1,27 @@
-Please follow the instructions corresponding to the operating system you want to build OpenBoard on. 
+Here you'll find instructions to help you build OpenBoard from source.
 
-**Important Note** : if you just want to install OpenBoard and use it, you don't have to build it from source. To simply use it, please go to the [Downloads page](https://github.com/OpenBoard-org/OpenBoard/wiki/Downloads).
+## Officially supported platforms
+The following platforms are officially supported, and instructions for them should be up-to-date :
 
-### Ubuntu
+* [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-22.04)
+* [Windows](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10)
+* [MacOS](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS-(Universal))
 
-Please follow the instructions on [this page](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-22.04)
+## Community-driven
+Feel free to submit a pull request with instructions for other operating systems ! We'll be glad to add it to this page.
 
-### Windows
-Please follow the instructions on [this page](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10)
+## Support
+ If you are stuck or you think some instructions are no longer working for the targeted OS, please open an issue. 
 
-### MacOS
-Please follow the instructions on [this page](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS-(Universal))
+## Documentation for older versions
+Documentation for older versions is still available : 
+* [Windows - OpenBoard <= 1.6.4](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10-(1.6.4-and-before))
+* [Ubuntu 20.04 - OpenBoard <= 1.6.4](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-20.04-(1.6.4-and-before))
+* [MacOS (non-universal package](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS)
+
+## Building Qt WebEngine from source
+Here you'll find some instructions to help you build Qt WebEngine from source, with proprietary codecs enabled : 
+* [Windows](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-Windows-10)
+* [MacOS](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-Webengine-on-MacOS)
+* [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-Ubuntu-20.04)
+
