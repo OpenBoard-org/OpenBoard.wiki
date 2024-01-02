@@ -1,8 +1,10 @@
+These instructions were written for and tested on Ubuntu 22.04 but should at least guide you on any other Debian-like distribution. 
+
 ## Prepare your environment
 ### Install Qt
 We'll use Ubuntu's default version of Qt (Qt 5.15.3).
 
-If you want to install another version of Qt, please refer to [this section](#install-another-version-of-qt)
+If you want or need to install another version of Qt, please refer to [this section](#install-another-version-of-qt)
 ### Install qmake
 
 ```
