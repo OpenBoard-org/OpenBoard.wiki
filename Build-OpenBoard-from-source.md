@@ -20,7 +20,7 @@ Here you'll find some instructions to help you build Qt WebEngine from source, w
 * [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-Ubuntu-20.04)
 
 ## Documentation for older versions
-Documentation for older versions is still available : 
+Documentation for older versions of OpenBoard or Qt is still available : 
 * [Windows - OpenBoard <= 1.6.4](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10-(1.6.4-and-before))
 * [Ubuntu 20.04 - OpenBoard <= 1.6.4](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-20.04-(1.6.4-and-before))
 * [MacOS (non-universal package)](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS)
