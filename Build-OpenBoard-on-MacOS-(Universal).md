@@ -1,5 +1,5 @@
 ## ⚠️ Disclaimer ⚠️ 
-These instructions work only for the coming version : OpenBoard 1.7. At the time you are reading, you need to place yourself on the `dev` branch (explained below). Universal building is not supported before Qt 5.15.10, which is for now only available with a commercial license. For now, these instructions are made to work with Qt 6, and were not tested with Qt 5.15.10.
+Universal building is not supported before Qt 5.15.10, which is at this point only available with a commercial license. For now, these instructions are made to work with Qt 6, and were not tested with Qt 5.15.10. We recommend the use of Qt 6.5
 
 ## Prepare your environment
 ### Install XCode
