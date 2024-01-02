@@ -1,6 +1,3 @@
-## ⚠️ Disclaimer ⚠️ 
-These instructions work only for the coming version : OpenBoard 1.7. At the time you are reading, you need to place yourself on the `dev` branch (explained below). If you want to build OpenBoard 1.6.4, you'll need to install QtWebKit instead of QtWebEngine, but we strongly recommend you to use the QtWebEngine library and the `dev` branch instead.
-
 ## Prepare your environment
 ### Install XCode
 Install Xcode via Apple Store. Then, open a terminal and run the following command : 
