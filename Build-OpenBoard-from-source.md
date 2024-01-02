@@ -7,11 +7,11 @@ Please follow the instructions corresponding to the operating system you want to
 
 You might be able to compile OpenBoard in Ubuntu 18.04 following Ubuntu 20.04 instructions.
 
-#### Ubuntu 20.04
+#### Ubuntu 20.04 (1.6.4 and before)
 
-Please follow the instructions on this page => https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-20.04
+Please follow the instructions on this page => https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-20.04-(1.6.4-and-before)
 
-#### Ubuntu 22.04
+#### Ubuntu 20.04 and Ubuntu 22.04
 
 Please follow the instructions on this page => https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-22.04
 
