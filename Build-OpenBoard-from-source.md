@@ -3,7 +3,7 @@ Here you'll find instructions to help you build OpenBoard from source.
 ## Officially supported platforms
 The following platforms are officially supported, and instructions for them should be up-to-date :
 
-* [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-22.04)
+* [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu)
 * [Windows](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows-10)
 * [MacOS](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS-(Universal))
 
