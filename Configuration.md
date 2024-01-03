@@ -1,4 +1,4 @@
-OpenBoard settings
+OpenBoard configuration
 -------------------
 
 ### Settings location
