@@ -17,7 +17,7 @@ Feel free to submit a pull request with instructions for other operating systems
 Here you'll find some instructions to help you build Qt WebEngine from source, with proprietary codecs enabled : 
 * [Windows](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-Windows)
 * [MacOS](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-Webengine-on-MacOS)
-* [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-Ubuntu-20.04)
+* [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-Ubuntu)
 
 ## Documentation for older versions
 Documentation for older versions of OpenBoard or Qt is still available : 
