@@ -7,7 +7,7 @@
         - [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu)
         - [Windows](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows)
         - [MacOS (Universal)](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS-(Universal))
-    - [Settings](https://github.com/OpenBoard-org/OpenBoard/wiki/Settings)
+    - [Configuration](https://github.com/OpenBoard-org/OpenBoard/wiki/Configuration)
 - [Changelog](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog)
 - [Roadmap](https://github.com/OpenBoard-org/OpenBoard/wiki/Roadmap)
 
