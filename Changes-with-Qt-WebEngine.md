@@ -30,10 +30,9 @@ The switch to the new web engine offers the possibility to rework the embedding 
 - Embed a screenshot of a complete web page or a selected part of the page. This feature did exist before and is unchanged.
 - Embed an image from a web page. This can be achieved by copying the image in the web browser using the context menu and pasting it on the board using Ctrl-V.
 
-# Changes with widgets
-# Configuration keys
+# Parameters
 
-The web browser uses a set of configuration keys which can be adapted by the user in the OpenBoardUser.config file. The following is the default set taken from OpenBoard.config:
+The web browser uses a set of parameters which can be adapted by the user in the `OpenBoardUser.config` file. The following is the default set taken from `OpenBoard.config`:
 ```ini
 [Web]
 AlternativeUserAgent="Mozilla/5.0 (%1; %2; rv:91.0) Gecko/20100101 Firefox/91.0"
