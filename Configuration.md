@@ -1,7 +1,7 @@
 OpenBoard configuration
 -------------------
 
-### Settings location
+### Configuration files location
 
 OpenBoard stores its settings in several places. First of all, default application settings are set in the application's C++ code. This way, if a configuration file is missing or incomplete, it is automatically generated and/or completed.
 
