@@ -97,3 +97,5 @@ When opening a document the contained widgets are scanned. If OpenBoard comes wi
 # Browser engine updates
 
 The browser engine is a separate package and can be updated independent of the Qt version used to build OpenBoard. An update mechanism for the web engine independent of the OpenBoard core should be considered.
+
+*This page was written by @letsfindaway.*
