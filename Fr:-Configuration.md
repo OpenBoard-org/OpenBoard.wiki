@@ -69,7 +69,7 @@ Ces paramètres sont:
 - `Podcast/RecordingDirectory`
 
 
-Dans tous ces chemins, les "wild cards" suivants peuvent être utilisés:
+Dans tous ces chemins, les "wild cards" suivants peuvent être utilisées:
 
 - `{Documents}` : le chemin de stockage par défaut des documents (p. ex `~/Documents/` sous Linux)
 - `{Home}` : le répertoire de l'utilisateur (p. ex `~`)
@@ -79,11 +79,6 @@ Dans tous ces chemins, les "wild cards" suivants peuvent être utilisés:
 Par exemple, pour spécifier le chemin de stockage des vidéos comme `~/videos`, on peut ajouter la ligne suivante au fichier de configuration, sous la catégorie `[App]` :
 
     UserVideoDirectory={Home}/videos
-
-
-### Mise à jour 1.02 -> 1.3
-
-La version 1.3 introduit quelques changements dans les paramètres. Du code a été inclus pour vérifier les paramètres affectés et éviter qu'OpenBoard plante à cause de ceux-ci, mais au cas où, vous trouverez ci-dessous un résumé des changements.
 
 #### Couleurs
 - Le nombre de couleurs disponibles passe de 4 à 5. Si le fichier de configuration ne spécifie que 4 couleurs "sélectionnées", ce réglage est écrasé.
