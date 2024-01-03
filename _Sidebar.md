@@ -4,7 +4,7 @@
 - [Downloads](https://github.com/OpenBoard-org/OpenBoard/wiki/Downloads)
 - Documentation
     - [Build OpenBoard from source](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-from-source)
-        - [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu-22.04)
+        - [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu)
         - [Windows](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows)
         - [MacOS (Universal)](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS-(Universal))
     - [Settings](https://github.com/OpenBoard-org/OpenBoard/wiki/Settings)
