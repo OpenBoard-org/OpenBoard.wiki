@@ -1,5 +1,7 @@
 This page enumerates all the parameters you can edit to make OpenBoard behave the way you like. Some parameters are no longer used but maintained on the list for traceability (find commits related to a parameter when we change our mind and want to reuse it) and curious people.
 
+Description will be progressively added to all the parameters.
+
 ### `App` Section
 `App` Section contains global parameters. It starts in the configuration file by the declaration of the section as followed : `[App]`. The following parameters can be used in it : 
 | Parameter  | Description                                    |Default value|Status|
