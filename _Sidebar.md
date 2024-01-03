@@ -18,6 +18,6 @@
 - Documentation
     - [Construire OpenBoard à partir des sources](https://github.com/OpenBoard-org/OpenBoard/wiki/Construire-OpenBoard-%C3%A0-partir-des-sources)
         - [Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/wiki/Construire-OpenBoard-sur-Ubuntu-20.04)
-    - [Paramètres](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Param%C3%A8tres)
+    - [Configuration](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Configuration)
 - [Journal des modifications](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications)
 - [Feuille de route](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Feuille-de-route)
