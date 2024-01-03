@@ -69,31 +69,31 @@ Additionally cookies can be deleted when OpenBoard is ended by setting `CookieAu
 - full domains, which must match literally,
 - domain suffixes starting with a dot . which match this domain and any subdomain of that.
 
-HistoryLimit
+### `HistoryLimit`
 
 This key specifies the number of days to keep a URL in the browser history which is used for URL auto-completion.
 Homepage
 
 Default URL when switching to the web browser for the first time.
-PrivateBrowsing
+### `PrivateBrowsing`
 
 when this key is set to true the WebEngine does not store any persistent data about the current browsing session. This includes the cache, cookies and history.
-SearchEngineUrl
+### ´SearchEngineUrl`
 
-See [above](https://github.com/letsfindaway/OpenBoard/wiki/Changes-with-QWebEngine#web-search).
-ShowPageImediatelyOnMirroredScreen
+See [above](https://github.com/OpenBoard-Org/OpenBoard/wiki/Changes-with-QWebEngine#web-search).
+`ShowPageImediatelyOnMirroredScreen`
 
 If set to true, show the web browser immediately on the display screen (if one is available). When set to false, the mirroring has to be enabled by clicking on the "Eye" icon.
-UseExternalBrowser
+### `UseExternalBrowser`
 
-If set to true, open URLs in the system browser instead of the integrated browser engine.
-Compatibility with previous boards
+If set to `true`, open URLs in the system browser instead of the integrated browser engine.
+# Compatibility with previous boards
 
 Many of the widgets are small, web-browser-based applications. They have the ability to interact with the board, e.g. to change the pen color (see ColorChooser) or set a background image (see Papier). For these interactions with the board they are using a so-called API. Unfortunately, this API has to change with the introduction of the new web engine.
 
 For new boards this is not a problem, as the widget applications are all updated to work with the new API. Boards created with previous versions of OpenBoard might however be affected of that change. OpenBoard saves a copy of each widget placed on the board in the document directory. For existing boards, this copy might contain versions of the widget using the old API.
 
 When opening a document the contained widgets are scanned. If OpenBoard comes with an updated version of a widget, then the widget code in the document is replaced by the new version. Any settings are retained.
-Browser engine updates
+# Browser engine updates
 
 The browser engine is a separate package and can be updated independent of the Qt version used to build OpenBoard. An update mechanism for the web engine independent of the OpenBoard core should be considered.
