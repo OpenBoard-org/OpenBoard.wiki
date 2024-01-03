@@ -1,4 +1,4 @@
-Paramètres de configuration
+Configuration d'OpenBoard
 -------------------------------
 
 ### Emplacement des paramètres
