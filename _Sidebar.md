@@ -15,9 +15,6 @@
 
 - [Accueil](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-accueil)
 - [Téléchargements](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-t%C3%A9l%C3%A9chargements)
-- Documentation
-    - [Construire OpenBoard à partir des sources](https://github.com/OpenBoard-org/OpenBoard/wiki/Construire-OpenBoard-%C3%A0-partir-des-sources)
-        - [Ubuntu 20.04](https://github.com/OpenBoard-org/OpenBoard/wiki/Construire-OpenBoard-sur-Ubuntu-20.04)
-    - [Configuration](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Configuration)
+- [Configuration](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Configuration)
 - [Journal des modifications](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications)
 - [Feuille de route](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Feuille-de-route)
