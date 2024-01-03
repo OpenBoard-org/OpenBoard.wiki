@@ -78,7 +78,8 @@ Default URL when switching to the web browser for the first time.
 ### `PrivateBrowsing`
 
 when this key is set to true the WebEngine does not store any persistent data about the current browsing session. This includes the cache, cookies and history.
-### ´SearchEngineUrl`
+
+### `SearchEngineUrl`
 
 See [above](https://github.com/OpenBoard-Org/OpenBoard/wiki/Changes-with-QWebEngine#web-search).
 `ShowPageImediatelyOnMirroredScreen`
