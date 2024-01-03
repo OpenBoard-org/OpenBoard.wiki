@@ -83,9 +83,6 @@ For example, if you want the videos to be stored in `~/videos`, you can add the 
 
     UserVideoDirectory={Home}/videos
 
-### 1.02 -> 1.3 update
-Version 1.3 comes with a few changes in the settings. Code has been included to check the affected settings and make sure that the application doesn't crash if an old configuration file is used (as would be the case after an upgrade) but just in case, here is a summary of the changes.
-
 #### Colors 
 
 - The number of available pen colors passed from four to five. If the settings file lists only four "selected" colors, this setting is replaced.
