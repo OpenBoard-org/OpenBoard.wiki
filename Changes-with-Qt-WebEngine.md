@@ -1,4 +1,4 @@
-The change from the outdated QWebKit based browser engine to the Chrome based QWebEngine is mainly an "under-the-hood" change. But it has also impact to the end user, as it affects features like the embedding of web content on the board.
+The change from the outdated `QtWebKit` based browser engine to the Chrome based `Qt WebEngine` is mainly an "under-the-hood" change. But it has also impact to the end user, as it affects features like the embedding of web content on the board.
 
 # Web browsing
 
