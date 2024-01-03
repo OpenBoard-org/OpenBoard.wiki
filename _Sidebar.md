@@ -16,8 +16,8 @@
             - [Windows](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-Windows)
             - [macOS](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-macOS)
         - [Changes with Qt WebEngine](https://github.com/OpenBoard-org/OpenBoard/wiki/Changes-with-Qt-WebEngine)
-    - Widgets
-        - Widget API
+    - Creating Web Widgets
+        - [The Web Widgets API](https://github.com/OpenBoard-org/OpenBoard/wiki/The-Web-Widgets-API)
         - [Update a Widget to the new API](https://github.com/letsfindaway/OpenBoard/wiki/Guide-for-widget-update)
 - [Changelog](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog)
 - [Roadmap](https://github.com/OpenBoard-org/OpenBoard/wiki/Roadmap)
