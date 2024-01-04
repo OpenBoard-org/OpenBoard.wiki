@@ -143,3 +143,5 @@ When a document is opened, OpenBoard checks the widget API usage by scanning for
 Note that there is no downgrade mechanism. So documents containing widgets with the new widget API will most likely not properly work on older versions of OpenBoard.
 
 If a widget cannot be upgraded, OpenBoard will show a grey rectangle with a hint indicating the incompatibility.
+
+*This page was written by @letsfindaway*
