@@ -18,7 +18,7 @@
         - [Changes with Qt WebEngine](https://github.com/OpenBoard-org/OpenBoard/wiki/Changes-with-Qt-WebEngine)
     - Creating Web Widgets
         - [The Web Widgets API](https://github.com/OpenBoard-org/OpenBoard/wiki/The-Web-Widgets-API)
-        - [Update a Widget to the new API](https://github.com/letsfindaway/OpenBoard/wiki/Guide-for-widget-update)
+        - [How to update a widget to the new API](https://github.com/OpenBoard-org/OpenBoard/wiki/How-to-update-a-widget-to-the-new-API)
 - [Changelog](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog)
 - [Roadmap](https://github.com/OpenBoard-org/OpenBoard/wiki/Roadmap)
 
