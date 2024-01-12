@@ -11,7 +11,7 @@ A Web Widget (or application) is a website that you can use directly in the boar
 
 You'll find a template to help you start quickly in [OpenBoard](https://github.com/OpenBoard-org/OpenBoard/tree/dev)/[resources](https://github.com/OpenBoard-org/OpenBoard/tree/dev/resources)/[widgets](https://github.com/OpenBoard-org/OpenBoard/tree/dev/resources/widgets)/[template.wgt](https://github.com/OpenBoard-org/OpenBoard/tree/dev/resources/widgets/template.wgt). You can also download it from [here](https://openboard.ch/download/template.wgt.zip)
 
-Give also a look at other applications, to see some examples of what can be achieved. 
+Give also a look at the other applications and interactivities, to see some examples of what can be achieved. 
 
 ![image](https://github.com/OpenBoard-org/OpenBoard/assets/11720903/297839a7-3efb-466c-b204-0959e666e623)
 
