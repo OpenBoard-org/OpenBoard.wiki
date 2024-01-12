@@ -14,6 +14,10 @@ Packages are provided for
 
 For openSUSE packages for the 1.7.0 release are available in the official package repositories for Tumbleweed and Leap 15.5, thanks to [@letsfindaway](https://github.com/letsfindaway). 
 
+##### Arch Linux
+
+OpenBoard 1.7.0 is available on AUR, thanks to [@fsiegert](https://github.com/fsiegert).
+
 ##### FlatHub
 OpenBoard 1.7.0 is available as a flathub package [here](https://flathub.org/apps/details/ch.openboard.OpenBoard), thanks to [@JBBgameich](https://github.com/JBBgameich).
 
