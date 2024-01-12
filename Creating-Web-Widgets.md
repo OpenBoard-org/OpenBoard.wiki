@@ -1,5 +1,7 @@
 Creating Web Widget that you can use in OpenBoard is actually pretty simple ! If you know how to create a web page, you're almost done.
 
+More importantly, you don't need to have C++ knowledge, to build OpenBoard in order to start coding your web widget. Simply install OpenBoard, and you'll be able to start working on your site directly in it. 
+
 # What is a web widget ?
 
 A Web Widget (or application) is a website that you can use directly in the board. It is composed of a folder, ending with `.wgt`, in which you'll find three important files : 
@@ -23,6 +25,20 @@ OpenBoard comes with an API that gives you access to some parameters and feature
 * intercept some OpenBoard events like the cursor is entering your widget, your widget is resized, etc
 
 You'll find more details on this API following [this page](https://github.com/OpenBoard-org/OpenBoard/wiki/The-Web-Widgets-API).
+
+# How to test my Web Widget ?
+
+Once OpenBoard is installed, you just have to put your `.wgt` in the `library/applications` folder. Depending on the OS, it is located : 
+* on Windows, in `Program Files/OpenBoard/library/applications`
+* on Linux, in `opt/openboard/library/applications`
+* on macOS, in `OpenBoard.app/Contents/Resources/library/applications`
+
+After you placed your widget in the folder mentioned above, launch OpenBoard, and you should find it in the `Applications` folder. Drag and Drop it on the Board to see it in action ! 
+
+You'll also find a "Reload" action, and a "Web Inspector" to help you debug your page, by right clicking in on your widget.
+
+![image](https://github.com/OpenBoard-org/OpenBoard/assets/11720903/7312ca94-75bc-4a0c-92e1-94a3687ba9e6)
+
 
 # Adding your Web Widget to the official OpenBoard
 
