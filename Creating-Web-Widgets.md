@@ -26,6 +26,6 @@ You'll find more details on this API following [this page](https://github.com/Op
 
 # Adding your Web Widget to the official OpenBoard
 
-If you think your application is absolutely awesome (it probably is) and want to share it with the world so everybody can benefit it, just submit it via a pull request, and we'll be glad to look at it, to see if it can be added to the list of official apps. Some community-made web widgets have already been included, like Papier or Camera, so don't hesitate !
+If you think your Web Widget is absolutely awesome (it probably is) and want to share it with the world so everybody can benefit it, just submit it via a pull request, and we'll be glad to look at it, to see if it can be added to the list of official apps. Some community-made web widgets have already been included, like Papier or Camera, so don't hesitate !
 
 # Your turn !
