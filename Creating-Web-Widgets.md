@@ -33,7 +33,7 @@ Once OpenBoard is installed, you just have to put your `.wgt` in the `library/ap
 * on Linux, in `opt/openboard/library/applications`
 * on macOS, in `OpenBoard.app/Contents/Resources/library/applications`
 
-After you placed your widget in the folder mentioned above, launch OpenBoard, and you should find it in the `Applications` folder. Drag and Drop it on the Board to see it in action ! 
+After you placed your widget in the folder mentioned above, launch OpenBoard, and you should find it in the `Applications` folder of the OpenBoard library (the right palette when you're in Board Mode or Desktop Mode). Drag and Drop it on the Board to see it in action ! 
 
 You'll also find a "Reload" action, and a "Web Inspector" to help you debug your page, by right clicking in on your widget.
 
