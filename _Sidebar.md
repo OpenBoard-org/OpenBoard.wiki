@@ -10,15 +10,16 @@
             - [MacOS](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS-(Universal))
         - [Configuration](https://github.com/OpenBoard-org/OpenBoard/wiki/Configuration)
         - [Parameters](https://github.com/OpenBoard-org/OpenBoard/wiki/Parameters)
+    - Web Widgets
+        - [Creating Web Widgets](https://github.com/OpenBoard-org/OpenBoard/wiki/Creating-Web-Widgets)
+        - [The Web Widgets API](https://github.com/OpenBoard-org/OpenBoard/wiki/The-Web-Widgets-API)
+        - [How to update a widget to the new API](https://github.com/OpenBoard-org/OpenBoard/wiki/How-to-update-a-widget-to-the-new-API)
     - Qt WebEngine
         - Build Qt WebEngine from source
             - [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-Ubuntu)
             - [Windows](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-Windows)
             - [macOS](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-macOS)
         - [Changes with Qt WebEngine](https://github.com/OpenBoard-org/OpenBoard/wiki/Changes-with-Qt-WebEngine)
-    - [Creating Web Widgets](https://github.com/OpenBoard-org/OpenBoard/wiki/Creating-Web-Widgets)
-        - [The Web Widgets API](https://github.com/OpenBoard-org/OpenBoard/wiki/The-Web-Widgets-API)
-        - [How to update a widget to the new API](https://github.com/OpenBoard-org/OpenBoard/wiki/How-to-update-a-widget-to-the-new-API)
 - [Changelog](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog)
 - [Roadmap](https://github.com/OpenBoard-org/OpenBoard/wiki/Roadmap)
 
