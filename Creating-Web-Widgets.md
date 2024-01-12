@@ -24,7 +24,7 @@ OpenBoard comes with an API that gives you access to some parameters and feature
 
 You'll find more details on this API following [this page](https://github.com/OpenBoard-org/OpenBoard/wiki/The-Web-Widgets-API).
 
-# Adding new Web Widget to official OpenBoard
+# Adding your Web Widget to the official OpenBoard
 
 If you think your application is absolutely awesome (it probably is) and want to share it with the world so everybody can benefit it, just submit it via a pull request, and we'll be glad to look at it, to see if it can be added to the list of official apps. Some community-made web widgets have already been included, like Papier or Camera, so don't hesitate !
 
