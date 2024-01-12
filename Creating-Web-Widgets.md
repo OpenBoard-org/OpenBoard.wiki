@@ -26,14 +26,27 @@ OpenBoard comes with an API that gives you access to some parameters and feature
 
 You'll find more details on this API following [this page](https://github.com/OpenBoard-org/OpenBoard/wiki/The-Web-Widgets-API).
 
-# How to test my Web Widget ?
+# Where to put my Web Widget, so I can use it on OpenBoard ?
 
-Once OpenBoard is installed, you just have to put your `.wgt` in the `library/applications` folder. Depending on the OS, it is located : 
+Once OpenBoard is installed, you just have to put your `.wgt` in the `interactive content` folder. Depending on the OS, it is located : 
+* on Windows, in `%localappdata%/OpenBoard/interactive content`
+* on Linux, in `~/.local/share/OpenBoard/interactive content`
+* on macOS, in `~/Library/Application Support/OpenBoard/interactive content`
+
+Note that you can organize your web widgets using sub-folders, if you want.
+
+#### I want every user of my computer to have it. How can I do ?
+
+If you have `root` or `admin` privileges on your machine, you just have to put your `.wgt` in OpenBoard's installation folder, under `library/applications`. Depending on the OS, it is located : 
 * on Windows, in `Program Files/OpenBoard/library/applications`
 * on Linux, in `opt/openboard/library/applications`
 * on macOS, in `OpenBoard.app/Contents/Resources/library/applications`
 
-After you placed your widget in the folder mentioned above, launch OpenBoard, and you should find it in the `Applications` folder of the OpenBoard library (the right palette when you're in Board Mode or Desktop Mode). Drag and Drop it on the Board to see it in action ! 
+Please note that if you install a new OpenBoard version, you may loose your web widgets if they are installed directly in OpenBoard installation folder. 
+
+# How to test my Web Widget
+
+After you placed your widget in one of the folders mentioned above, launch OpenBoard, and you should find it in the `Applications` folder of the OpenBoard library (the right palette when you're in Board Mode or Desktop Mode). Drag and Drop it on the Board to see it in action ! 
 
 You'll also find a "Reload" action, and a "Web Inspector" to help you debug your page, by right clicking in on your widget.
 
@@ -43,5 +56,12 @@ You'll also find a "Reload" action, and a "Web Inspector" to help you debug your
 # Adding your Web Widget to the official OpenBoard
 
 If you think your Web Widget is absolutely awesome (it probably is) and want to share it with the world so everybody can benefit it, just submit it via a pull request, and we'll be glad to look at it, to see if it can be added to the list of official apps. Some community-made web widgets have already been included, like Papier or Camera, so don't hesitate !
+
+### How can I submit it ?
+
+* clone the repository : `git clone https://github.com/OpenBoard-org/OpenBoard.git`
+* copy your widget to the `resources/library/applications` folder
+* commit your work
+* Create a [pull request](https://github.com/OpenBoard-org/OpenBoard/pulls)
 
 # Your turn !
