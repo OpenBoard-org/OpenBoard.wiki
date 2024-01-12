@@ -5,13 +5,13 @@ More importantly, you don't need to have C++ knowledge, to build OpenBoard in or
 # What is a web widget ?
 
 A Web Widget (or application) is a website that you can use directly in the board. It is composed of a folder, ending with `.wgt`, in which you'll find three important files : 
-* a `config.xml` file that gives some useful informations to OpenBoard in order to display it in the Applications library
-* a `icon.png` that illustrates your app
-* an `index.html` (or another entry point, as long as it's corresponding at what is defined in the `config.xml`) that is the entry point of your website.
+* a `config.xml` file that gives some useful information to OpenBoard in order to display it in the Applications library
+* an `icon.png` that illustrates your app
+* an `index.html` (or another entry point, as long as it's corresponding to what is defined in the `config.xml`) that is the entry point of your website.
 
-You'll find a template to help you start quickly in [OpenBoard](https://github.com/OpenBoard-org/OpenBoard/tree/dev)/[resources](https://github.com/OpenBoard-org/OpenBoard/tree/dev/resources)/[widgets](https://github.com/OpenBoard-org/OpenBoard/tree/dev/resources/widgets)/[template.wgt](https://github.com/OpenBoard-org/OpenBoard/tree/dev/resources/widgets/template.wgt). You can also download it from [here](https://openboard.ch/download/template.wgt.zip)
+You'll find a template to gt you started quickly in [OpenBoard](https://github.com/OpenBoard-org/OpenBoard/tree/dev)/[resources](https://github.com/OpenBoard-org/OpenBoard/tree/dev/resources)/[widgets](https://github.com/OpenBoard-org/OpenBoard/tree/dev/resources/widgets)/[template.wgt](https://github.com/OpenBoard-org/OpenBoard/tree/dev/resources/widgets/template.wgt). You can also download it from [here](https://openboard.ch/download/template.wgt.zip)
 
-Give also a look at the other applications and interactivities, to see some examples of what can be achieved. 
+Take also a look at the other applications and interactivities, to see some examples of what can be achieved. 
 
 ![image](https://github.com/OpenBoard-org/OpenBoard/assets/11720903/297839a7-3efb-466c-b204-0959e666e623)
 
@@ -19,7 +19,7 @@ Give also a look at the other applications and interactivities, to see some exam
 
 # Interacting with OpenBoard 
 
-OpenBoard comes with an API that gives you access to some parameters and features, making possible to interact with OpenBoard. For example, you can, from your widget :
+OpenBoard comes with an API that gives you access to some parameters and features, making it possible to interact with OpenBoard. For example, you can use your widget to:
 * change the tool currently used in the application (pen, marker, line, eraser, etc)
 * change the color of the pen or the marker (this is what the ColorPicker application does)
 * intercept some OpenBoard events like the cursor is entering your widget, your widget is resized, etc
@@ -42,7 +42,7 @@ If you have `root` or `admin` privileges on your machine, you just have to put y
 * on Linux, in `opt/openboard/library/applications`
 * on macOS, in `OpenBoard.app/Contents/Resources/library/applications`
 
-Please note that if you install a new OpenBoard version, you may loose your web widgets if they are installed directly in OpenBoard installation folder. 
+Please note that if you install a new OpenBoard version, you may loose your web widgets if they are installed directly in the OpenBoard installation folder. 
 
 # How to test my Web Widget
 
@@ -55,11 +55,11 @@ You'll also find a "Reload" action, and a "Web Inspector" to help you debug your
 
 # Adding your Web Widget to the official OpenBoard
 
-If you think your Web Widget is absolutely awesome (it probably is) and want to share it with the world so everybody can benefit it, just submit it via a pull request, and we'll be glad to look at it, to see if it can be added to the list of official apps. Some community-made web widgets have already been included, like Papier or Camera, so don't hesitate !
+If you think your Web Widget is absolutely awesome (it probably is) and you want to share it with the world so everybody can benefit from it, just submit it via a pull request, and we'll be glad to look at it, to see if it can be added to the list of official apps. Some community-made web widgets have already been included, like Papier or Camera, so don't hesitate !
 
 ### How can I submit it ?
 
-* clone the repository : `git clone https://github.com/OpenBoard-org/OpenBoard.git`
+* [fork](https://github.com/OpenBoard-org/OpenBoard/fork) and clone the repository : `git clone https://github.com/<username>/OpenBoard.git`
 * copy your widget to the `resources/library/applications` folder
 * commit your work
 * Create a [pull request](https://github.com/OpenBoard-org/OpenBoard/pulls)
