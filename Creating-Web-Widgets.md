@@ -1,0 +1,31 @@
+Creating Web Widget that you can use in OpenBoard is actually pretty simple ! If you know how to create a web page, you're almost done.
+
+# What is a web widget ?
+
+A Web Widget (or application) is a website that you can use directly in the board. It is composed of a folder, ending with `.wgt`, in which you'll find three important files : 
+* a `config.xml` file that gives some useful informations to OpenBoard in order to display it in the Applications library
+* a `icon.png` that illustrates your app
+* an `index.html` (or another entry point, as long as it's corresponding at what is defined in the `config.xml`) that is the entry point of your website.
+
+You'll find a template to help you start quickly in [OpenBoard](https://github.com/OpenBoard-org/OpenBoard/tree/dev)/[resources](https://github.com/OpenBoard-org/OpenBoard/tree/dev/resources)/[widgets](https://github.com/OpenBoard-org/OpenBoard/tree/dev/resources/widgets)/[template.wgt](https://github.com/OpenBoard-org/OpenBoard/tree/dev/resources/widgets/template.wgt).
+
+Give also a look at other applications, to see some examples of what can be achieved. 
+
+![image](https://github.com/OpenBoard-org/OpenBoard/assets/11720903/297839a7-3efb-466c-b204-0959e666e623)
+
+**Important note :** OpenBoard is not allergic to modern libraries, so you don't have to stick to basic HTML apps. if you have an Angular, Vue, React or a WebGL app that can run in your favorite navigator, you can turn it into an OpenBoard application, by just adding it to a `.wgt` folder and by following the other basic rules given above !
+
+# Interacting with OpenBoard 
+
+OpenBoard comes with an API that gives you access to some parameters and features, making possible to interact with OpenBoard. For example, you can, from your widget :
+* change the tool currently used in the application (pen, marker, line, eraser, etc)
+* change the color of the pen or the marker (this is what the ColorPicker application does)
+* intercept some OpenBoard events like the cursor is entering your widget, your widget is resized, etc
+
+You'll find more details on this API following [this page](https://github.com/OpenBoard-org/OpenBoard/wiki/The-Web-Widgets-API).
+
+# Adding new Web Widget to official OpenBoard
+
+If you think your application is absolutely awesome (it probably is) and want to share it with the world so everybody can benefit it, just submit it via a pull request, and we'll be glad to look at it, to see if it can be added to the list of official apps. Some community-made web widgets have already been included, like Papier or Camera, so don't hesitate !
+
+# Your turn !
