@@ -7,7 +7,7 @@
         - [Build OpenBoard from source](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-from-source)
             - [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu)
             - [Windows](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows)
-            - [MacOS (Universal)](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS-(Universal))
+            - [MacOS](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS-(Universal))
         - [Configuration](https://github.com/OpenBoard-org/OpenBoard/wiki/Configuration)
         - [Parameters](https://github.com/OpenBoard-org/OpenBoard/wiki/Parameters)
     - Qt WebEngine
