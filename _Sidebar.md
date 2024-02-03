@@ -8,6 +8,7 @@
             - [Ubuntu](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Ubuntu)
             - [Windows](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-Windows)
             - [MacOS](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS-(Universal))
+            - [CMake Build System for Linux](https://github.com/OpenBoard-org/OpenBoard/wiki/CMake-Build-System-for-Linux)
         - [Configuration](https://github.com/OpenBoard-org/OpenBoard/wiki/Configuration)
         - [Parameters](https://github.com/OpenBoard-org/OpenBoard/wiki/Parameters)
     - Web Widgets
