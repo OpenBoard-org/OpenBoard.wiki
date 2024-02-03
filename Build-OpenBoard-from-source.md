@@ -8,7 +8,7 @@ The following platforms are officially supported, and instructions to build Open
 * [MacOS](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-on-MacOS-(Universal))
 
 ## Community-driven
-Feel free to submit a pull request with instructions for other operating systems ! We'll be glad to add it to this page.
+Feel free to submit a pull request with instructions for other operating systems ! We'll be glad to add it to this page. See [CMake Build System for Linux](https://github.com/OpenBoard-org/OpenBoard/wiki/CMake-Build-System-for-Linux) for instructions on building FHS compliant packages of OpenBoard.
 
 ## Support
  If you are stuck or you think some instructions are no longer working for the targeted OS, please open an issue. 
