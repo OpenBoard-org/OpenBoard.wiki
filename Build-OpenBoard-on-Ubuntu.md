@@ -5,10 +5,10 @@ These instructions were written for and tested on Ubuntu 22.04 but should at lea
 We'll use Ubuntu's default version of Qt (Qt 5.15.3).
 
 If you want or need to install another version of Qt, please refer to [this section](#install-another-version-of-qt)
-### Install qmake
+### Install qmake, git and zip
 
 ```
-sudo apt install qt5-qmake
+sudo apt install qt5-qmake git zip
 ```
 If you type `qmake -v` on a terminal, it should returns something like this :
 ```
