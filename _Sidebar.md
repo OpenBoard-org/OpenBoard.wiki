@@ -1,5 +1,3 @@
-**English**
-
 - [Home](https://github.com/OpenBoard-org/OpenBoard/wiki)
 - [Downloads](https://github.com/OpenBoard-org/OpenBoard/wiki/Downloads)
 - Documentation
