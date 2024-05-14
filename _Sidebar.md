@@ -27,7 +27,6 @@
 **Français**
 
 - [Accueil](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-accueil)
-- [Téléchargements](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-t%C3%A9l%C3%A9chargements)
 - [Configuration](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Configuration)
 - [Journal des modifications](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Journal-des-modifications)
 - [Feuille de route](https://github.com/OpenBoard-org/OpenBoard/wiki/Fr:-Feuille-de-route)
