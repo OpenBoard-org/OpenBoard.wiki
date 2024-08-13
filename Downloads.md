@@ -12,14 +12,14 @@ Packages are provided for
 #### Community-driven packages
 ##### openSUSE Leap and Tumbleweed
 
-For openSUSE, an 1.7.1 release is available in the official package repositories for Tumbleweed, and as an experimental build in the Education Project for Leap, thanks to [@letsfindaway](https://github.com/letsfindaway). 
+For openSUSE, an 1.7.1 release is available in the official package repositories for Tumbleweed, Leap 15.5 and 15.6, thanks to [@letsfindaway](https://github.com/letsfindaway). 
 
 ##### Arch Linux
 
 OpenBoard 1.7.1 is available on AUR, thanks to [@fsiegert](https://github.com/fsiegert) and [@Vekhir](https://github.com/Vekhir).
 
 ##### FlatHub
-OpenBoard 1.7.0 is available as a flathub package [here](https://flathub.org/apps/details/ch.openboard.OpenBoard), thanks to [@JBBgameich](https://github.com/JBBgameich).
+OpenBoard 1.7.1 is available as a flathub package [here](https://flathub.org/apps/details/ch.openboard.OpenBoard), thanks to [@JBBgameich](https://github.com/JBBgameich).
 
 ## Source
 See [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-from-source) for instructions on how to build OpenBoard from source code. 
