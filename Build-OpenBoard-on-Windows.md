@@ -16,7 +16,7 @@ go to Qt downloads page and follow the instructions to download the opensource v
 
 Follow the instructions (for this example, Qt is installed in C:\ and pick the <Qt_version> you want (for example 5.15.2). 
 
-**Important Note** : The Qt WebEngine binary provided by Qt does not come with proprietary codecs enabled, which means that you won't be able to play videos using a proprietary codec for sound or video. Some major video platforms like Vimeo and PeerTube won't work. If you need proprietary-codecs to be enabled, please follow [these instructions](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-Windows-10), instead of picking Qt Webengine in the following lines.
+**Important Note** : The Qt WebEngine binary provided by Qt does not come with proprietary codecs enabled, which means that you won't be able to play videos using a proprietary codec for sound or video. Some major video platforms like Vimeo and PeerTube won't work. If you need proprietary-codecs to be enabled, please follow [these instructions](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-Qt-WebEngine-on-Windows), instead of picking Qt Webengine in the following lines.
 
 In the Qt version you'll select, you'll need to pick : 
 - [x] Desktop msvc2019
