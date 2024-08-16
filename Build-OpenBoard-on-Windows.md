@@ -61,7 +61,6 @@ cd openboard
 
 # download openboard sources
 git clone https://github.com/OpenBoard-org/OpenBoard.git
-git clone https://github.com/OpenBoard-org/OpenBoard-Importer.git
 git clone https://github.com/OpenBoard-org/OpenBoard-ThirdParty.git
 
 # Place yourself on the dev branch
