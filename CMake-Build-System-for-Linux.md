@@ -44,7 +44,7 @@ Building OpenBoard requires the following dependencies to be installed:
   - WebEngineWidgets
   - Xml
   - LinguistTools (only binaries, development files not required)
-- ffmpeg-4, ffmpeg-5 or fmpeg-6
+- ffmpeg-4, ffmpeg-5, fmpeg-6 or ffmpeg-7
 - openssl 1.1 or openssl 3.0
 - poppler (at least up to 23.12)
 - quazip 1.x
@@ -67,12 +67,14 @@ If you have multiple Qt versions installed in parallel, you need to specify whic
 ```sh
 # start in the project directory
 mkdir build
-cmake -S . -B build [-G Ninja] -DCMAKE_INSTALL_PREFIX:PATH=/usr [-DQT_VERSION=5|6] [-DCMAKE_BUILD_TYPE=Debug|Release|RelWithDebInfo]
+cmake -S . -B build [-G Ninja] -DCMAKE_INSTALL_PREFIX:PATH=/usr [-DQT_VERSION=5|6] [-DCMAKE_BUILD_TYPE=Debug|Release|RelWithDebInfo] [-DCMAKE_CXX_STANDARD=20]
 ```
 
 This command sets up all the necessary build files in the `build` directory. The `-G Ninja` parameter selects `ninja` as the build tool, which typically provides faster parallel builds than the default `make`. The build type is used to select a debug or release build, with or without debug info. The default is a debug build. If you want to run OpenBoard later without installing it on your system, select a debug build (see below).
 
 If the Qt version is not specified, the available Qt version will be detected automatically. If Qt 5 and Qt 6 are installed at the same time, Qt 5 is preferred.
+
+Set the `CMAKE_CXX_STANDARD` to 20 for builds with poppler >= 24.05.
 
 If any dependencies are missing, `cmake` will detect them at this stage.
 
@@ -100,7 +102,7 @@ As an example, we install OpenBoard to `~/Programs/openboard` and run it as foll
 ```sh
 # install OpenBoard to a local directory specified by DESTDIR
 mkdir -p ~/Programs/openboard
-DESTDIR=~/Programs/openboard cmake --install
+DESTDIR=~/Programs/openboard cmake --install .
 
 # run OpenBoard from there and specify the local install directory by OPENBOARD_BASE
 cd ~/Programs/openboard
