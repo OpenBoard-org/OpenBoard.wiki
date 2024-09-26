@@ -73,7 +73,10 @@ Additionally cookies can be deleted when OpenBoard is ended by setting `CookieAu
 This key specifies the number of days to keep a URL in the browser history which is used for URL auto-completion.
 Homepage
 
+### `Homepage`
+
 Default URL when switching to the web browser for the first time.
+
 ### `PrivateBrowsing`
 
 when this key is set to true the WebEngine does not store any persistent data about the current browsing session. This includes the cache, cookies and history.
@@ -81,7 +84,8 @@ when this key is set to true the WebEngine does not store any persistent data ab
 ### `SearchEngineUrl`
 
 See [above](https://github.com/OpenBoard-Org/OpenBoard/wiki/Changes-with-QWebEngine#web-search).
-`ShowPageImediatelyOnMirroredScreen`
+
+### `ShowPageImediatelyOnMirroredScreen`
 
 If set to true, show the web browser immediately on the display screen (if one is available). When set to false, the mirroring has to be enabled by clicking on the "Eye" icon.
 ### `UseExternalBrowser`
