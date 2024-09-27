@@ -30,7 +30,7 @@ If you want to build OpenBoard for Windows or MacOS, then `qmake` is the way to 
 
 Building OpenBoard requires the following dependencies to be installed:
 
-- Qt 5.15 or Qt 6 (at least up to 6.6) with the following modules
+- Qt 5.15 or Qt 6 (at least up to 6.7) with the following modules
   - Core
   - Concurrent
   - DBus
