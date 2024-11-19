@@ -22,7 +22,7 @@ The following Linux distributions provide up-to-date packages shortly after the 
 
 For these packages, you can respectively thank : [@fsiegert](https://github.com/fsiegert) and [@Vekhir](https://github.com/Vekhir) for Arch Linux, and [@letsfindaway](https://github.com/letsfindaway) for OpenSuse.
 
-For these distributions we recommend you to install OpenBoard from their repositories.
+For these ones we recommend you to install OpenBoard from the distribution repositories.
 
 Note that there are also `openboard` packages in the official repositories of Ubuntu and Debian. However, the versions of those packages are lagging well behind the current status. We recommend you to install the corresponding packages available on GitHub or [OpenBoard's website](https://openboard.ch/)
 
