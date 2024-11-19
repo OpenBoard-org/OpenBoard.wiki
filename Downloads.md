@@ -1,31 +1,32 @@
-The latest version is 1.7.2. Details about this release can be found [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.7.2), and the changes history is visible [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Changelog).
+The latest version is 1.7.2. Details about this release can be found [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.7.2).
 
-See below for latest binaries.
+## Official packages
 
-## Installers
-#### Official packages
-Packages are provided for 
-[Windows 10+](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.2/OpenBoard_Installer_1.7.2.exe),
-[macOS 12+](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.2/OpenBoard-1.7.2.dmg) and
-[Debian 12](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.2/openboard_debian_12_1.7.2_amd64.deb).
+Official packages and installers are provided for Windows, MacOS and Debian Linux.
 
-#### Community-driven packages
-##### Other platforms
-Unofficially supported packages for other platforms are available, thanks to the OpenBoard community. 
+[![Static Badge](https://img.shields.io/badge/Windows%2010+-2f7ec1?style=for-the-badge)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.2/OpenBoard_Installer_1.7.2.exe) [![Static Badge](https://img.shields.io/badge/MacOS%2012+-2f7ec1?style=for-the-badge)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.2/OpenBoard_1.7.2.dmg) [![Static Badge](https://img.shields.io/badge/Debian%2012-2f7ec1?style=for-the-badge)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.2/openboard_debian_12_1.7.2_amd64.deb)
 
-For example, you'll find experimental binaries for Ubuntu, OpenSuse and Arch following [this link](https://download.opensuse.org/repositories/home:/letsfindaway:/experimental/). You can thank @letsfindaway for his major contribution to the official and unofficial packages available for download.
+## Community packages
 
+Additionally, community-driven packages are available for the following Linux distributions and versions (thanks to [@letsfindaway](https://github.com/letsfindaway)):
 
-##### openSUSE Leap and Tumbleweed
+[![Static Badge](https://img.shields.io/badge/Ubuntu%2022.04-287c1e?style=for-the-badge&logo=ubuntu&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/xUbuntu_22.04/amd64/openboard_1.7.2-1_amd64.deb) [![Static Badge](https://img.shields.io/badge/Ubuntu%2024.04-287c1e?style=for-the-badge&logo=ubuntu&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/xUbuntu_24.04/amd64/openboard_1.7.2-1_amd64.deb) [![Static Badge](https://img.shields.io/badge/Ubuntu%2024.10-287c1e?style=for-the-badge&logo=ubuntu&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/xUbuntu_24.10/amd64/openboard_1.7.2-1_amd64.deb)
 
-For openSUSE, an 1.7.1 release is available in the official package repositories for Tumbleweed, Leap 15.5 and 15.6, thanks to [@letsfindaway](https://github.com/letsfindaway). 
+[![Static Badge](https://img.shields.io/badge/Debian%2011-287c1e?style=for-the-badge&logo=debian&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/Debian_11/amd64/openboard_1.7.2-1_amd64.deb) [![Static Badge](https://img.shields.io/badge/Debian%20Unstable-287c1e?style=for-the-badge&logo=debian&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/Debian_Unstable/amd64/openboard_1.7.2-1_amd64.deb) [![Static Badge](https://img.shields.io/badge/Debian%20Testing-287c1e?style=for-the-badge&logo=debian&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/Debian_Testing/amd64/openboard_1.7.2-1_amd64.deb)
 
-##### Arch Linux
+Note that there are also `openboard` packages in the official repositories of Ubuntu and Debian. However, the versions of those packages are lagging well behind the current status. We recommend you to install the corresponding packages available on GitHub or [OpenBoard's website](https://openboard.ch/)
 
-OpenBoard 1.7.1 is available on AUR, thanks to [@fsiegert](https://github.com/fsiegert) and [@Vekhir](https://github.com/Vekhir).
+## Flatpak
 
-##### FlatHub
-OpenBoard 1.7.1 is available as a flathub package [here](https://flathub.org/apps/details/ch.openboard.OpenBoard), thanks to [@JBBgameich](https://github.com/JBBgameich).
+Another option working on almost any Linux distribution is the community Flatpak available on Flathub (thanks to [@jbruechert](https://github.com/jbruechert)):
 
-## Source
-See [here](https://github.com/OpenBoard-org/OpenBoard/wiki/Build-OpenBoard-from-source) for instructions on how to build OpenBoard from source code. 
+[![Static Badge](https://img.shields.io/badge/Flathub-287c1e?style=for-the-badge&logo=flathub&logoColor=white)](https://flathub.org/apps/ch.openboard.OpenBoard)
+
+## Linux distributions with current packages
+
+The following Linux distributions provide current packages shortly after release:
+
+- Arch Linux on AUR (thanks to [@fsiegert](https://github.com/fsiegert) and [@Vekhir](https://github.com/Vekhir)).
+- openSUSE Leap and Tumbleweed (thanks to [@letsfindaway](https://github.com/letsfindaway)).
+
+For these distributions it is recommended to install OpenBoard from the distribution repositories.
