@@ -14,6 +14,18 @@ Additionally, community-driven packages are available for the following Linux di
 
 [![Static Badge](https://img.shields.io/badge/Debian%2011-287c1e?style=for-the-badge&logo=debian&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/Debian_11/amd64/openboard_1.7.2-1_amd64.deb) [![Static Badge](https://img.shields.io/badge/Debian%20Unstable-287c1e?style=for-the-badge&logo=debian&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/Debian_Unstable/amd64/openboard_1.7.2-1_amd64.deb) [![Static Badge](https://img.shields.io/badge/Debian%20Testing-287c1e?style=for-the-badge&logo=debian&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/Debian_Testing/amd64/openboard_1.7.2-1_amd64.deb)
 
+
+The following Linux distributions provide up-to-date packages shortly after the latest release:
+
+[![Static Badge](https://img.shields.io/badge/Arch%20on%20AUR-287c1e?style=for-the-badge&logo=archlinux&logoColor=white)](https://aur.archlinux.org/packages/openboard)
+[![Static Badge](https://img.shields.io/badge/openSUSE%2015.5,%2015.6-287c1e?style=for-the-badge&logo=openSUSE&logoColor=white)](https://software.opensuse.org/package/OpenBoard)
+
+For these packages, you can respectively thank : 
+- [@fsiegert](https://github.com/fsiegert) and [@Vekhir](https://github.com/Vekhir).
+- [@letsfindaway](https://github.com/letsfindaway).
+
+For these distributions it is recommended to install OpenBoard from the distribution repositories.
+
 Note that there are also `openboard` packages in the official repositories of Ubuntu and Debian. However, the versions of those packages are lagging well behind the current status. We recommend you to install the corresponding packages available on GitHub or [OpenBoard's website](https://openboard.ch/)
 
 ## Flatpak
@@ -21,15 +33,3 @@ Note that there are also `openboard` packages in the official repositories of Ub
 Another option working on almost any Linux distribution is the community Flatpak available on Flathub (thanks to [@jbruechert](https://github.com/jbruechert)):
 
 [![Static Badge](https://img.shields.io/badge/Flathub-287c1e?style=for-the-badge&logo=flathub&logoColor=white)](https://flathub.org/apps/ch.openboard.OpenBoard)
-
-## Linux distributions with current packages
-
-The following Linux distributions provide current packages shortly after release:
-
-- Arch Linux on AUR (thanks to [@fsiegert](https://github.com/fsiegert) and [@Vekhir](https://github.com/Vekhir)).
-- openSUSE Leap and Tumbleweed (thanks to [@letsfindaway](https://github.com/letsfindaway)).
-
-[![Static Badge](https://img.shields.io/badge/Arch-287c1e?style=for-the-badge&logo=archlinux&logoColor=white)](https://aur.archlinux.org/packages/openboard)
-[![Static Badge](https://img.shields.io/badge/openSUSE-287c1e?style=for-the-badge&logo=openSUSE&logoColor=white)](https://software.opensuse.org/package/OpenBoard)
-
-For these distributions it is recommended to install OpenBoard from the distribution repositories.
