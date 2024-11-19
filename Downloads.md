@@ -24,7 +24,7 @@ For these packages, you can respectively thank : [@fsiegert](https://github.com/
 
 For these ones we recommend you to install OpenBoard from the distribution repositories.
 
-Note that there are also `openboard` packages in the official repositories of Ubuntu and Debian. However, the versions of those packages are lagging well behind the current status. We recommend you to install the corresponding packages available on GitHub or [OpenBoard's website](https://openboard.ch/)
+Note that there are also `openboard` packages in the official repositories of Ubuntu and Debian. However, the versions of those packages are lagging well behind the current status. We recommend you to install the corresponding packages available on GitHub or [OpenBoard's website](https://openboard.ch/) instead.
 
 ## Flatpak
 
