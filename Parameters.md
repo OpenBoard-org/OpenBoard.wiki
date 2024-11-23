@@ -6,7 +6,7 @@ Description will be progressively added to all the parameters.
 `App` Section contains global parameters. It starts in the configuration file by the declaration of the section as followed : `[App]`. The following parameters can be used in it : 
 | Parameter  | Description                                    |Default value|Status|
 |------------|------------------------------------------------|-------------|---------|
-|`AngleTolerance`|Used during the rotation of an object. Makes the rotation "jump" to the closest angle (multiple of 15), when rotation enters the range [angle - `AngleTolerance`; angle + `AngleTolerance`] |`4`||
+|`AngleTolerance`|Used during the rotation of an object. Makes the rotation "jump" to the closest angle (multiple of 15), when rotation enters the range [angle - `AngleTolerance`; angle + `AngleTolerance`] |`4`|No longer used.|
 |`HideCheckForSoftwareUpdate`|If `true`, hides the button "Check for software updates" in the main menu|`false`||
 |`HideSwapDisplayScreens`|If `true`, hides the checkbox in the preferences enabling |`false`|No longer used|
 |`EnableAutomaticSoftwareUpdates`|If `true`, checks at launch if a new version of OpenBoard is available |`true`||
