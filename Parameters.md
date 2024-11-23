@@ -20,6 +20,7 @@ Description will be progressively added to all the parameters.
 |`PageCacheSize`|Defines the max number of document pages that would be cached|`20`|No Longer used.|
 |`PreferredLanguage`|Used to force a language at start|`fr_CH`|No longer used.|
 |`ProductWebAddress`|The value defined in this parameter is used as the value of the `HomePage` parameter of the `Web` section. No idea why...|`http://www.openboard.ch`||
+|`RotationAngleStep`|Angle step for the rotation snap function activated by the `Shift` key or the snap action button in the stylus palette.|`5`||
 |`RunInWindow`|if `true`, OpenBoard starts in windowed mode, instead of usual fullscreen mode|`false`|will be available with 1.7.0 version|
 |`SoftwareUpdateURL`|The url where to check if a new version is available|`http://www.openboard.ch/update.json`||
 |`StartMode`|Defines the Mode used at start (Currently, only `Desktop` and `Board` Modes are supported)|Empty by default. Board Mode is the default startMode|`0` for Board Mode, `1` for Desktop Mode|
