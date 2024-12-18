@@ -1,10 +1,10 @@
-The latest version is 1.7.2. Details about this release can be found [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.7.2).
+The latest version is 1.7.3. Details about this release can be found [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.7.3).
 
 ## Official packages
 
 Official packages and installers are provided for Windows, MacOS and Debian Linux.
 
-[![Static Badge](https://img.shields.io/badge/Windows%2010+-2f7ec1?style=for-the-badge)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.2/OpenBoard_Installer_1.7.2.exe) [![Static Badge](https://img.shields.io/badge/MacOS%2012+-2f7ec1?style=for-the-badge)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.2/OpenBoard_1.7.2.dmg) [![Static Badge](https://img.shields.io/badge/Debian%2012-2f7ec1?style=for-the-badge)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.2/openboard_debian_12_1.7.2_amd64.deb)
+[![Static Badge](https://img.shields.io/badge/Windows%2010+-2f7ec1?style=for-the-badge)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.3/OpenBoard_Installer_1.7.3.exe) [![Static Badge](https://img.shields.io/badge/MacOS%2012+-2f7ec1?style=for-the-badge)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.3/OpenBoard-1.7.3.dmg) [![Static Badge](https://img.shields.io/badge/Debian%2012-2f7ec1?style=for-the-badge)](https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.3/openboard_debian_12_1.7.3_amd64.deb)
 
 ## Community packages
 ### Other platforms
