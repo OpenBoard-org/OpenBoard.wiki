@@ -11,7 +11,7 @@ Both approaches have their own specific purpose.
 
 ### qmake
 
-The `qmake` based build system is tailored to create installable packages for Windows, MacOS and Linux, especially Ubuntu. The Linux packages install into `/opt/openboard`. They may include a bundled version of Qt if needed. This provides some independence from the packages provided by the distribution. However, the build files may need to be modified for distributions other than Ubuntu.
+The `qmake` based build system is tailored to create installable packages for Windows, MacOS and Linux, especially Debian. The Linux packages install into `/opt/openboard`. They may include a bundled version of Qt if needed. This provides some independence from the packages provided by the distribution. However, the build files may need to be modified for distributions other than Debian.
 
 ### cmake
 
@@ -21,7 +21,7 @@ The `cmake` based build system focuses on Linux only. The package layout is FHS 
 
 If you want to build OpenBoard for Windows or MacOS, then `qmake` is the way to go. For Linux builds, it depends.
 
-- If you are on Ubuntu and want to create the same package layout as the released packages, then use `qmake` as well.
+- If you are on Debian and want to create the same package layout as the released packages, then use `qmake` as well.
 - If you are on any other distribution, or want to build an FHS compliant package, then use `cmake`.
 
 ## Building OpenBoard with cmake
