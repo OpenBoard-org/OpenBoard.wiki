@@ -22,7 +22,7 @@ The following Linux distributions provide up-to-date packages shortly after the 
 [![Static Badge](https://img.shields.io/badge/Arch%20on%20AUR-287c1e?style=for-the-badge&logo=archlinux&logoColor=white)](https://aur.archlinux.org/packages/openboard)
 [![Static Badge](https://img.shields.io/badge/openSUSE%2015.6,%2016.0,%20Tumbleweed-287c1e?style=for-the-badge&logo=openSUSE&logoColor=white)](https://software.opensuse.org/package/OpenBoard)
 
-For these packages, you can respectively thank : [@fsiegert](https://github.com/fsiegert) and [@Vekhir](https://github.com/Vekhir) for Arch Linux, and [@letsfindaway](https://github.com/letsfindaway) for OpenSuse.
+For these packages, you can respectively thank : [@fsiegert](https://github.com/fsiegert) and [@Vekhir](https://github.com/Vekhir) for Arch Linux, and [@letsfindaway](https://github.com/letsfindaway) for openSUSE.
 
 For these ones we recommend you to install OpenBoard from the distribution repositories.
 
