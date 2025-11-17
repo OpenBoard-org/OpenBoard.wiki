@@ -20,7 +20,7 @@ Additionally, community-driven packages are available on other platforms. OpenBo
 The following Linux distributions provide up-to-date packages shortly after the latest release:
 
 [![Static Badge](https://img.shields.io/badge/Arch%20on%20AUR-287c1e?style=for-the-badge&logo=archlinux&logoColor=white)](https://aur.archlinux.org/packages/openboard)
-[![Static Badge](https://img.shields.io/badge/openSUSE%2015.6,%20Tumbleweed-287c1e?style=for-the-badge&logo=openSUSE&logoColor=white)](https://software.opensuse.org/package/OpenBoard)
+[![Static Badge](https://img.shields.io/badge/openSUSE%2015.6,%2016.0,%20Tumbleweed-287c1e?style=for-the-badge&logo=openSUSE&logoColor=white)](https://software.opensuse.org/package/OpenBoard)
 
 For these packages, you can respectively thank : [@fsiegert](https://github.com/fsiegert) and [@Vekhir](https://github.com/Vekhir) for Arch Linux, and [@letsfindaway](https://github.com/letsfindaway) for OpenSuse.
 
