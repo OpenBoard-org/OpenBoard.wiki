@@ -1,4 +1,4 @@
-The latest version is 1.7.3. Details about this release can be found [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.7.3).
+The latest version is 1.7.4. Details about this release can be found [here](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.7.3).
 
 ## Official packages
 
