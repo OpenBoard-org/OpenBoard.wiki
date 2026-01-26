@@ -15,11 +15,8 @@ Additionally, community-driven packages are available on other platforms. OpenBo
 
 
 [![Static Badge](https://img.shields.io/badge/Debian%2011-287c1e?style=for-the-badge&logo=debian&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/Debian_11/amd64/openboard_1.7.4-0_amd64.deb) [![Static Badge](https://img.shields.io/badge/Debian%2013-287c1e?style=for-the-badge&logo=debian&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/Debian_13/amd64/openboard_1.7.4-1_amd64.deb) 
-[![Static Badge](https://img.shields.io/badge/Debian%20Testing-287c1e?style=for-the-badge&logo=debian&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/Debian_Testing/amd64/openboard_1.7.4-1_amd64.deb)
-
-For Debian unstable, OpenBoard 1.7.4 should be available soon
-
 [![Static Badge](https://img.shields.io/badge/Debian%20Unstable-287c1e?style=for-the-badge&logo=debian&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/Debian_Unstable/amd64/openboard_1.7.3-1_amd64.deb)
+[![Static Badge](https://img.shields.io/badge/Debian%20Testing-287c1e?style=for-the-badge&logo=debian&logoColor=white)](https://download.opensuse.org/repositories/home:/letsfindaway:/release/Debian_Testing/amd64/openboard_1.7.4-1_amd64.deb)
 
 The following Linux distributions provide up-to-date packages shortly after the latest release:
 
