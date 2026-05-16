@@ -48,6 +48,7 @@ Building OpenBoard requires the following dependencies to be installed:
 - openssl 1.1 or openssl 3.0
 - poppler (at least up to 23.12)
 - quazip 1.x
+- pipewire (required for OpenBoard >= 1.8.0)
 
 The following build tools are required:
 
